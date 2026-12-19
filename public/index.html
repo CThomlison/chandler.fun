@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandler, with a street along the bottom</title>
+<title>Chandler, four neighborhoods</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -56,19 +56,6 @@ p{margin:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .chips span{font:500 13.5px "IBM Plex Mono",monospace;background:#fff;color:var(--body);padding:6px 12px;border-radius:999px;border:1px solid #CFE0EA}
 .fine{font-size:13px;color:var(--soft);margin-top:10px}
-/* strip */
-.strip{position:fixed;left:0;right:0;bottom:0;height:var(--sh);z-index:20;overflow:hidden;background:linear-gradient(#CFE6F2,#EEF0F4);border-top:4px solid var(--gold);transition:transform .4s}
-.strip.away{transform:translateY(110%)}
-.layer{position:absolute;left:0;top:0;bottom:0;will-change:transform}
-.layer>i{position:absolute;display:block}
-.road{position:absolute;left:0;right:0;bottom:0;height:var(--g);background:#41545C;z-index:3}
-.road::before{content:"";position:absolute;left:0;right:0;top:0;height:40%;background:#D5DCE0;border-bottom:4px solid #B5C0C6}
-.road::after{content:"";position:absolute;left:0;right:0;top:72%;height:4px;background:repeating-linear-gradient(90deg,#FFC84A 0 34px,transparent 34px 80px);background-position-x:var(--dash,0)}
-.world{z-index:2}
-.bld{position:absolute;bottom:calc(var(--g) - 2px);height:var(--bh)}
-.bld svg{height:100%;width:auto;display:block}
-.walker{position:absolute;left:var(--wx);bottom:calc(var(--g)*.45);z-index:5;width:clamp(48px,4.4vw,72px)}
-.walker svg{display:block;width:100%;height:auto;overflow:visible}
 .foot{background:var(--gold);color:var(--navy);padding:clamp(56px,8vw,110px) max(5vw,16px)}
 .in{max-width:1200px;margin:0 auto}
 .foot h2{font-size:clamp(44px,6vw,84px);margin-bottom:24px}
@@ -93,6 +80,19 @@ p{margin:0}
  .rows div{grid-template-columns:4.8em 1fr}.rows span{font-size:15.5px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.strip{transition:none}}
+
+.strip{position:fixed;left:0;right:0;bottom:0;height:var(--sh);z-index:20;overflow:hidden;background:linear-gradient(var(--s1,#061A21),var(--s2,#1D4A57));transition:transform .4s}
+.strip.away{transform:translateY(110%)}
+.fz,.nz{position:absolute;top:0;bottom:0}
+.fz{left:0;right:0;will-change:transform,opacity}
+#near{position:absolute;top:0;bottom:0;will-change:transform;z-index:2}
+.rider{position:absolute;left:var(--wx);z-index:5}
+.rider svg{display:block;width:100%;height:auto;overflow:visible}
+@media(prefers-reduced-motion:reduce){.strip{transition:none}}
+.rider{bottom:calc(var(--sh)*.12);width:clamp(52px,4.6vw,76px)}
+.ch .wrap{position:relative}
+.scene-tag{display:inline-flex;align-items:center;gap:8px;font:600 13px "IBM Plex Mono",monospace;color:var(--soft);margin-bottom:10px}
+.scene-tag i{width:10px;height:10px;border-radius:50%;background:var(--dotc)}
 </style>
 </head>
 <body>
@@ -102,12 +102,12 @@ p{margin:0}
   <img src="assets/chandler.webp" alt="Chandler Thomlison">
   <div>
    <h1>Hi, I'm Chandler<i>.</i></h1>
-   <p>Here's what I'm doing now and what came before, newest first. Max and I will walk along the bottom while you read.</p>
+   <p>Here's what I'm doing now and what came before, newest first. Max and I walk through a different part of town for each one.</p>
    <div class="idx"><a href="#c0"><small>Now</small>Data & AI</a><a href="#c1"><small>Also</small>Live Opti</a><a href="#c2"><small>Before</small>Sparkball</a><a href="#c3"><small>Before that</small>Consulting</a></div>
   </div>
 </div></header>
 
-<section class="ch" id="c0" style="--tint:#FFFFFF"><div class="wrap"><div class="num">01</div><div class="l">
+<section class="ch" id="c0" style="--tint:#EEF2F4"><div class="wrap"><div class="num">01</div><div class="l"><div class="scene-tag" style="--dotc:#0F3038"><i></i>Scene: the lab at night</div>
     <div class="kick">Now · Data &amp; AI Lead</div>
     <h2>Data & AI<i>.</i></h2>
     <p class="lead">I help teams license their data to AI labs, safely, and without anyone accidentally signing their life away.</p></div><div class="r">
@@ -117,7 +117,7 @@ p{margin:0}
      <div><b>Ship it</b><span>Delivery that keeps data where it belongs.</span></div>
     </div>
    </div></div></section>
-<section class="ch" id="c1" style="--tint:#FFF6E6"><div class="wrap"><div class="num">02</div><div class="l">
+<section class="ch" id="c1" style="--tint:#FFF3E4"><div class="wrap"><div class="num">02</div><div class="l"><div class="scene-tag" style="--dotc:#F2A93B"><i></i>Scene: the backyard at sunset</div>
     <div class="kick">Also · Founder · 2026</div>
     <h2>Live Opti<i>.</i></h2>
     <p class="lead">A personal AI that remembers you. It feels good to be heard, and better to be remembered.</p><a class="cta" href="https://liveopti.ai/">Meet Opti at liveopti.ai ↗</a></div><div class="r">
@@ -127,14 +127,14 @@ p{margin:0}
     </div>
     <div class="vows xtra"><span>Never presumes</span><span>Never algorithms you</span><span>Never replaces a human</span></div>
    </div></div></section>
-<section class="ch" id="c2" style="--tint:#FFF0EC"><div class="wrap"><div class="num">03</div><div class="l">
+<section class="ch" id="c2" style="--tint:#EAF6F1"><div class="wrap"><div class="num">03</div><div class="l"><div class="scene-tag" style="--dotc:#5FB8A0"><i></i>Scene: the stadium, midday</div>
     <div class="kick">Before · Co-Founder &amp; CEO, Opti Games · 2021–2026</div>
     <h2>Sparkball<i>.</i></h2>
     <p class="lead">A 4v4 sport brawler: part soccer, part fighting game. We built a studio around it.</p><a class="cta" href="https://store.steampowered.com/search/?term=Sparkball">Watch the trailer ↗</a></div><div class="r">
     <div class="vid"><video src="assets/sparkball-clip.mp4" poster="assets/sparkball.webp" autoplay muted loop playsinline aria-label="Sparkball gameplay"></video></div>
     <div class="nums"><div><b>$10M+</b>raised</div><div><b>161,387</b>wishlists</div><div><b>4.8/5</b>fun</div></div>
    </div></div></section>
-<section class="ch" id="c3" style="--tint:#EEF6FB"><div class="wrap"><div class="num">04</div><div class="l">
+<section class="ch" id="c3" style="--tint:#F6F1EA"><div class="wrap"><div class="num">04</div><div class="l"><div class="scene-tag" style="--dotc:#5FB8EE"><i></i>Scene: downtown, morning</div>
     <div class="kick">Before that · 2012–2022 · Dallas</div>
     <h2>Consulting<i>.</i></h2>
     <p class="lead">Ten years designing and running Azure for big companies.</p></div><div class="r">
@@ -166,61 +166,111 @@ p{margin:0}
 </div></footer>
 
 <div class="strip" id="strip" aria-hidden="true">
- <div class="layer" id="far"></div>
- <div class="layer" id="mid"></div>
- <div class="road" id="road"></div>
- <div class="layer world" id="world"></div>
- <div class="walker" id="walker"></div>
- <div class="layer" id="fg" style="z-index:6"></div>
+ <div id="far"></div>
+ <div id="near"></div>
+ 
+ <div class="rider" id="rider"><svg viewBox="0 0 110 100"><g><rect class="lg" x="20" y="58" width="8" height="30" rx="4" fill="#2E4A6B"/><rect class="lg" x="30" y="58" width="8" height="30" rx="4" fill="#24405F"/></g><rect x="14" y="22" width="30" height="42" rx="14" fill="#41608A"/><circle cx="29" cy="12" r="11" fill="#C98A64"/><path d="M18 9a11 11 0 0 1 22 0c-6-3-14-3-22 0z" fill="#5A3B28"/><line x1="42" y1="40" x2="66" y2="66" stroke="#B9CDD2" stroke-width="2"/><ellipse cx="80" cy="78" rx="20" ry="11" fill="#F2A93B"/><rect class="lg" x="66" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><rect class="lg" x="88" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><circle cx="98" cy="66" r="11" fill="#F2A93B"/><ellipse cx="92" cy="68" rx="4" ry="8" fill="#D88A22"/><circle cx="101" cy="64" r="1.8" fill="#0A2833"/><ellipse cx="107" cy="69" rx="3" ry="2.2" fill="#0A2833"/><path d="M60 72q-8-10 0-16" stroke="#F2A93B" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="88" y="73" width="8" height="3" rx="1.5" fill="#FF6D5A"/></svg></div>
 </div>
 
 <script>
-/* shared town art */
-const TOWN={
-walker:`<svg viewBox="0 0 110 100"><g><rect class="lg" x="20" y="58" width="8" height="30" rx="4" fill="#2E4A6B"/><rect class="lg" x="30" y="58" width="8" height="30" rx="4" fill="#24405F"/></g><rect x="14" y="22" width="30" height="42" rx="14" fill="#41608A"/><circle cx="29" cy="12" r="11" fill="#C98A64"/><path d="M18 9a11 11 0 0 1 22 0c-6-3-14-3-22 0z" fill="#5A3B28"/><line x1="42" y1="40" x2="66" y2="66" stroke="#6B8790" stroke-width="2"/><ellipse cx="80" cy="78" rx="20" ry="11" fill="#F2A93B"/><rect class="lg" x="66" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><rect class="lg" x="88" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><circle cx="98" cy="66" r="11" fill="#F2A93B"/><ellipse cx="92" cy="68" rx="4" ry="8" fill="#D88A22"/><circle cx="101" cy="64" r="1.8" fill="#0A2833"/><ellipse cx="107" cy="69" rx="3" ry="2.2" fill="#0A2833"/><path d="M60 72q-8-10 0-16" stroke="#F2A93B" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="88" y="73" width="8" height="3" rx="1.5" fill="#FF6D5A"/></svg>`,
-sign:(x,y,w,t)=>`<rect x="${x-w/2}" y="${y}" width="${w}" height="26" rx="6" fill="#fff"/><text x="${x}" y="${y+18.5}" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="800" font-size="15" fill="#0F3038" letter-spacing=".5">${t}</text>`,
-blds(){return [
-`<svg viewBox="0 0 300 300" role="img" aria-label="The data lab"><rect x="146" y="0" width="5" height="60" fill="#41545C"/><rect x="170" y="10" width="12" height="12" rx="3" fill="#FFC84A"/><rect x="124" y="22" width="9" height="9" rx="2" fill="#5FB8EE"/><path d="M60 125A90 72 0 0 1 240 125z" fill="#E7F4F1"/><rect x="40" y="120" width="220" height="180" fill="#0F3038"/>${[0,1,2,3,4,5,6,7].map(i=>`<rect x="${62+(i%4)*48}" y="${165+Math.floor(i/4)*44}" width="28" height="30" rx="3" fill="${i%3?"#FFC84A":"#5FB8EE"}"/>`).join("")}<rect x="132" y="252" width="36" height="48" rx="18" fill="#F2A93B"/>${this.sign(150,128,140,"DATA LAB")}</svg>`,
-`<svg viewBox="0 0 300 300" role="img" aria-label="Live Opti's house"><defs><clipPath id="mw"><circle cx="150" cy="86" r="24"/></clipPath></defs><path d="M14 136L150 30L286 136z" fill="#F2A93B"/><rect x="40" y="134" width="220" height="166" fill="#FFF8EC"/><circle cx="150" cy="86" r="28" fill="#fff"/><image href="assets/max.png" x="126" y="62" width="48" height="48" clip-path="url(#mw)"/><rect x="62" y="178" width="58" height="50" rx="4" fill="#FF6D5A" stroke="#fff" stroke-width="5"/><rect x="180" y="178" width="58" height="50" rx="4" fill="#5FB8A0" stroke="#fff" stroke-width="5"/><rect x="130" y="240" width="40" height="60" rx="6" fill="#0A2833"/><circle cx="162" cy="272" r="3" fill="#F2A93B"/>${this.sign(150,140,124,"LIVE OPTI")}</svg>`,
-`<svg viewBox="0 0 340 300" role="img" aria-label="Sparkball arena"><path d="M110 60v-40l26 10-26 10M230 60v-40l26 10-26 10" fill="#FFC84A"/><path d="M110 70V20M230 70V20" stroke="#0A2833" stroke-width="3"/><path d="M10 300V160Q170 40 330 160V300z" fill="#FF6D5A"/>${Array.from({length:9},(_,i)=>`<circle cx="${50+i*30}" cy="${158-Math.sin(i/8*Math.PI)*42}" r="5" fill="#FFE7A8"/>`).join("")}<rect x="120" y="128" width="100" height="58" rx="6" fill="#0A2833"/><circle cx="170" cy="157" r="13" fill="#fff"/><path d="M170 146l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#5FB8EE"/>${[60,130,200,270].map(x=>`<path d="M${x-14} 300v-36a14 14 0 0 1 28 0v36z" fill="#B8432F"/>`).join("")}${this.sign(170,200,130,"SPARKBALL")}</svg>`,
-`<svg viewBox="0 0 340 300" role="img" aria-label="Avanade and 3Cloud offices"><rect x="30" y="50" width="120" height="250" fill="#5FB8EE"/><rect x="200" y="100" width="110" height="200" fill="#41608A"/><rect x="148" y="170" width="54" height="18" fill="#2E4A6B"/>${Array.from({length:15},(_,i)=>`<rect x="${44+(i%3)*34}" y="${100+Math.floor(i/3)*34}" width="22" height="22" fill="#E7F4F1" opacity=".85"/>`).join("")}${Array.from({length:9},(_,i)=>`<rect x="${214+(i%3)*30}" y="${144+Math.floor(i/3)*34}" width="20" height="22" fill="#FFE7A8"/>`).join("")}<rect x="74" y="262" width="32" height="38" fill="#E7F4F1"/><rect x="240" y="262" width="30" height="38" fill="#E7F4F1"/>${this.sign(90,58,104,"AVANADE")}${this.sign(255,108,92,"3CLOUD")}</svg>`
-]}};
+/* four scenes for the bottom strip: each chapter gets its own place */
+const ZONES={
+sky:[["#061A21","#1D4A57"],["#F0956A","#FBD89A"],["#6CBCE8","#D3ECF7"],["#F3D9C4","#E7EEF2"]],
+clients:["Lonestar Gridworks","Cottonwood Bank","Brazos Health","Redbird Energy","Mesa Grocers","Northline Freight"],
+sign(x,y,w,t,bg="#fff",fg="#0F3038"){return `<rect x="${x-w/2}" y="${y}" width="${w}" height="16" rx="4" fill="${bg}"/><text x="${x}" y="${y+11.5}" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="800" font-size="9.5" fill="${fg}">${t}</text>`},
+far(i,U){
+  let s="";
+  if(i===0){
+    for(let k=0;k<40;k++)s+=`<circle cx="${(k*97)%U}" cy="${8+(k*37)%70}" r="${k%3?0.8:1.3}" fill="#fff" opacity=".8"/>`;
+    s+=`<circle cx="${U*.86}" cy="34" r="14" fill="#E7F4F1"/>`;
+    for(let x=0,k=0;x<U;x+=44,k++){const h=40+60*Math.abs(Math.sin(k*1.7));s+=`<rect x="${x}" y="${150-h}" width="38" height="${h}" fill="#163C47"/>`;for(let r=0;r<Math.floor(h/16)-1;r++)if((r+k)%3)s+=`<rect x="${x+8+(r%2)*14}" y="${158-h+r*16}" width="6" height="7" fill="#FFC84A" opacity=".7"/>`}
+  }else if(i===1){
+    s+=`<circle cx="${U*.68}" cy="96" r="30" fill="#FFC84A" opacity=".95"/>`;
+    s+=`<path d="M0 150 L0 118 Q${U*.2} 92 ${U*.4} 116 T${U*.8} 112 T${U} 110 V150Z" fill="#E59A6A"/><path d="M0 150 L0 132 Q${U*.3} 112 ${U*.6} 130 T${U} 126 V150Z" fill="#D9895B"/>`;
+  }else if(i===2){
+    s+=`<path d="M0 150V96Q${U/2} 52 ${U} 96V150Z" fill="#41608A"/><path d="M0 150V108Q${U/2} 72 ${U} 108V150Z" fill="#5A7FA8"/>`;
+    for(let k=0;k<Math.floor(U/14);k++){const x=7+k*14,t=x/U;s+=`<circle cx="${x}" cy="${104-Math.sin(t*Math.PI)*34+(k%2)*6}" r="3.6" fill="${["#FF6D5A","#FFC84A","#E7F4F1","#5FB8A0","#B98CD1"][k%5]}"/>`}
+    [U*.08,U*.92].forEach(x=>s+=`<rect x="${x-2}" y="20" width="4" height="130" fill="#24405F"/><rect x="${x-14}" y="14" width="28" height="12" rx="3" fill="#FFE7A8"/>`);
+  }else{
+    for(let x=0,k=0;x<U;x+=58,k++){const h=60+55*Math.abs(Math.sin(k*1.3));s+=`<rect x="${x}" y="${150-h}" width="50" height="${h}" fill="#AFC3CD"/>`;for(let r=0;r<Math.floor(h/14)-1;r++)s+=`<rect x="${x+8}" y="${156-h+r*14}" width="34" height="5" fill="#C9D8DF"/>`}
+  }
+  return s},
+near(i,U,plain){
+  let s="";const g=150;
+  if(i<=0){
+    s+=`<rect x="0" y="${g}" width="${U}" height="50" fill="#0F3038"/><rect x="0" y="${g}" width="${U}" height="4" fill="#2C5560"/>`;
+    [U*.12,U*.88].forEach(x=>s+=`<circle cx="${x+10}" cy="72" r="18" fill="#FFC84A" opacity=".18"/><rect x="${x-2}" y="70" width="4" height="80" fill="#2C5560"/><rect x="${x-2}" y="68" width="16" height="4" fill="#2C5560"/><circle cx="${x+12}" cy="74" r="4" fill="#FFE7A8"/>`);
+    if(!plain){const x=U*.62;
+      s+=`<path d="M${x-48} 78a48 34 0 0 1 96 0z" fill="#E7F4F1"/><rect x="${x-60}" y="76" width="120" height="74" fill="#163C47" stroke="#2C5560" stroke-width="2"/>`;
+      for(let k=0;k<8;k++)s+=`<rect x="${x-50+(k%4)*26}" y="${96+Math.floor(k/4)*22}" width="14" height="14" rx="2" fill="${k%3?"#FFC84A":"#5FB8EE"}"/>`;
+      s+=this.sign(x,72,86,"DATA LAB","#F2A93B","#0A2833");
+      [[0,-18,"#FFC84A",9],[22,-34,"#5FB8EE",7],[-20,-46,"#FFC84A",6],[8,-58,"#5FB8A0",5]].forEach(([dx,dy,c,w])=>s+=`<rect x="${x+dx}" y="${40+dy}" width="${w}" height="${w}" rx="2" fill="${c}"/>`);
+    }
+  }else if(i===1){
+    s+=`<rect x="0" y="${g}" width="${U}" height="50" fill="#5FB8A0"/><rect x="0" y="${g}" width="${U}" height="4" fill="#7FCBB2"/>`;
+    for(let x=4;x<U*.38;x+=12)s+=`<rect x="${x}" y="128" width="6" height="22" rx="2" fill="#FFF8EC"/>`;s+=`<rect x="0" y="134" width="${U*.38}" height="4" fill="#FFF8EC"/>`;
+    const h=U*.18;s+=`<path d="M${h-48} 98L${h} 60L${h+48} 98z" fill="#F2A93B"/><rect x="${h-40}" y="96" width="80" height="54" fill="#FFF8EC"/><rect x="${h-8}" y="120" width="16" height="30" rx="3" fill="#0A2833"/><rect x="${h-32}" y="106" width="16" height="14" fill="#FF6D5A"/><rect x="${h+16}" y="106" width="16" height="14" fill="#5FB8A0"/><circle cx="${h}" cy="82" r="10" fill="#fff"/><image href="assets/max.png" x="${h-9}" y="73" width="18" height="18"/>`;
+    s+=this.sign(U*.38+30,112,64,"LIVE OPTI","#0A2833","#FFC84A")+`<rect x="${U*.38+29}" y="128" width="3" height="22" fill="#0A2833"/>`;
+    const t1=U*.56,t2=U*.82;[t1,t2].forEach(x=>s+=`<rect x="${x-4}" y="70" width="8" height="80" fill="#8A5A3B"/><circle cx="${x}" cy="62" r="28" fill="#3E8A74"/><circle cx="${x-18}" cy="74" r="18" fill="#3E8A74"/>`);
+    s+=`<path d="M${t1+4} 108Q${(t1+t2)/2} 140 ${t2-4} 108" stroke="#B98CD1" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+    s+=`<g transform="translate(${(t1+t2)/2-34} 86)"><rect width="68" height="18" rx="9" fill="#fff"/><text x="34" y="12.5" text-anchor="middle" font-family="Albert Sans" font-size="8.5" font-weight="700" fill="#0F3038">You remembered!</text></g>`;
+  }else if(i===2){
+    s+=`<rect x="0" y="${g}" width="${U}" height="50" fill="#4FAE8E"/>`;for(let x=0;x<U;x+=60)s+=`<rect x="${x}" y="${g}" width="30" height="50" fill="#5FB8A0"/>`;s+=`<rect x="0" y="${g}" width="${U}" height="3" fill="#fff"/>`;
+    [U*.14,U*.9].forEach(x=>s+=`<path d="M${x-16} 150V112h32V150" stroke="#fff" stroke-width="4" fill="none"/>`);
+    s+=`<rect x="${U*.42-2}" y="98" width="4" height="52" fill="#0A2833"/><rect x="${U*.42+70}" y="98" width="4" height="52" fill="#0A2833"/>`+`<rect x="${U*.42-6}" y="92" width="84" height="22" rx="4" fill="#FF6D5A"/><text x="${U*.42+36}" y="107" text-anchor="middle" font-family="Gabarito" font-weight="800" font-size="11" fill="#fff">SPARKBALL</text>`;
+    s+=`<circle cx="${U*.66}" cy="140" r="9" fill="#fff"/><path d="M${U*.66} 133l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#5FB8EE"/>`;
+    [[U*.74,"#FFC84A"],[U*.6,"#FF6D5A"]].forEach(([x,c])=>s+=`<circle cx="${x}" cy="114" r="6" fill="#C98A64"/><rect x="${x-7}" y="120" width="14" height="18" rx="5" fill="${c}"/><rect x="${x-6}" y="137" width="4" height="13" fill="#0F3038"/><rect x="${x+2}" y="137" width="4" height="13" fill="#0F3038"/>`);
+  }else{
+    s+=`<rect x="0" y="${g}" width="${U}" height="50" fill="#5C6E76"/><rect x="0" y="${g}" width="${U}" height="12" fill="#D5DCE0"/>`;
+    if(!plain){
+      const a=U*.5,b=U*.7;
+      s+=`<rect x="${a-34}" y="40" width="68" height="110" fill="#5FB8EE"/>`;for(let k=0;k<12;k++)s+=`<rect x="${a-26+(k%3)*20}" y="${60+Math.floor(k/3)*20}" width="12" height="12" fill="#E7F4F1"/>`;s+=this.sign(a,46,60,"AVANADE");
+      s+=`<rect x="${a+34}" y="96" width="${b-a-64}" height="10" fill="#2E4A6B"/><rect x="${b-30}" y="70" width="60" height="80" fill="#41608A"/>`;for(let k=0;k<6;k++)s+=`<rect x="${b-22+(k%3)*16}" y="${92+Math.floor(k/3)*20}" width="10" height="12" fill="#FFE7A8"/>`;s+=this.sign(b,76,52,"3CLOUD");
+      s+=`<rect x="${U*.2}" y="118" width="44" height="4" fill="#0A2833"/><rect x="${U*.2}" y="118" width="4" height="32" fill="#0A2833"/><rect x="${U*.2+40}" y="118" width="4" height="32" fill="#0A2833"/><rect x="${U*.2+6}" y="124" width="32" height="12" rx="2" fill="#FFC84A"/><text x="${U*.2+22}" y="133" text-anchor="middle" font-family="Albert Sans" font-size="7" font-weight="700" fill="#0A2833">BUS</text>`;
+      s+=`<rect x="${U*.86}" y="124" width="40" height="22" rx="3" fill="#FF6D5A"/><path d="M${U*.86-4} 124h48l-6-12h-36z" fill="#fff"/><circle cx="${U*.86+8}" cy="148" r="4" fill="#0A2833"/><circle cx="${U*.86+32}" cy="148" r="4" fill="#0A2833"/>`;
+    }
+  }
+  if(!plain&&i>=0&&i<3){const t=["Also →","Before →","Before that →"][i];s+=`<rect x="${U-4}" y="104" width="3" height="46" fill="#41545C"/>`+this.sign(U-30,96,58,t,"#F2A93B","#0A2833")}
+  return s},
+wrap(U,inner){return `<svg viewBox="0 0 ${U} 200" width="100%" height="100%" preserveAspectRatio="none">${inner}</svg>`}
+};
+
 </script>
 <script>
 {
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $=id=>document.getElementById(id);
-const strip=$("strip"),world=$("world"),far=$("far"),mid=$("mid"),fg=$("fg"),road=$("road");
+const strip=$("strip"),near=$("near"),farBox=$("far"),rider=$("rider");
 const secs=[0,1,2,3].map(i=>$("c"+i)),foot=$("links"),navl=[...document.querySelectorAll(".nav a.l")];
-$("walker").innerHTML=TOWN.walker;const legs=[...document.querySelectorAll("#walker .lg")];
-const blds=TOWN.blds().map(a=>{const d=document.createElement("div");d.className="bld";d.innerHTML=a;world.appendChild(d);return d});
-let W,H,G;
+const legs=[...rider.querySelectorAll(".lg")],wheels=[...rider.querySelectorAll(".wh")];
+let W,H,U,fz=[];
 function build(){
-  W=innerWidth;const small=W<900;H=Math.round(Math.min(small?150:220,innerHeight*(small?.19:.24)));
-  document.documentElement.style.setProperty("--sh",H+"px");
-  G=Math.round(H*.26);const bh=H-G-14;
-  strip.style.setProperty("--g",G+"px");strip.style.setProperty("--bh",bh+"px");strip.style.setProperty("--wx",(small?W*.08:W*.3)+"px");
-  blds.forEach((b,i)=>{const w=bh*(i>=2?340/300:1);b.style.left=(i*W+(small?W*.66:W*.6)-w/2)+"px"});
-  const span=6*W;far.style.width=mid.style.width=fg.style.width=span+"px";
-  far.innerHTML=Array.from({length:Math.ceil(span/60)},(_,i)=>`<i style="left:${i*60}px;bottom:${G}px;width:${46+(i%3)*8}px;height:${(.2+.3*Math.abs(Math.sin(i*1.9)))*H}px;background:#D7E6EC;border-radius:3px 3px 0 0"></i>`).join("");
-  mid.innerHTML=Array.from({length:Math.ceil(span/220)},(_,i)=>{const s=H*(.22+(i%3)*.06),x=i*220+(i*53)%80;return `<i style="left:${x+s/2-3}px;bottom:${G}px;width:6px;height:${s*.9}px;background:#8A6A4B"></i><i style="left:${x}px;bottom:${G+s*.6}px;width:${s}px;height:${s}px;border-radius:50%;background:${i%2?"#9CCFBE":"#7FBFA9"}"></i>`}).join("");
-  fg.innerHTML=Array.from({length:Math.ceil(span/320)},(_,i)=>`<i style="left:${i*320+(i*71)%140}px;bottom:${G*.28}px;width:${44+(i%3)*18}px;height:${18+(i%2)*6}px;border-radius:30px 30px 4px 4px;background:${i%2?"#4E9C84":"#5FB8A0"}"></i>`).join("");
+  W=innerWidth;const small=W<900;H=Math.round(Math.min(small?160:230,innerHeight*(small?.2:0.26)));
+  document.documentElement.style.setProperty("--sh",H+"px");U=W*200/H;
+  strip.style.setProperty("--wx",(small?W*.05:W*0.3)+"px");
+  farBox.innerHTML=[0,1,2,3].map(i=>`<div class="fz">${ZONES.wrap(U,ZONES.far(i,U))}</div>`).join("");fz=[...farBox.children];
+  near.style.width=(6*W)+"px";near.style.left=(-W)+"px";
+  near.innerHTML=[-1,0,1,2,3,4].map(i=>`<div class="nz" style="left:${(i+1)*W}px;width:${W}px">${ZONES.wrap(U,ZONES.near(Math.min(i,3),U,i<0||i>3))}</div>`).join("");
   frame();
 }
 const sm=t=>{t=Math.min(1,Math.max(0,t));return t*t*(3-2*t)};
-let lastX=null,last=-1;
+const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const mix=(a,b,t)=>{const A=hx(a),B=hx(b);return `rgb(${A.map((v,i)=>Math.round(v+(B[i]-v)*t))})`};
+let lastX=null,last=-9;
 function frame(){
   const ym=innerHeight*.5,c=secs.map(s=>{const r=s.getBoundingClientRect();return r.top+r.height*.5});
   let pos;
   if(ym<=c[0])pos=-.7*sm((c[0]-ym)/(innerHeight*.9));
   else if(ym>=c[3])pos=3+.6*sm((ym-c[3])/(innerHeight*.9));
-  else{let i=0;while(i<2&&ym>c[i+1])i++;const f=(ym-c[i])/(c[i+1]-c[i]);pos=i+sm((f-.28)/.44)}
+  else{let i=0;while(i<2&&ym>c[i+1])i++;const f=(ym-c[i])/(c[i+1]-c[i]);pos=i+sm((f-.25)/.5)}
   const x=pos*W;
-  world.style.transform=`translateX(${-x}px)`;far.style.transform=`translateX(${-x*(still?1:.2)}px)`;mid.style.transform=`translateX(${-x*(still?1:.5)}px)`;fg.style.transform=`translateX(${-x*(still?1:1.25)}px)`;
-  road.style.setProperty("--dash",(-x)+"px");
+  near.style.transform=`translateX(${-x}px)`;strip.style.setProperty("--dash",(-x)+"px");
+  fz.forEach((z,i)=>{const d=pos-Math.max(-.2,Math.min(3.2,i));z.style.opacity=Math.max(0,Math.min(1,1.5-Math.abs(pos<0&&i===0?0:pos>3&&i===3?0:d)*2.2));z.style.transform=still?"none":`translateX(${-d*W*.3}px)`});
+  const q=Math.max(0,Math.min(2.999,pos)),k=Math.floor(q),t=sm((q-k-.3)/.4);
+  strip.style.setProperty("--s1",mix(ZONES.sky[k][0],ZONES.sky[k+1][0],t));strip.style.setProperty("--s2",mix(ZONES.sky[k][1],ZONES.sky[k+1][1],t));
   strip.classList.toggle("away",foot.getBoundingClientRect().top<innerHeight-40);
-  const k=Math.max(-1,Math.min(3,Math.round(pos)));if(k!==last){navl.forEach((a,i)=>a.classList.toggle("on",i===k));last=k}
-  if(!still&&lastX!==null){const mv=Math.min(1,Math.abs(x-lastX)/3);const a=Math.sin(x/18)*24*mv;[[0,a,24,60],[1,-a,34,60],[2,-a,69,82],[3,a,91,82]].forEach(([i,ang,cx,cy])=>legs[i].setAttribute("transform",`rotate(${ang} ${cx} ${cy})`))}
+  const a=Math.max(-1,Math.min(3,Math.round(pos)));if(a!==last){navl.forEach((n,i)=>n.classList.toggle("on",i===a));document.body.dataset.at=a;last=a}
+  if(!still&&lastX!==null){const mv=Math.min(1,Math.abs(x-lastX)/3);const g=Math.sin(x/18)*24*mv;[[0,g,24,60],[1,-g,34,60],[2,-g,69,82],[3,g,91,82]].forEach(([i,ang,cx,cy])=>legs[i]&&legs[i].setAttribute("transform",`rotate(${ang} ${cx} ${cy})`));wheels.forEach(w=>w.setAttribute("transform",`rotate(${x*1.4} ${w.dataset.cx} 92)`))}
   lastX=x;
 }
 let tick=false;
