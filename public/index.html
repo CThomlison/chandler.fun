@@ -3,78 +3,134 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A walk with Chandler</title>
+<title>Chandler, down Main Street</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&family=Gabarito:wght@600;700;800;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
-:root{color-scheme:light;--ink:#0F3038;--body:#3D5A62;--soft:#6B8790;--gold:#F2A93B;--lift:#FFC84A;--coral:#FF6D5A;--mint:#5FB8A0;--sky:#5FB8EE;--pale:#EEF0F4;--navy:#0A2833}
+:root{color-scheme:light;--ink:#0F3038;--navy:#0A2833;--body:#3D5A62;--soft:#6B8790;--gold:#F2A93B;--lift:#FFC84A;--coral:#FF6D5A;--mint:#5FB8A0;--sky:#5FB8EE;--plum:#B98CD1;--pale:#EEF0F4;--paper:#FFF8EC}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--pale);color:var(--ink);font:17px/1.6 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--pale);color:var(--ink);font:17px/1.55 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
 img,video{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;line-height:1.05;margin:0}
-p{margin:0 0 12px;color:var(--body)}
-.nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:4px;padding:12px max(4vw,16px)}
-.logo{font:800 24px Gabarito,sans-serif;text-decoration:none;margin-right:auto;color:var(--ink)}
+h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;line-height:1.02;margin:0}
+p{margin:0}
+.nav{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;padding:12px max(4vw,16px);pointer-events:none}
+.nav>*{pointer-events:auto}
+.logo{font:800 24px Gabarito,sans-serif;text-decoration:none;margin-right:auto}
 .logo i{font-style:normal;color:var(--gold)}
-.nav a.l{padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center;background:rgba(255,255,255,.75)}
-.nav a.l.hi{background:var(--ink);color:#fff}
-/* intro */
-.intro{min-height:100vh;display:grid;place-items:center;text-align:center;padding:100px max(5vw,16px) 40px;background:linear-gradient(#DDEBF0,#EEF0F4)}
-.intro h1{font-size:clamp(48px,8vw,104px);font-weight:900;letter-spacing:-.02em}
-.intro h1 i{font-style:normal;color:var(--gold)}
-.intro p{font-size:clamp(19px,2vw,23px);color:var(--ink);max-width:36ch;margin:18px auto 26px}
-.intro img{width:120px;height:120px;border-radius:50%;border:5px solid var(--gold);margin:0 auto 22px}
-.go{display:inline-flex;flex-direction:column;align-items:center;gap:6px;font-weight:600;color:var(--soft)}
+.hi{padding:10px 18px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;min-height:44px;display:flex;align-items:center}
+/* hero */
+.hero{min-height:78vh;display:grid;place-items:center;text-align:center;padding:96px max(5vw,16px) 40px;background:linear-gradient(#EEF0F4,#D6EAF3)}
+.hero img{width:112px;height:112px;border-radius:50%;border:5px solid var(--gold);margin:0 auto 20px}
+.hero h1{font-size:clamp(46px,8vw,100px);font-weight:900;letter-spacing:-.02em}
+.hero h1 i{font-style:normal;color:var(--gold)}
+.hero p{font-size:clamp(18px,2vw,22px);max-width:34ch;margin:16px auto 22px}
+.go{display:inline-flex;flex-direction:column;align-items:center;gap:4px;font-weight:600;color:var(--soft);text-decoration:none}
 .go svg{animation:bob 1.6s infinite}
 @keyframes bob{50%{transform:translateY(6px)}}
-/* walk */
-.walk{height:720vh;position:relative}
-.stage{position:sticky;top:0;height:100vh;overflow:hidden;background:var(--skyc,#DDEBF0)}
-.layer{position:absolute;left:0;bottom:0;height:100%;will-change:transform}
-.layer svg.hill{position:absolute;left:0;bottom:0;width:100%}
-.sun{position:absolute;width:min(16vw,120px);aspect-ratio:1;border-radius:50%;background:#FFC84A;box-shadow:0 0 80px 20px rgba(255,200,74,.35);will-change:transform}
-.cloud{position:absolute;background:#fff;border-radius:999px;opacity:.85}
-.cloud::before,.cloud::after{content:"";position:absolute;background:#fff;border-radius:50%}
-.cloud::before{width:50%;height:160%;left:15%;bottom:30%}.cloud::after{width:36%;height:120%;left:50%;bottom:30%}
-.mark{position:absolute;bottom:var(--g);transform:translateX(-50%)}
-.mark svg{display:block;height:auto}
-.card{position:absolute;top:calc(72px + 2vh);width:min(400px,86vw);transform:translateX(-50%);background:#fff;border-radius:24px;padding:20px 22px;box-shadow:0 20px 50px rgba(15,48,56,.16)}
-.card .when{font-weight:600;color:#C47F12;font-size:15px;margin-bottom:4px}
-.card h2{font-size:clamp(24px,2.6vw,32px);margin-bottom:8px}
-.card p{font-size:16px;margin:0}
-.card .vid{border-radius:14px;overflow:hidden;aspect-ratio:16/9;margin:10px 0 0}
-.card .vid video{width:100%;height:100%;object-fit:cover}
-.card .st{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:14px;color:var(--soft)}
-.card .st b{color:var(--ink);font:800 18px Gabarito,sans-serif}
-.card a.b{display:inline-flex;margin-top:10px;font-weight:700;color:var(--ink);min-height:44px;align-items:center}
-.card .fine{font-size:13px;color:var(--soft);margin-top:8px}
-.card.dark{background:var(--navy)}.card.dark .st{color:#B9CDD2}.card.dark .st b{color:#FFC84A}.card.dark h2{color:#E7F4F1}.card.dark p{color:#B9CDD2}.card.dark .when{color:var(--lift)}
-.walker{position:absolute;left:18%;bottom:var(--g);z-index:5;width:clamp(70px,9vw,110px)}
+/* stage */
+.walk{position:relative}
+.stage{position:sticky;top:0;height:100vh;overflow:hidden;background:linear-gradient(#BFE0F0 0%,#D6EAF3 55%,#EEF0F4 100%)}
+.layer{position:absolute;left:0;top:0;bottom:0;will-change:transform}
+.far i,.mid i{position:absolute;display:block}
+.road{position:absolute;left:0;right:0;bottom:0;height:var(--g);background:#41545C;z-index:3}
+.road::before{content:"";position:absolute;left:0;right:0;top:0;height:34%;background:#D5DCE0;border-bottom:6px solid #B5C0C6}
+.road::after{content:"";position:absolute;left:0;right:0;top:66%;height:6px;background:repeating-linear-gradient(90deg,#FFC84A 0 46px,transparent 46px 100px);background-position-x:var(--dash,0)}
+.world{z-index:2;bottom:calc(var(--g) - 2px);top:auto;height:var(--bh)}
+.bld{position:absolute;bottom:0;height:100%;width:var(--bw);display:flex;flex-direction:column;--fs:clamp(14px,.7vw + .9vh,21px);font-size:var(--fs)}
+.bld .lit{transition:opacity .25s}
+.bld:not(.on) .lit{opacity:.82}
+.sign{align-self:center;position:relative;background:#fff;border-radius:14px;padding:.45em 1.1em .5em;text-align:center;margin-bottom:22px;box-shadow:0 6px 0 rgba(10,40,51,.12)}
+.sign::before,.sign::after{content:"";position:absolute;top:100%;width:6px;height:22px;background:#41545C}
+.sign::before{left:22%}.sign::after{right:22%}
+.sign small{display:block;font:600 .85em "Albert Sans",sans-serif;color:var(--soft)}
+.sign b{display:block;font:900 clamp(26px,3vw + 1vh,58px)/1 Gabarito,sans-serif;letter-spacing:-.01em}
+.sign b i{font-style:normal;color:var(--gold)}
+.face{flex:1;position:relative;border-radius:12px 12px 0 0;padding:clamp(12px,2vw,28px);display:grid;gap:clamp(8px,1.2vw,16px)}
+.pane{border-radius:8px;padding:clamp(10px,1.3vw,20px);border:4px solid rgba(255,255,255,.18)}
+.pane h2{font-size:clamp(22px,2vw + 2vh,56px);margin-bottom:.35em;letter-spacing:-.01em}
+.pane h3{font-size:1.45em;margin-bottom:.2em}
+.pane p{font-size:1em;line-height:1.45}
+.door{position:absolute;bottom:0;width:clamp(44px,5vw,74px);height:clamp(64px,10vh,110px);border-radius:10px 10px 0 0}
+/* 1 Data & AI */
+.imp .face{background:#0F3038;background-image:linear-gradient(90deg,rgba(255,255,255,.06) 2px,transparent 2px),linear-gradient(rgba(255,255,255,.06) 2px,transparent 2px);background-size:48px 48px;grid-template-columns:1.25fr 1fr;grid-template-rows:auto 1fr;padding-bottom:calc(clamp(64px,10vh,110px) + 10px)}
+.imp .big{background:#E7F4F1;grid-row:1/3;display:flex;flex-direction:column}
+.flow{margin-top:auto;padding-top:12px;width:100%;height:auto;max-height:26vh}
+.imp .big h2 i{font-style:normal;color:#C47F12}
+.imp .big p{color:var(--body)}
+.imp .trio{display:grid;gap:clamp(8px,1vw,12px);grid-row:1/3}
+.imp .trio .pane{background:#FFE7A8;color:var(--navy)}
+.imp .trio p{color:#4A3A16;font-size:.92em}
+.imp .door{left:50%;transform:translateX(-50%);background:var(--gold)}
+.ant{position:absolute;right:12%;bottom:100%;width:6px;height:70px;background:#41545C}
+.cube{position:absolute;width:16px;height:16px;border-radius:4px;transform:translateY(calc(var(--k,0)*-70px)) rotate(calc(var(--k,0)*90deg))}
+/* 2 Live Opti */
+.opti .roof{height:clamp(80px,22vh,220px);background:var(--gold);clip-path:polygon(50% 0,100% 100%,0 100%);position:relative;margin:0 -3%}
+.opti .roofname{position:absolute;inset:auto 0 10% 0;text-align:center;font:900 clamp(26px,2.4vw + 1.4vh,58px)/1 Gabarito,sans-serif;color:var(--navy)}
+.opti .roofname i{font-style:normal;color:#fff}
+.opti .roofname small{display:block;font:700 clamp(12px,.5vw + .6vh,16px) "Albert Sans",sans-serif;margin-bottom:4px;color:#5A3A08}
+.opti .face{background:var(--paper);border-radius:0;grid-template-columns:1fr 1fr;grid-template-rows:1fr auto;padding-bottom:calc(clamp(64px,10vh,110px) + 10px)}
+.opti .prob{background:var(--coral);color:#2A0E09}
+.opti .fix{background:var(--mint);color:#072620}
+.opti .pane{border-color:#fff;border-width:6px}
+.opti .vows{grid-column:1/3;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.opti .vows span{background:var(--navy);color:var(--lift);font:700 .95em Gabarito,sans-serif;padding:.35em .9em;border-radius:999px}
+.opti .door{left:50%;transform:translateX(-50%);background:var(--navy)}
+.opti .door::after{content:"";position:absolute;right:18%;top:50%;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.opti .mat{position:absolute;left:50%;bottom:-2px;transform:translateX(-50%);background:var(--coral);color:#fff;font:700 13px "Albert Sans",sans-serif;padding:3px 12px;border-radius:4px;white-space:nowrap;z-index:2;text-decoration:none;translate:0 100%}
+.maxwin{position:absolute;left:50%;top:20%;transform:translateX(-50%);width:clamp(44px,8vh,92px);aspect-ratio:1;border-radius:50%;border:5px solid #fff;overflow:hidden;background:#fff}
+.maxwin img{width:100%;height:100%;object-fit:cover}
+/* 3 Sparkball */
+.spark .face{background:var(--coral);border-radius:46% 46% 0 0/22% 22% 0 0;padding-top:clamp(40px,7vh,80px);grid-template-columns:1fr 1.25fr;align-items:start;padding-bottom:calc(clamp(64px,10vh,110px) + 10px)}
+.spark .tx{color:#2A0E09}
+.spark .tx h2{font-size:clamp(34px,2.6vw + 2vh,72px);color:#fff}
+.spark .tx h2 i{font-style:normal;color:var(--navy)}
+.spark .tx .role{font-weight:700;margin:.4em 0 .6em}
+.spark .tx p{line-height:1.45}
+.ticket{display:inline-flex;align-items:center;gap:8px;margin-top:.9em;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;padding:.6em 1.1em;border-radius:10px;min-height:44px}
+.ticket::before{content:"▶";color:var(--lift)}
+.jumbo{background:var(--navy);border-radius:12px;padding:8px}
+.jumbo video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+.score{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
+.score div{background:#061A21;border-radius:6px;padding:.4em .3em;text-align:center;color:#B9CDD2;font-size:.78em;line-height:1.2}
+.score b{display:block;font:800 1.25em "IBM Plex Mono",monospace;white-space:nowrap;color:var(--lift);letter-spacing:-.04em}
+.spark .door{left:8%;background:var(--navy);width:clamp(70px,8vw,120px)}
+.flag{position:absolute;bottom:100%;width:4px;height:46px;background:var(--navy)}
+.flag::after{content:"";position:absolute;left:4px;top:0;border-left:26px solid var(--c);border-top:9px solid transparent;border-bottom:9px solid transparent}
+/* 4 Consulting */
+.cons{flex-direction:row;align-items:flex-end;gap:0}
+.tower{display:flex;flex-direction:column;height:100%;flex:1}
+.tower.t2{height:86%}
+.bridge{align-self:center;height:34px;width:5%;background:#41608A;margin-bottom:6vh;border-radius:4px;flex:none;position:relative;top:0}
+.cons .face{background:#5FB8EE;background-image:linear-gradient(90deg,rgba(255,255,255,.25) 2px,transparent 2px),linear-gradient(rgba(255,255,255,.25) 2px,transparent 2px);background-size:36px 30px;grid-template-rows:auto 1fr;padding-bottom:calc(clamp(64px,10vh,110px) + 10px)}
+.cons .t2 .face{background-color:#41608A}
+.cons .role{background:#fff}
+.cons .role p{color:var(--body)}
+.cons .role .yr{font:600 .85em "Albert Sans",sans-serif;color:#1D6FA5;margin-bottom:.2em}
+.dir{background:var(--navy);color:#E7F4F1;font:500 .82em/1.5 "IBM Plex Mono",monospace;border-color:#B9CDD2}
+.dir b{display:block;font:700 1.05em Gabarito,sans-serif;color:var(--lift);margin-bottom:.3em;letter-spacing:.04em}
+.dir span{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed rgba(185,205,210,.25)}
+.dir span em{font-style:normal;color:#7A9297}
+.dir small{display:block;color:#7A9297;margin-top:.4em;font-size:.9em}
+.cons .door{left:50%;transform:translateX(-50%);background:#E7F4F1}
+.cons .t2 .sign b{font-size:clamp(22px,2.2vw + 1vh,46px)}
+/* end post */
+.post{position:absolute;bottom:0;width:240px;display:flex;flex-direction:column;align-items:center}
+.post a{background:var(--gold);color:var(--navy);font:900 clamp(28px,3vw,44px)/1 Gabarito,sans-serif;padding:16px 26px;border-radius:14px;text-decoration:none;clip-path:polygon(0 0,88% 0,100% 50%,88% 100%,0 100%);padding-right:44px}
+.post i{width:10px;height:42vh;max-height:300px;background:#41545C}
+/* walker + ui */
+.walker{position:absolute;left:4%;bottom:calc(var(--g)*.55);z-index:5;width:clamp(78px,8vw,118px)}
 .walker svg{display:block;width:100%;height:auto;overflow:visible}
-.hud{position:absolute;left:max(4vw,16px);bottom:24px;z-index:6;color:#fff}
-.hud b{display:block;font:900 clamp(48px,7vw,96px)/.9 Gabarito,sans-serif;font-variant-numeric:tabular-nums;text-shadow:0 2px 16px rgba(10,40,51,.25)}
-.hud span{font-weight:600}
-.dots{position:absolute;right:max(4vw,16px);bottom:30px;z-index:6;display:flex;gap:8px}
-.dots i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.45)}
-.dots i.on{background:#fff;transform:scale(1.3)}
-/* after */
-.band{padding:clamp(56px,8vw,110px) max(5vw,16px)}
-.in{max-width:1240px;margin:0 auto}
-.now{background:var(--navy);color:#E7F4F1}
-.now p{color:#B9CDD2}
-.now h2{font-size:clamp(36px,5vw,60px);margin-bottom:28px;max-width:18ch}
-.now h2 i{font-style:normal;color:var(--gold)}
-.pf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.pf div{border-radius:22px;padding:24px}
-.pf .p{background:var(--coral);color:#2A0E09}.pf .f{background:var(--mint);color:#072620}
-.pf h3{font-size:26px;margin-bottom:10px}
-.pf p{color:inherit;font-size:17px;margin:0}
-.vows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
-.vows b{display:block;font:800 22px Gabarito,sans-serif;color:var(--lift);margin-bottom:4px}
-.foot{background:var(--gold);color:var(--navy)}
-.foot h2{font-size:clamp(40px,6vw,80px);margin-bottom:26px}
+.fg{z-index:6;top:auto;bottom:0;height:var(--g)}
+.fg i{position:absolute;display:block}
+.stops{position:absolute;left:50%;bottom:calc(var(--g)*.12);transform:translateX(-50%);z-index:7;display:flex;gap:6px;background:rgba(10,40,51,.85);padding:6px;border-radius:999px}
+.stops button{border:0;background:none;color:#B9CDD2;font:600 14px "Albert Sans",sans-serif;padding:8px 14px;border-radius:999px;cursor:pointer;min-height:40px;white-space:nowrap}
+.stops button.on{background:var(--gold);color:var(--navy)}
+/* footer */
+.foot{background:var(--gold);color:var(--navy);padding:clamp(56px,8vw,110px) max(5vw,16px)}
+.in{max-width:1200px;margin:0 auto}
+.foot h2{font-size:clamp(44px,6vw,84px);margin-bottom:24px}
 .links{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
 .links a,.links button{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:18px 22px;border-radius:16px;background:#fff;text-decoration:none;font:600 17px "Albert Sans",sans-serif;color:var(--ink);border:0;cursor:pointer;min-height:44px;text-align:left}
 .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px;margin-top:40px}
@@ -83,73 +139,116 @@ p{margin:0 0 12px;color:var(--body)}
 .res b{display:block;font:700 19px Gabarito,sans-serif}
 .res span{color:#3D3418;font-size:15px}
 :focus-visible{outline:3px solid var(--navy);outline-offset:3px}
-@media(max-width:800px){
- .nav a.l:not(.hi){display:none}
- .pf,.vows{grid-template-columns:minmax(0,1fr)}
- .walker{left:8%}
- .card{padding:16px 18px}.card p{font-size:15px}
- .hud b{font-size:44px}
+@media(max-width:760px){
+ .bld{--fs:13px}
+ .face{grid-template-columns:1fr!important;grid-template-rows:none!important;padding:10px!important;padding-bottom:84px!important;align-content:start}
+ .imp .big,.imp .trio{grid-row:auto}
+ .imp .trio{grid-template-columns:repeat(3,1fr);gap:6px}.imp .trio p{display:none}.imp .trio h3{font-size:12px;margin:0}
+ .xtra{display:none!important}
+ .opti .vows{grid-column:auto}
+ .spark .face{padding-top:34px!important;border-radius:30% 30% 0 0/10% 10% 0 0}
+ .spark .tx h2{font-size:34px}
+ .score b{font-size:1.25em}
+ .cons{flex-direction:column;align-items:stretch}.tower,.tower.t2{height:auto;flex:none}.tower.t1{flex:1}.bridge,.t2 .sign{display:none}
+ .t2 .face{border-radius:0;padding-bottom:10px!important}
+ .sign{margin-bottom:16px;padding:.35em .9em}
+ .stops{gap:0;padding:4px;max-width:calc(100vw - 16px)}.stops button{padding:8px 8px;font-size:12px}
+ .mob{display:inline!important}
+ .walker{left:2%}
 }
-@media(prefers-reduced-motion:reduce){.go svg{animation:none}}
+@media(prefers-reduced-motion:reduce){.go svg{animation:none}.bld .lit{transition:none}}
 </style>
 </head>
 <body>
-<nav class="nav">
-  <a class="logo" href="#top">chandler<i>.</i></a>
-  <a class="l" href="#walk">The walk</a><a class="l" href="#now">Now</a><a class="l hi" href="#links">Say hi</a>
-</nav>
+<nav class="nav"><a class="logo" href="#top">chandler<i>.</i></a><a class="hi" href="#links">Say hi</a></nav>
 
-<section class="intro" id="top"><div>
+<header class="hero" id="top"><div>
   <img src="assets/chandler.webp" alt="Chandler Thomlison">
   <h1>Hi, I'm Chandler<i>.</i></h1>
-  <p>I make things that leave people happier than they found them. Max and I will walk you through how I got here.</p>
+  <p>Max and I will walk you down the street, newest work first. Four buildings, then you can say hi.</p>
   <a class="go" href="#walk"><span>Start walking</span><svg width="22" height="22" viewBox="0 0 22 22"><path d="M4 8l7 7 7-7" stroke="#6B8790" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg></a>
-</div></section>
+</div></header>
 
 <section class="walk" id="walk">
-  <div class="stage" id="stage">
-    <div class="sun" id="sun"></div>
-    <div class="layer" id="L0"></div>
-    <div class="layer" id="L1"></div>
-    <div class="layer" id="L2"></div>
-    <div class="layer" id="L3">
-      <div class="card" data-x="0.62"><div class="when">2010 – 2012</div><h2>Keeping the lights on.</h2><p>Servers, scripts, and a lot of PowerShell.</p></div>
-      <div class="card" data-x="1.6"><div class="when">2012 – 2022 · Dallas</div><h2>A decade in cloud consulting.</h2><p>At Avanade and 3Cloud I designed and ran Azure infrastructure, built managed services offerings, and went from consultant to running a practice.</p><p class="fine">Client names on the buildings are placeholders.</p></div>
-      <div class="card dark" data-x="2.62"><div class="when">2021 – 2026 · Co-Founder &amp; CEO</div><h2>Sparkball.</h2><div class="vid"><video src="assets/sparkball-clip.mp4" poster="assets/sparkball.webp" autoplay muted loop playsinline aria-label="Sparkball gameplay"></video></div><div class="st"><span><b>$10M+</b> raised</span><span><b>161,387</b> wishlists</span><span><b>4.8/5</b> fun</span></div><p style="margin-top:8px">A 4v4 sport brawler from Opti Games. <a href="https://store.steampowered.com/search/?term=Sparkball" style="color:#FFC84A">Watch the trailer ↗</a></p></div>
-      <div class="card" data-x="3.6"><div class="when">2025</div><h2>Talking to AI.</h2><p>I started talking to an AI about nearly everything, and noticed where it helped and where it got in the way.</p></div>
-      <div class="card" data-x="4.55"><div class="when">2026 · Founder</div><h2>Live Opti.</h2><p>A personal AI that remembers you. It feels good to be heard, and even better to be remembered.</p><a class="b" href="#now">The problem and the fix ↓</a></div>
-      <div class="card dark" data-x="5.5"><div class="when">Now</div><h2>Data &amp; AI Lead.</h2><p>I help teams license their data to AI labs, safely, and without accidentally signing their life away.</p></div>
+ <div class="stage" id="stage">
+  <div class="layer far" id="far"></div>
+  <div class="layer mid" id="mid"></div>
+  <div class="road" id="road"></div>
+  <div class="layer world" id="world">
+
+   <article class="bld imp" data-c="0" aria-label="Now: Data & AI">
+    <div class="sign lit"><small>Now · Data &amp; AI Lead</small><b>Data & AI<i>.</i></b></div>
+    <div class="face">
+     <i class="ant"></i>
+     <i class="cube" style="right:9%;bottom:calc(100% + 40px);background:var(--lift)"></i><i class="cube" style="right:15%;bottom:calc(100% + 76px);background:var(--sky);width:12px;height:12px"></i><i class="cube" style="right:7%;bottom:calc(100% + 110px);background:var(--lift);width:10px;height:10px"></i>
+     <div class="pane big lit"><h2>I help teams license their data to AI labs<i>.</i></h2><p>Safely, fairly, and without anyone accidentally signing their life away. It's the unglamorous plumbing that decides who gets paid and what a model is allowed to learn.</p><svg class="flow xtra" viewBox="0 0 420 110" aria-hidden="true"><g fill="#F2A93B"><rect x="6" y="34" width="30" height="30" rx="6"/><rect x="42" y="20" width="30" height="30" rx="6" fill="#FFC84A"/><rect x="42" y="56" width="30" height="30" rx="6" fill="#5FB8EE"/><rect x="78" y="40" width="30" height="30" rx="6"/></g><text x="57" y="106" text-anchor="middle" font-family="Albert Sans" font-size="13" fill="#3D5A62">your data</text><path d="M120 55h58" stroke="#0F3038" stroke-width="3" stroke-dasharray="6 6"/><path d="M176 47l10 8-10 8" fill="#0F3038"/><path d="M210 18l34 12v24c0 22-16 34-34 40-18-6-34-18-34-40V30z" fill="#5FB8A0"/><path d="M196 56l10 10 20-22" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="210" y="106" text-anchor="middle" font-family="Albert Sans" font-size="13" fill="#3D5A62">cleared</text><path d="M252 55h58" stroke="#0F3038" stroke-width="3" stroke-dasharray="6 6"/><path d="M308 47l10 8-10 8" fill="#0F3038"/><rect x="330" y="30" width="80" height="58" rx="8" fill="#0F3038"/><path d="M340 30l30-20 30 20" fill="#0F3038"/><circle cx="370" cy="58" r="12" fill="none" stroke="#FFC84A" stroke-width="3"/><circle cx="370" cy="58" r="4" fill="#FFC84A"/><text x="370" y="106" text-anchor="middle" font-family="Albert Sans" font-size="13" fill="#3D5A62">AI lab</text></svg></div>
+     <div class="trio">
+      <div class="pane lit"><h3>Price it</h3><p>What a dataset is worth to a lab, and why.</p></div>
+      <div class="pane lit"><h3>Clear it</h3><p>Rights, consent and terms that hold up.</p></div>
+      <div class="pane lit"><h3>Ship it</h3><p>Delivery that keeps data where it belongs.</p></div>
+     </div>
+     <i class="door"></i>
     </div>
-    <div class="walker" id="walker" aria-label="Chandler walking with Max">
-      <svg viewBox="0 0 110 100">
-        <g id="legs"><rect id="lg1" x="20" y="58" width="8" height="30" rx="4" fill="#2E4A6B"/><rect id="lg2" x="30" y="58" width="8" height="30" rx="4" fill="#24405F"/></g>
-        <rect x="14" y="22" width="30" height="42" rx="14" fill="#41608A"/>
-        <circle cx="29" cy="12" r="11" fill="#C98A64"/>
-        <path d="M18 9a11 11 0 0 1 22 0c-6-3-14-3-22 0z" fill="#5A3B28"/>
-        <line x1="42" y1="40" x2="66" y2="66" stroke="#B9CDD2" stroke-width="2"/>
-        <g id="dog"><ellipse cx="80" cy="78" rx="20" ry="11" fill="#F2A93B"/><rect id="dl1" x="66" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><rect id="dl2" x="88" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><circle cx="98" cy="66" r="11" fill="#F2A93B"/><ellipse cx="92" cy="68" rx="4" ry="8" fill="#D88A22"/><circle cx="101" cy="64" r="1.8" fill="#0A2833"/><ellipse cx="107" cy="69" rx="3" ry="2.2" fill="#0A2833"/><path d="M60 72q-8-10 0-16" stroke="#F2A93B" stroke-width="5" fill="none" stroke-linecap="round" id="tail"/><rect x="88" y="73" width="8" height="3" rx="1.5" fill="#FF6D5A"/></g>
-      </svg>
+   </article>
+
+   <article class="bld opti" data-c="1" aria-label="Also: Live Opti">
+    <div class="roof"><div class="maxwin"><img src="assets/max.png" alt="Max, the golden retriever behind Opti"></div><div class="roofname"><small>Also · Founder · 2026</small>Live Opti<i>.</i></div></div>
+    <div class="face">
+     <div class="pane prob lit"><h2>Here's the problem.</h2><p>Every chat starts from zero, so you explain yourself again and again. <span class="xtra">Switch apps or models and you start over.</span></p></div>
+     <div class="pane fix lit"><h2>Here's the fix.</h2><p>Opti is a personal AI that remembers you. Your context lives with you, not the model, so it moves with you.</p></div>
+     <div class="vows lit"><span>Never presumes</span><span>Never algorithms you</span><span class="xtra">Never replaces a human</span></div>
+     <i class="door"></i>
     </div>
-    <div class="hud" aria-hidden="true"><b id="yr">2010</b><span id="cn">Systems</span></div>
-    <div class="dots" id="dots" aria-hidden="true"></div>
+    <a class="mat" href="https://liveopti.ai/">liveopti.ai ↗</a>
+   </article>
+
+   <article class="bld spark" data-c="2" aria-label="Before: Sparkball">
+    <div class="face">
+     <i class="flag" style="left:18%;--c:var(--lift)"></i><i class="flag" style="left:50%;--c:var(--sky);height:60px"></i><i class="flag" style="right:18%;--c:var(--mint)"></i>
+     <div class="tx lit">
+      <div class="role">Before · Co-Founder &amp; CEO, Opti Games · 2021–2026</div>
+      <h2>Sparkball<i>.</i></h2>
+      <p style="margin-top:.6em">A 4v4 sport brawler: part soccer, part fighting game, all chaos. We grew a studio and put it in front of a lot of players.</p>
+      <a class="ticket" href="https://store.steampowered.com/search/?term=Sparkball">Watch the trailer ↗</a>
+     </div>
+     <div class="lit">
+      <div class="jumbo"><video src="assets/sparkball-clip.mp4" poster="assets/sparkball.webp" autoplay muted loop playsinline aria-label="Sparkball gameplay"></video></div>
+      <div class="score"><div><b>$10M+</b>raised</div><div><b>161K</b>wishlists</div><div><b>4.8</b>/5 fun</div></div>
+     </div>
+     <i class="door"></i>
+    </div>
+   </article>
+
+   <article class="bld cons" data-c="3" aria-label="Before that: consulting">
+    <div class="tower t1">
+     <div class="sign lit"><small>Before that · 2012–2021</small><b>Avanade<i>.</i></b></div>
+     <div class="face">
+      <div class="pane role lit"><div class="yr">Senior Consultant → Manager, Innovation &amp; Offerings</div><h3>Nine years in cloud consulting.</h3><p>Designed and ran Azure infrastructure for big companies, then built the offerings the sales teams took to market.</p></div>
+      <div class="pane dir lit"><b>DIRECTORY</b><span>Lonestar Gridworks<em>FL 12</em></span><span>Brazos Health Partners<em>FL 9</em></span><span>Cottonwood Bank<em>FL 7</em></span><span class="xtra">Redbird Energy<em>FL 4</em></span><small>Tenant names are placeholders.</small></div>
+      <i class="door"></i>
+     </div>
+    </div>
+    <i class="bridge"></i>
+    <div class="tower t2">
+     <div class="sign lit"><small>2021–2022</small><b>3Cloud<i>.</i></b></div>
+     <div class="face">
+      <div class="pane role lit"><div class="yr"><span class="mob" style="display:none">3Cloud, 2021–2022 · </span>Solutions Director, Managed Services</div><h3>Ran the practice.</h3><p>Kept customers' Azure estates healthy, month after month.</p></div>
+      <div class="pane dir lit xtra"><b>DIRECTORY</b><span>Northline Freight<em>FL 6</em></span><span>Mesa Grocers<em>FL 3</em></span></div>
+     </div>
+    </div>
+   </article>
+
+   <div class="post" id="post"><a href="#links">Say hi</a><i></i></div>
   </div>
+  <div class="walker" id="walker" role="img" aria-label="Chandler walking with Max">
+   <svg viewBox="0 0 110 100"><g><rect id="lg1" x="20" y="58" width="8" height="30" rx="4" fill="#2E4A6B"/><rect id="lg2" x="30" y="58" width="8" height="30" rx="4" fill="#24405F"/></g><rect x="14" y="22" width="30" height="42" rx="14" fill="#41608A"/><circle cx="29" cy="12" r="11" fill="#C98A64"/><path d="M18 9a11 11 0 0 1 22 0c-6-3-14-3-22 0z" fill="#5A3B28"/><line x1="42" y1="40" x2="66" y2="66" stroke="#6B8790" stroke-width="2"/><ellipse cx="80" cy="78" rx="20" ry="11" fill="#F2A93B"/><rect id="dl1" x="66" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><rect id="dl2" x="88" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><circle cx="98" cy="66" r="11" fill="#F2A93B"/><ellipse cx="92" cy="68" rx="4" ry="8" fill="#D88A22"/><circle cx="101" cy="64" r="1.8" fill="#0A2833"/><ellipse cx="107" cy="69" rx="3" ry="2.2" fill="#0A2833"/><path id="tail" d="M60 72q-8-10 0-16" stroke="#F2A93B" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="88" y="73" width="8" height="3" rx="1.5" fill="#FF6D5A"/></svg>
+  </div>
+  <div class="layer fg" id="fg"></div>
+  <nav class="stops" id="stops" aria-label="Jump to a building"><button type="button">Data & AI</button><button type="button">Live Opti</button><button type="button">Sparkball</button><button type="button">Consulting</button></nav>
+ </div>
 </section>
 
-<section class="band now" id="now"><div class="in">
-  <h2>Where the walk ends up: Live Opti<i>.</i></h2>
-  <div class="pf">
-    <div class="p"><h3>Here's the problem.</h3><p>Every chat starts from zero, so you explain yourself again and again. Search filters by price and bedrooms and misses that you need somewhere to walk the dog. Switch models, and you start over.</p></div>
-    <div class="f"><h3>Here's the fix.</h3><p>Opti is the personal context layer between your life and everything it touches. It listens, it remembers, and your context sits apart from the model, so it moves with you.</p></div>
-  </div>
-  <div class="vows">
-    <div><b>Never presumes</b><p>Builds understanding over time. No guilt-trips.</p></div>
-    <div><b>Never algorithms you</b><p>Your life never becomes the product.</p></div>
-    <div><b>Never replaces a human</b><p>A friend with a great memory, who knows when to send you to people.</p></div>
-  </div>
-  <p style="margin-top:28px"><a href="https://liveopti.ai/" style="color:#FFC84A;font-weight:700">Meet Opti at liveopti.ai ↗</a></p>
-</div></section>
-
-<footer class="band foot" id="links"><div class="in">
+<footer class="foot" id="links"><div class="in">
   <h2>Say hi.</h2>
   <div class="links">
     <a href="https://liveopti.ai/">liveopti.ai <span>↗</span></a>
@@ -161,10 +260,9 @@ p{margin:0 0 12px;color:var(--body)}
   <div class="res">
     <div><small>Now</small><b>Data &amp; AI Lead</b><span>Data & AI</span></div>
     <div><small>2026 – now</small><b>Founder</b><span>Live Opti</span></div>
-    <div><small>2021 – 2026</small><b>Co-Founder &amp; CEO</b><span>Opti Games</span></div>
+    <div><small>2021 – 2026</small><b>Co-Founder &amp; CEO</b><span>Opti Games (Sparkball)</span></div>
     <div><small>2021 – 2022</small><b>Solutions Director</b><span>3Cloud</span></div>
     <div><small>2012 – 2021</small><b>Manager, Innovation &amp; Offerings</b><span>Avanade</span></div>
-    
     <div><small>Education</small><b>MBA, LSU Shreveport</b><span>BA, Southern Methodist University</span></div>
   </div>
 </div></footer>
@@ -172,63 +270,48 @@ p{margin:0 0 12px;color:var(--body)}
 <script>
 {
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const stage=document.getElementById("stage"),walk=document.getElementById("walk");
-const L=[0,1,2,3].map(i=>document.getElementById("L"+i));
-const speed=still?[1,1,1,1]:[.18,.45,.75,1];
-const SPAN=6.2,END=5.7,START=.62;
-const stops=[[.62,2010,"Systems"],[1.6,2012,"Consulting"],[2.62,2021,"Sparkball"],[3.6,2025,"Talking to AI"],[4.55,2026,"Live Opti"],[5.5,"Now","Data & AI"]];
-const skies=[[0,[221,235,240]],[.45,[169,214,238]],[.8,[246,207,140]],[1,[242,160,107]]];
-const dots=document.getElementById("dots");dots.innerHTML=stops.map(()=>"<i></i>").join("");
-const signs=["Lonestar Gridworks","Cottonwood Bank","Brazos Health","Redbird Energy"];
-let W=0,H=0,G=0;
-function hill(w,h,amp,base,step,color,seed){let d=`M0 ${h}`;let x=0,i=seed;d+=` L0 ${base}`;
-  while(x<w){const nx=x+step;const cy=base-amp*(.6+.4*Math.sin(i*1.7));d+=` Q${x+step/2} ${cy} ${nx} ${base+amp*.15*Math.cos(i)}`;x=nx;i++}
-  return `<svg class="hill" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" preserveAspectRatio="none"><path d="${d} L${w} ${h}Z" fill="${color}"/></svg>`}
-function peaks(w,h,base,color,seed){let d=`M0 ${h} L0 ${base}`;let x=0,i=seed;while(x<w){const s=180+90*Math.abs(Math.sin(i*2.3));d+=` L${x+s/2} ${base-110-70*Math.abs(Math.cos(i*1.3))} L${x+s} ${base}`;x+=s;i++}
-  return `<svg class="hill" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" preserveAspectRatio="none"><path d="${d} L${w} ${h}Z" fill="${color}"/></svg>`}
-const art={
-pylons:`<svg width="260" height="200" viewBox="0 0 260 200"><g stroke="#3D5D66" stroke-width="4" fill="none"><path d="M40 200L60 40L80 200M48 140h24M52 100h16M30 60h60"/><path d="M180 200L200 40L220 200M188 140h24M192 100h16M170 60h60"/></g><path d="M30 60Q130 100 170 60M90 60Q160 96 230 60" stroke="#24405F" stroke-width="2" fill="none"/><circle cx="60" cy="34" r="5" fill="#FF6D5A"/><circle cx="200" cy="34" r="5" fill="#FF6D5A"/></svg>`,
-city:()=>`<svg width="430" height="300" viewBox="0 0 430 300">${[[0,120,80,"#41608A"],[90,60,100,"#2E4A6B"],[200,150,90,"#5A7FA8"],[300,90,110,"#24405F"]].map(([x,y,w,c],k)=>`<rect x="${x}" y="${y}" width="${w}" height="${300-y}" fill="${c}"/>${Array.from({length:Math.floor((280-y)/26)},(_,r)=>Array.from({length:Math.floor(w/22)},(_,q)=>`<rect x="${x+8+q*22}" y="${y+40+r*26}" width="10" height="12" fill="${(r+q+k)%3?"#FFE7A8":"#9DBFC7"}"/>`).join("")).join("")}<rect x="${x-6}" y="${y-30}" width="${w+12}" height="24" rx="5" fill="#fff"/><text x="${x+w/2}" y="${y-13}" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="800" font-size="${w>95?12:10.5}" fill="#0F3038">${signs[k]}</text>`).join("")}</svg>`,
-stadium:`<svg width="440" height="230" viewBox="0 0 440 230"><path d="M10 230V110Q220 20 430 110V230Z" fill="#41608A"/><path d="M30 230V130Q220 60 410 130V230Z" fill="#5A7FA8"/>${Array.from({length:12},(_,i)=>`<circle cx="${60+i*29}" cy="${118-Math.sin(i/11*Math.PI)*38}" r="7" fill="${["#FF6D5A","#FFC84A","#5FB8EE","#5FB8A0"][i%4]}"/>`).join("")}<ellipse cx="220" cy="210" rx="190" ry="30" fill="#5FB8A0"/><ellipse cx="220" cy="210" rx="60" ry="10" fill="none" stroke="#fff" stroke-width="3"/><path d="M380 210v-50h30v50" stroke="#fff" stroke-width="5" fill="none"/><circle cx="250" cy="188" r="12" fill="#fff"/><path d="M250 176l4 8 8 4-8 4-4 8-4-8-8-4 8-4z" fill="#5FB8EE"/><path d="M60 40v-30l26 10-26 10" fill="#FF6D5A"/><path d="M380 40v-30l26 10-26 10" fill="#FFC84A"/><line x1="60" y1="10" x2="60" y2="80" stroke="#0F3038" stroke-width="3"/><line x1="380" y1="10" x2="380" y2="80" stroke="#0F3038" stroke-width="3"/></svg>`,
-rain:`<svg width="240" height="250" viewBox="0 0 240 250"><g fill="#7A9297"><circle cx="80" cy="50" r="34"/><circle cx="130" cy="40" r="42"/><circle cx="175" cy="56" r="30"/><rect x="50" y="50" width="150" height="36" rx="18"/></g>${Array.from({length:9},(_,i)=>`<line x1="${70+i*14}" y1="${100+(i%3)*12}" x2="${64+i*14}" y2="${118+(i%3)*12}" stroke="#5FB8EE" stroke-width="3" stroke-linecap="round"/>`).join("")}<rect x="100" y="200" width="44" height="44" fill="#FF6D5A"/><ellipse cx="122" cy="246" rx="70" ry="6" fill="#5FB8EE" opacity=".5"/></svg>`,
-hammock:`<svg width="380" height="260" viewBox="0 0 380 260"><rect x="50" y="90" width="16" height="170" fill="#8A5A3B"/><rect x="314" y="90" width="16" height="170" fill="#8A5A3B"/><g fill="#5FB8A0"><circle cx="40" cy="80" r="40"/><circle cx="80" cy="70" r="36"/><circle cx="300" cy="76" r="38"/><circle cx="342" cy="84" r="40"/></g><path d="M66 150Q190 230 314 150" stroke="#B98CD1" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="150" cy="168" r="12" fill="#C98A64"/><rect x="160" y="168" width="70" height="16" rx="8" fill="#41608A"/><text x="140" y="140" font-family="Gabarito,sans-serif" font-weight="700" font-size="18" fill="#0F3038">z z z</text></svg>`,
-observatory:`<svg width="300" height="330" viewBox="0 0 300 330"><rect x="70" y="170" width="160" height="160" fill="#0F3038"/><path d="M70 170a80 80 0 0 1 160 0z" fill="#E7F4F1"/><rect x="146" y="90" width="12" height="80" fill="#0F3038" transform="rotate(30 152 170)"/><rect x="132" y="250" width="36" height="80" rx="18" fill="#FFC84A"/>${Array.from({length:7},(_,i)=>`<rect x="${120+((i*37)%110)}" y="${70-i*12}" width="${14-i}" height="${14-i}" rx="3" fill="${i%2?"#FFC84A":"#5FB8EE"}" transform="rotate(${i*12} ${127+((i*37)%110)} ${77-i*12})"/>`).join("")}<circle cx="100" cy="210" r="8" fill="#FFC84A"/><circle cx="200" cy="210" r="8" fill="#FFC84A"/></svg>`
-};
-const marks=[[0.9,"pylons"],[1.9,"city"],[2.9,"stadium"],[3.85,"rain"],[4.85,"hammock"],[5.8,"observatory"]];
+const $=id=>document.getElementById(id);
+const stage=$("stage"),walk=$("walk"),world=$("world"),far=$("far"),mid=$("mid"),fg=$("fg"),road=$("road");
+const blds=[...world.querySelectorAll(".bld")],btns=[...$("stops").children];
+const pts=[-.62,0,1,2,3,3.62],HOLD=1.3,MOVES=pts.length-1,HOLDS=pts.length-2,T=MOVES+HOLDS*HOLD;
+walk.style.height=(100+T*42)+"vh";
+function track(p){let u=p*T;for(let k=0;k<MOVES;k++){if(u<=1){const e=u*u*(3-2*u);return{pos:pts[k]+(pts[k+1]-pts[k])*e,mv:Math.sin(Math.PI*u)}}u-=1;if(k<HOLDS){if(u<=HOLD)return{pos:pts[k+1],mv:0};u-=HOLD}}return{pos:pts[MOVES],mv:0}}
+let W,H,G,CX,BW;
 function build(){
-  W=innerWidth;H=stage.clientHeight;G=Math.round(H*(W<800?.22:.23));stage.style.setProperty("--g",G+"px");
-  const travel=(END-START)*W;
-  L.forEach((l,i)=>{l.style.width=(W+travel*speed[i]+W)+"px"});
-  const w0=W+travel*speed[0]+W,w1=W+travel*speed[1]+W,w3=W*SPAN+W;
-  L[0].innerHTML=peaks(w0,H,H-G-60,"#B8CFD5",1)+Array.from({length:6},(_,i)=>`<div class="cloud" style="left:${i*w0/6+40}px;top:${12+(i%3)*7}%;width:${90+(i%2)*50}px;height:${28+(i%2)*10}px"></div>`).join("");
-  L[1].innerHTML=hill(w1,H,70,H-G+10,420,"#7FA4AE",2);
-  const cards=[...L[3].querySelectorAll(".card")];
-  L[3].innerHTML=hill(w3,H,16,H-G+4,600,"#3D5D66",3)+`<div style="position:absolute;left:0;right:0;bottom:${G-46}px;height:10px;border-radius:5px;background:#4F717A"></div>`+Array.from({length:Math.round(w3/90)},(_,i)=>`<i style="position:absolute;left:${i*90+(i*37)%60}px;bottom:${G-90-(i%4)*14}px;width:8px;height:8px;border-radius:50%;background:${["#FFC84A","#FF6D5A","#E7F4F1"][i%3]}"></i>`).join("")+marks.map(([x,k])=>{const a=art[k];return `<div class="mark" style="left:${x*W}px">${typeof a==="function"?a():a}</div>`}).join("");
-  cards.forEach(c=>{c.style.left=(+c.dataset.x*W)+"px";L[3].appendChild(c)});
-  L[3].querySelectorAll(".mark svg").forEach(s=>{const sc=Math.min(1,W<800?.62:H/820*1.15);s.setAttribute("width",s.getAttribute("width")*sc);s.removeAttribute("height")});
-  L[2].innerHTML=hill(W+travel*speed[2]+W,H,46,H-G-6,360,"#5D8590",4);
-  L[2].style.zIndex=1;L[3].style.zIndex=2;
+  W=innerWidth;H=stage.clientHeight;const small=W<760;
+  G=Math.round(H*(small?.15:.17));CX=small?.5:.56;BW=small?W*.92:Math.min(1120,W*.78);
+  const top=small?70:84,bh=H-G-top-(small?70:10);
+  stage.style.setProperty("--g",G+"px");stage.style.setProperty("--bh",bh+"px");stage.style.setProperty("--bw",BW+"px");
+  blds.forEach((b,i)=>b.style.left=(i*W+CX*W-BW/2)+"px");
+  $("post").style.left=(3.62*W+W*.5)+"px";
+  const span=6*W;
+  far.style.width=mid.style.width=fg.style.width=span+"px";
+  far.innerHTML=Array.from({length:Math.ceil(span/70)},(_,i)=>{const h=(.16+.22*Math.abs(Math.sin(i*1.9)))*H;return `<i style="left:${i*70}px;bottom:${G+H*.1}px;width:${56+(i%3)*10}px;height:${h}px;background:#C6DAE2;border-radius:4px 4px 0 0"></i>`}).join("");
+  mid.innerHTML=Array.from({length:Math.ceil(span/230)},(_,i)=>{const s=70+(i%3)*24,x=i*230+(i*53)%90;return `<i style="left:${x+s/2-5}px;bottom:${G}px;width:10px;height:${s*.9}px;background:#8A6A4B"></i><i style="left:${x}px;bottom:${G+s*.6}px;width:${s}px;height:${s}px;border-radius:50%;background:${i%2?"#7FBFA9":"#5FB8A0"}"></i>`}).join("");
+  fg.innerHTML=Array.from({length:Math.ceil(span/320)},(_,i)=>{const x=i*320+(i*71)%140;return i%4==3?`<i style="left:${x}px;bottom:${G*.42}px;width:16px;height:30px;border-radius:8px 8px 2px 2px;background:#FF6D5A"></i>`:`<i style="left:${x}px;bottom:${G*.34}px;width:${70+(i%3)*30}px;height:${34+(i%2)*12}px;border-radius:40px 40px 6px 6px;background:${i%2?"#4E9C84":"#5FB8A0"}"></i>`}).join("");
   frame();
 }
-function mix(a,b,t){return a.map((v,i)=>Math.round(v+(b[i]-v)*t))}
-let legs=[document.getElementById("lg1"),document.getElementById("lg2"),document.getElementById("dl1"),document.getElementById("dl2")];
+const legs=["lg1","lg2","dl1","dl2"].map($),tail=$("tail");
+let last=-1;
 function frame(){
-  const r=walk.getBoundingClientRect();const total=walk.offsetHeight-innerHeight;const p=Math.min(1,Math.max(0,-r.top/total));
-  const travel=(END-START)*W;
-  L.forEach((l,i)=>l.style.transform=`translateX(${-p*travel*speed[i]}px)`);
-  let k=0;while(k<skies.length-2&&p>skies[k+1][0])k++;const t=(p-skies[k][0])/(skies[k+1][0]-skies[k][0]);const c=mix(skies[k][1],skies[k+1][1],Math.min(1,Math.max(0,t)));
-  stage.style.setProperty("--skyc",`rgb(${c})`);
-  const sun=document.getElementById("sun");const sx=W*(.15+.7*p),sy=H*(.42-.3*Math.sin(Math.PI*Math.min(1,p*1.15)));sun.style.transform=`translate(${sx}px,${sy}px)`;
-  const pos=START+p*(END-START);let s=0;stops.forEach((st,i)=>{if(pos>=st[0]-.45)s=i});
-  document.getElementById("yr").textContent=stops[s][1];document.getElementById("cn").textContent=stops[s][2];
-  [...dots.children].forEach((d,i)=>d.classList.toggle("on",i===s));
-  if(!still){const a=Math.sin(p*travel/22)*22;legs[0].setAttribute("transform",`rotate(${a} 24 60)`);legs[1].setAttribute("transform",`rotate(${-a} 34 60)`);legs[2].setAttribute("transform",`rotate(${-a} 69 82)`);legs[3].setAttribute("transform",`rotate(${a} 91 82)`)}
+  const r=walk.getBoundingClientRect(),total=walk.offsetHeight-innerHeight;const p=Math.min(1,Math.max(0,-r.top/total));
+  const {pos,mv}=track(p);const x=pos*W;
+  world.style.transform=`translateX(${-x}px)`;
+  far.style.transform=`translateX(${-x*(still?1:.22)}px)`;
+  mid.style.transform=`translateX(${-x*(still?1:.55)}px)`;
+  fg.style.transform=`translateX(${-x*(still?1:1.25)}px)`;
+  road.style.setProperty("--dash",(-x)+"px");
+  const c=Math.max(0,Math.min(3,Math.round(pos)));
+  blds.forEach((b,i)=>{b.classList.toggle("on",Math.abs(pos-i)<.55);b.style.setProperty("--k",Math.max(-1,Math.min(1,pos-i)))});
+  if(c!==last){btns.forEach((b,i)=>b.classList.toggle("on",i===c));last=c}
+  if(!still){const a=Math.sin(x/26)*24*Math.min(1,mv*3);legs[0].setAttribute("transform",`rotate(${a} 24 60)`);legs[1].setAttribute("transform",`rotate(${-a} 34 60)`);legs[2].setAttribute("transform",`rotate(${-a} 69 82)`);legs[3].setAttribute("transform",`rotate(${a} 91 82)`);tail.setAttribute("transform",`rotate(${mv?0:Math.sin(performance.now()/120)*12} 60 72)`)}
 }
+btns.forEach((b,i)=>b.addEventListener("click",()=>{const u=(i+1)+i*HOLD+HOLD/2;const total=walk.offsetHeight-innerHeight;scrollTo({top:walk.offsetTop+u/T*total,behavior:still?"auto":"smooth"})}));
 let tick=false;
 addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(()=>{frame();tick=false})}},{passive:true});
 addEventListener("resize",build);build();
-const m=document.getElementById("mail");
-m.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("chandler@liveopti.com");m.lastElementChild.textContent="Copied"}catch{m.lastElementChild.textContent="Select to copy"}});
+if(!still)setInterval(()=>{if(track(Math.min(1,Math.max(0,-walk.getBoundingClientRect().top/(walk.offsetHeight-innerHeight)))).mv===0)frame()},120);
+const m=$("mail");m.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("chandler@liveopti.com");m.lastElementChild.textContent="Copied"}catch{m.lastElementChild.textContent="Select to copy"}});
 }
 </script>
 </body>
