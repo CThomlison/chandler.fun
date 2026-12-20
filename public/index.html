@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandler, About layout 3: banner, bars transition</title>
+<title>Chandler, About 1: card matches the house, preview transition</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -248,6 +248,58 @@ a.mx{display:inline-block;margin-left:8px;font:600 14px "Albert Sans",sans-serif
 .mt i{position:absolute;top:8px;width:13px;height:13px;margin-left:-6.5px;border-radius:50%;background:#0A2833;border:2.5px solid var(--gold);box-sizing:border-box}
 .mt b{position:absolute;top:0;width:30px;height:30px;margin-left:-15px;border-radius:50%;background:#fff;border:2px solid var(--gold);overflow:hidden}
 .mt b img{width:100%;height:100%;object-fit:cover}
+
+.pane.hero.cx{padding:0!important;align-items:center;justify-content:stretch}
+.cx .wrap{display:grid!important;box-sizing:border-box;width:100%!important;max-width:none!important;min-height:100%;background:#fff;border-radius:1.1em;box-shadow:0 .9em 2.4em rgba(10,40,51,.13);padding:1.5em 1.8em;align-content:center;grid-template-columns:minmax(0,1fr)}
+.cx .hd{display:flex;align-items:center;gap:.9em}
+.cx img{width:4em!important;border:.17em solid var(--gold)!important;aspect-ratio:1;border-radius:50%}
+.cx h1{font-size:2.15em!important;line-height:.98;letter-spacing:-.02em}
+.cx .sub{margin:.3em 0 0!important;font:500 .72em "IBM Plex Mono",monospace!important;color:var(--soft)!important}
+.cx .intro{font-size:1em!important;line-height:1.5;color:#24454D!important;margin:1em 0 0!important;max-width:none!important}
+.cx dl{font-size:.9em;margin:0}
+.cx dl div{display:grid;grid-template-columns:7.5em 1fr;gap:.8em;padding:.6em 0;border-top:1px solid #E6ECEE}
+.cx dt{color:var(--soft)}.cx dd{font-weight:600;color:var(--ink)}
+.cx .tl2{gap:1.6em;margin-top:1.2em}.cx .tl2 a,.cx .tl2 button{font-size:1em}
+.cx a.mx{font-size:.9em}
+/* 1: same height as the house, wide, two columns */
+.cm .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-areas:"hd dl" "in dl" "lk dl";column-gap:2.2em;align-content:center}
+.cm .hd{grid-area:hd}.cm .intro{grid-area:in}.cm .tl2{grid-area:lk}.cm dl{grid-area:dl;align-self:center}
+/* 2: big card filling the open space */
+.cb .wrap{padding:2em 2.4em;align-content:space-evenly}
+.cb h1{font-size:2.6em!important}.cb img{width:4.6em!important}.cb .intro{font-size:1.12em!important}
+.cb dl{display:grid;grid-template-columns:1fr 1fr;gap:0 2em;margin-top:1.2em}.cb dl div{grid-template-columns:1fr;gap:.1em}.cb dl div:last-child{grid-column:1/-1}
+/* 3: stands on the lawn, roof-blue header */
+.ch .wrap{padding:0;overflow:hidden;align-content:stretch;grid-template-rows:auto 1fr auto;border-radius:1.1em 1.1em .4em .4em;box-shadow:0 .5em 0 -.15em rgba(47,94,74,.28),0 1em 2em rgba(10,40,51,.12)}
+.ch .hd{background:#41608A;padding:1.2em 1.7em;color:#fff}.ch h1{color:#fff}.ch .sub{color:#CFE0F0!important}.ch img{border-color:#FFC84A!important}
+.ch .bd{padding:.2em 1.7em 0;align-self:center}.ch .intro{margin-top:.2em!important}.ch .tl2{padding:0 1.7em 1.3em;margin-top:.8em}
+@media(max-width:760px){.pane.hero.cx{font-size:15px;padding:8px 14px!important;align-items:center}.cx .wrap{display:block!important;min-height:0}.cx dl{display:none}.cx h1{font-size:1.9em!important}.ch .hd{padding:1em}.ch .bd{padding:0 1em}.ch .tl2{padding:0 1em 1em}}
+
+#wipe{color:#0F3038}#wipe.dk{color:#F3F7F6}
+#wipe small{color:#B06F0C}#wipe.dk small{color:var(--lift)}
+#wbg{position:absolute;inset:0;overflow:hidden}
+.wst,.wwk{position:absolute;left:0;right:0;bottom:0}
+.wst svg{display:block;width:100%;height:100%}
+.wwk .ww{position:absolute;left:24%;bottom:calc(var(--h)*.12);width:calc(var(--h)*.34);transform:translateX(-50%)}
+.ww svg{display:block;width:100%;height:auto;overflow:visible}
+.ww .lg{animation:wleg .44s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 0}
+@keyframes wleg{from{transform:rotate(-22deg)}to{transform:rotate(22deg)}}
+.wc{position:relative;z-index:2}
+.ws-preview{place-items:start center!important}.ws-preview .wc{margin-top:16vh}
+.ws-level .wc{background:#fff;color:#0F3038;padding:34px 48px 26px;border-radius:24px;box-shadow:0 20px 50px rgba(10,40,51,.18);margin-top:-14vh}
+.ws-level .wc small{color:#B06F0C!important}.ws-level .wc b{font-size:clamp(48px,6.5vw,100px)!important}
+.wr{margin:10px 0 0;font:600 17px "Albert Sans",sans-serif;color:#3D5A62}
+.mt::before{background:rgba(15,48,56,.2)!important}.dk .mt::before,.ws-level .mt::before{background:rgba(15,48,56,.2)!important}.dk:not(.ws-level) .mt::before{background:rgba(243,247,246,.3)!important}
+.mt i{background:#fff!important}
+.mapt{width:min(820px,86vw)!important;height:140px!important;margin-top:44px!important}
+.mapt::before{top:auto!important;bottom:30px;height:4px!important;background:repeating-linear-gradient(90deg,rgba(15,48,56,.35) 0 10px,transparent 10px 18px)!important}
+.dk .mapt::before{background:repeating-linear-gradient(90deg,rgba(243,247,246,.5) 0 10px,transparent 10px 18px)!important}
+.mapt i{top:auto!important;bottom:0;width:64px!important;height:auto!important;margin-left:-32px!important;border:0!important;background:none!important;border-radius:0!important;display:flex;flex-direction:column;align-items:center;gap:4px}
+.mapt i svg{width:48px;height:48px;margin-bottom:30px;filter:drop-shadow(0 3px 0 rgba(10,40,51,.15))}
+.mapt i::after{content:"";position:absolute;bottom:24px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--gold);box-sizing:border-box}
+.mapt em{position:absolute;bottom:-4px;font:500 12px "IBM Plex Mono",monospace;font-style:normal;white-space:nowrap;opacity:.8}
+.mapt b{top:auto!important;bottom:84px;width:44px!important;height:44px!important;margin-left:-22px!important}
+@media(max-width:760px){.mapt em{display:none}.mapt i svg{width:34px;height:34px}.ws-level .wc{padding:22px 24px;margin:0 16px}}
+@media(prefers-reduced-motion:reduce){.ww .lg{animation:none}}
 </style>
 </head>
 <body>
@@ -255,8 +307,7 @@ a.mx{display:inline-block;margin-left:8px;font:600 14px "Albert Sans",sans-serif
 
 <div class="track" id="track"><div class="stage" id="stage">
 <div class="panes" id="panes">
-<section class="pane hero g1 lban wide" id="top"><div class="wrap"><div class="lft"><div class="who"><img src="assets/chandler.webp" alt="Chandler Thomlison"><div><h1>Chandler Thomlison<i>.</i></h1><p class="sub">Data, AI and games</p></div></div>
-   <p class="intro">I've worked across enterprise cloud, games and AI since 2012. These days it's data and AI.</p><div class="tl2"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn <span>↗</span></a><a class="res" href="#">Résumé <span>↗</span></a><button type="button" class="mail">Email <span>copy</span></button></div></div><dl><div><dt>Now</dt><dd>Data &amp; AI lead</dd></div><div><dt>Building</dt><dd>Something new, in stealth</dd></div><div><dt>2021–2026</dt><dd>Co-founder &amp; CEO, Opti Games (Sparkball)</dd></div><div><dt>2012–2022</dt><dd>Azure consulting at Avanade and 3Cloud</dd></div><div><dt>Best friends</dt><dd>Max, golden retriever <a class="mx" href="#">Photos of Max ↗</a></dd></div></dl></div></section>
+<section class="pane hero cx cm" id="top"><div class="wrap"><div class="hd"><img src="assets/chandler.webp" alt="Chandler Thomlison"><div><h1>Chandler Thomlison<i>.</i></h1><p class="sub">Data, AI and games</p></div></div><p class="intro">I've worked across enterprise cloud, games and AI since 2012. These days it's data and AI.</p><dl><div><dt>Now</dt><dd>Data &amp; AI lead</dd></div><div><dt>Building</dt><dd>Something new, in stealth</dd></div><div><dt>2021–2026</dt><dd>Co-founder &amp; CEO, Opti Games (Sparkball)</dd></div><div><dt>2012–2022</dt><dd>Azure consulting at Avanade and 3Cloud</dd></div><div><dt>Best friends</dt><dd>Max, golden retriever <a class="mx" href="#">Photos of Max ↗</a></dd></div></dl><div class="tl2"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn <span>↗</span></a><a class="res" href="#">Résumé <span>↗</span></a><button type="button" class="mail">Email <span>copy</span></button></div></div></section>
 <section class="pane ch" id="c0"><div class="wrap"><div class="num">01</div><div class="l"><div class="scene-tag" style="--dotc:#0F3038"><i></i>Scene: the data library</div>
     <div class="kick">Now · Data &amp; AI Licensing</div>
     <h2>Data &amp; AI<i>.</i></h2>
@@ -300,7 +351,7 @@ a.mx{display:inline-block;margin-left:8px;font:600 14px "Albert Sans",sans-serif
 <div class="strip" id="strip" aria-hidden="true">
  <div id="cam"><div id="far"></div><div id="near"></div><div class="rider" id="rider"><svg viewBox="0 0 110 100" overflow="visible" aria-hidden="true"><rect class="lg" x="20" y="58" width="8" height="30" rx="4" fill="#2E4A6B"/><rect class="lg" x="30" y="58" width="8" height="30" rx="4" fill="#24405F"/><rect x="14" y="22" width="30" height="42" rx="14" fill="#41608A"/><circle cx="29" cy="12" r="11" fill="#C98A64"/><path d="M18 9a11 11 0 0 1 22 0c-6-3-14-3-22 0z" fill="#5A3B28"/><path d="M62 74q-10 -6 -8 -16" stroke="#E39A2E" stroke-width="5" fill="none" stroke-linecap="round"/><rect class="lg" x="66" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><rect class="lg" x="88" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><ellipse cx="80" cy="77" rx="20" ry="10.5" fill="#F2A93B"/><ellipse cx="93" cy="77" rx="8" ry="8.5" fill="#F7B44A"/><ellipse cx="95" cy="68" rx="7" ry="9" fill="#F2A93B"/><circle cx="99" cy="61" r="9.5" fill="#F2A93B"/><ellipse cx="107" cy="64" rx="6.5" ry="4.5" fill="#F7C46A"/><ellipse cx="113" cy="62.5" rx="2.3" ry="1.9" fill="#0A2833"/><path d="M106 67q2 5 5 1z" fill="#FF8A72"/><circle cx="101.5" cy="58.5" r="1.5" fill="#0A2833"/><path d="M95 54q-7 2 -6 11q1 4 4 3q4 -7 2 -14z" fill="#D88A22"/><rect x="90" y="63" width="5" height="10" rx="2" fill="#FF6D5A" transform="rotate(-25 92 68)"/><path d="M42 40Q66 60 92 66" stroke="#FF6D5A" stroke-width="1.8" fill="none"/></svg></div></div>
 </div>
-<script>window.TRANS="bars"</script><div id="wipe" class="wbars" aria-hidden="true"><i class="bar" style="top:0.0000%;height:16.8667%;background:#0A2833;--bc:#F2A93B"></i><i class="bar" style="top:16.6667%;height:16.8667%;background:#0F3038;--bc:#FF6D5A"></i><i class="bar" style="top:33.3333%;height:16.8667%;background:#0A2833;--bc:#5FB8A0"></i><i class="bar" style="top:50.0000%;height:16.8667%;background:#0F3038;--bc:#5FB8EE"></i><i class="bar" style="top:66.6667%;height:16.8667%;background:#0A2833;--bc:#B98CD1"></i><i class="bar" style="top:83.3333%;height:16.8667%;background:#0F3038;--bc:#FFC84A"></i><div class="wc"><small id="wk">START</small><b id="wn">About<i>.</i></b><span class="ld"><i></i><i></i><i></i></span></div></div><div id="fin"><div id="finsvg" aria-hidden="true"></div><div class="msg"><h2>Contact<i>.</i></h2><div class="tl2"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn <span>↗</span></a><a class="res" href="#">Résumé <span>↗</span></a><button type="button" class="mail">Email <span>copy</span></button></div></div></div><div id="start"><div id="startsvg" aria-hidden="true"></div></div>
+<script>window.TRANS="slide";window.WSTYLE="preview"</script><div id="wipe" class="ws-preview" aria-hidden="true"><div id="wbg"></div><div class="wc"><small id="wk">START</small><b id="wn">About<i>.</i></b><span class="mt"><i style="left:0%"></i><i style="left:20%"></i><i style="left:40%"></i><i style="left:60%"></i><i style="left:80%"></i><i style="left:100%"></i><b id="mtd" style="left:0%"><img src="assets/max.png" alt=""></b></span></div></div><div id="fin"><div id="finsvg" aria-hidden="true"></div><div class="msg"><h2>Contact<i>.</i></h2><div class="tl2"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn <span>↗</span></a><a class="res" href="#">Résumé <span>↗</span></a><button type="button" class="mail">Email <span>copy</span></button></div></div></div><div id="start"><div id="startsvg" aria-hidden="true"></div></div>
 </div></div>
 
 
@@ -697,8 +748,11 @@ ABOUTS.card_sign=()=>Object.assign(ABOUTS.porch(),{txt:{x0:730,x1:1520,y1:818,mo
 ABOUTS.lay_group=()=>Object.assign(ABOUTS.porch(430,150,0,true),{txt:{x0:770,x1:1520,y1:800,mob:430}});
 ABOUTS.lay_bubble=()=>Object.assign(ABOUTS.porch(330,1180,0,true),{txt:{x0:572,x1:1450,y1:664,mob:430}});
 ABOUTS.lay_banner=()=>Object.assign(ABOUTS.porch(330,1180,0,true),{txt:{x0:160,x1:1440,y1:420,mob:430}});
+ABOUTS.cx_match=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<760?570:800,txt:{hl:224,x0:740,x1:1430,y0:330,y1:790,mob:430,em:15}});
+ABOUTS.cx_big=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<760?570:800,txt:{hl:224,x0:760,x1:1410,y0:140,y1:800,mob:430,em:18}});
+ABOUTS.cx_stand=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<760?570:800,txt:{hl:224,x0:760,x1:1410,y0:250,y1:792,mob:430,em:17}});
 
-const END=ENDS.contact;const START=ABOUTS.lay_banner;const EX=START?.4:0;
+const END=ENDS.contact;const START=ABOUTS.cx_match;const EX=START?.4:0;
 const ZONES={sky:i=>i===4?END.sky:SETS.playful.sky(i),far:(i,U)=>i===4?END.far(U):SETS.playful.far(i,U),near:(i,U)=>i===4?END.near(U):SETS.playful.near(i,U)+(i===3?K.end(U,END.sign):"")};
 </script>
 <script>
@@ -730,7 +784,7 @@ function build(){
   measure();
   if(SV&&SV.txt){const t=SV.txt,H0=innerHeight,sc=Math.max(W/1600,H0/900),vis=900*W/H0,X=x=>vis<1600?(x-SV.vx)*sc:W/2+(x-800)*sc,Y=y=>H0-(900-y)*sc,hp=$("top");
     if(W<760)hp.style.cssText=`left:0;right:0;bottom:${Math.max(0,H0-Y(t.mob))}px`;
-    else hp.style.cssText=`left:${Math.max(0,X(t.x0))}px;right:${Math.max(0,W-X(t.x1))}px;bottom:${Math.max(0,H0-Y(t.y1))}px`;
+    else hp.style.cssText=`left:${Math.max(0,X(t.x0))}px;right:${Math.max(0,W-X(t.hl!=null?Math.min(t.x1,(vis<1600?SV.vx+vis:1600)-Math.max(30,t.hl-(vis<1600?SV.vx:0))):t.x1))}px;bottom:${Math.max(0,H0-Y(t.y1))}px;top:${t.y0!=null?Math.max(0,Y(t.y0)-nav.getBoundingClientRect().bottom):0}px`+(t.em?`;font-size:${(sc*t.em).toFixed(2)}px`:"");
     if(still)document.querySelectorAll("#start animateTransform").forEach(a=>a.remove())}
   fit();last=-9;shown=-9;lastX=null;drawn=null;frame();
 }
@@ -756,7 +810,16 @@ function wOut(c,R){const e="cubic-bezier(.6,0,.4,1)";
   if(TR==="slide")return wipe.animate([{clipPath:"inset(0 0 0 0%)"},{clipPath:"inset(0 100% 0 0)"}],{duration:500,easing:e,fill:"forwards"});
   if(TR==="bars"){let a;wipe.querySelector(".wc").animate([{opacity:1},{opacity:0}],{duration:150,fill:"forwards"});[...wipe.querySelectorAll(".bar")].forEach((b,i)=>{b.style.transformOrigin="right";a=b.animate([{transform:"scaleX(1)"},{transform:"scaleX(0)"}],{duration:380,delay:120+i*55,easing:e,fill:"forwards"})});return a}
   return wipe.animate([{clipPath:circ(R,c)},{clipPath:circ(0,c)}],{duration:520,easing:"cubic-bezier(.25,1,.5,1)",fill:"forwards"})}
-function card(a){$("wk").textContent=a<0?"START":(a===4?END.kick:"AREA 0"+(a+1)+" · "+WHEN[a]);$("wn").innerHTML=(a<0?"About":NAMES[a])+"<i>.</i>"}
+function card(a){$("wk").textContent=a<0?"START":(a===4?END.kick:"AREA 0"+(a+1)+" · "+WHEN[a]);$("wn").innerHTML=(a<0?"About":NAMES[a])+"<i>.</i>";if(window.WSTYLE)wscene(a)}
+let wsA=null;const lum=h=>{const c=hx(h);return (c[0]*.299+c[1]*.587+c[2]*.114)/255};
+const WALKER_HTML=`<div class="ww"><svg viewBox="0 0 110 100" overflow="visible">${WALK_SVG}</svg></div>`;
+function wscene(a){if(wsA===a&&wipe.dataset.w==innerWidth)return;wsA=a;wipe.dataset.w=innerWidth;const st=window.WSTYLE,sk=ZONES.sky(a),bg=$("wbg"),W0=innerWidth,H0=innerHeight;
+  wipe.style.background=`linear-gradient(${sk[0]},${sk[1]})`;wipe.classList.toggle("dk",lum(sk[0])<.5);
+  const ROLE=["Data & AI lead","Founder, building in stealth","Co-founder & CEO, Opti Games","Avanade and 3Cloud"],YRS=["Now","2026","2021–2026","2012–2022"];
+  if($("wr"))$("wr").textContent=a<0?"Back to the start":a>3?"Time for a nap":ROLE[a]+" · "+YRS[a];
+  const strip=f=>{const h=Math.round(H0*f),U=W0*200/h;const z=Math.max(-1,Math.min(3,a));return `<div class="wst" style="height:${h}px">${a<4?K.wrap(U,ZONES.far(z,U)):""}</div><div class="wst" style="height:${h}px">${a<4?K.wrap(U,ZONES.near(z,U)):""}</div><div class="wwk" style="height:${h}px;--h:${h}px">${WALKER_HTML}</div>`};
+  bg.innerHTML=st==="preview"?strip(.36):st==="level"?strip(.24):"";
+  bg.querySelectorAll(".ww .lg").forEach((l,i)=>l.style.animationDelay=(i%2?-.22:0)+"s")}
 function riderC(){const r=(stage.classList.contains("fin")?$("fw"):stage.classList.contains("strt")?$("sw"):rider).getBoundingClientRect(),s=stage.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height*.4-s.top]}
 function circ(r,[x,y]){return `circle(${r}px at ${x}px ${y}px)`}
 function runWipe(){
