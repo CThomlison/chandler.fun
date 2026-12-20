@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandler, About C: the route</title>
+<title>Chandler, About card 1: bigger and centred</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -183,47 +183,80 @@ html{scroll-behavior:auto}
 .ab3 ol small{font:500 12px "IBM Plex Mono",monospace;color:var(--soft)}.ab3 ol b{font:800 19px Gabarito,sans-serif}.ab3 ol span{color:var(--body);font-size:15px;margin-left:8px;font-weight:400}
 @media(max-width:760px){.hero h1{font-size:42px}.hero p{font-size:16px;margin-top:10px}.ab2 img{width:60px!important}.ab2 dl{display:none}.ab3 ol{display:none}.pane.hero{padding:8px 18px!important}.hero .hint{display:none}}
 
-.trail{position:relative;flex:1;max-width:860px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-start;align-self:stretch;grid-template-columns:none}
-.tl,.tf{position:absolute;top:15px;height:3px;border-radius:2px;background:#DCE3E6;right:auto;z-index:1}
-.tf{background:var(--gold);z-index:1}
-.grp{position:relative;display:flex}
-.st{flex:none;min-width:64px;z-index:2}
-.st b{position:relative;z-index:2;display:grid;place-items:center;box-sizing:border-box}
+.tl,.tf{right:auto}
+.st b{box-sizing:border-box;display:grid;place-items:center;position:relative;z-index:1}
+.st.cap{padding-top:3px}.st.cap b{width:27px;height:27px}
 .st b svg{width:13px;height:13px;color:var(--soft)}
-.st.cap span{font-weight:700;color:var(--ink)}
 .st.on b svg,.st.done b svg{color:#C47F12}
 .dot{z-index:3}
-/* A: stops in a soft pill, round icon badges at the ends */
-.tvA .cap{padding-top:3px}.tvA .cap b{width:27px;height:27px}
-.tvA .grp::before{content:"";position:absolute;left:-4px;right:-4px;top:5px;height:23px;border-radius:999px;background:#EEF0F4;box-shadow:inset 0 0 0 1.5px #DCE3E6}
-.tvA .grp .st{min-width:78px;padding-top:10px}.tvA .grp .st b{width:13px;height:13px;border-width:2.5px}
-.tvA .grp .st span{font-size:12.5px}
-/* B: the four stops are one segmented bar, plain rings at the ends */
-.tvB .cap{padding-top:4px}.tvB .cap b{width:25px;height:25px;border-width:3px}.tvB .cap b svg{display:none}.tvB .cap b::after{content:"";width:7px;height:7px;border-radius:50%;background:#DCE3E6}.tvB .cap.on b::after,.tvB .cap.done b::after{background:var(--gold)}
-.tvB .grp{gap:4px;padding:0 2px}.tvB .grp .st{min-width:76px;padding-top:10.5px}
-.tvB .grp .st b{width:76px;height:12px;border-radius:3px;border:0;background:#DCE3E6}
-.tvB .grp .st:first-child b{border-radius:999px 3px 3px 999px}.tvB .grp .st:last-child b{border-radius:3px 999px 999px 3px}
-.tvB .grp .st.on b,.tvB .grp .st.done b{background:var(--gold)}
-.tvB .grp .st span{font-size:12.5px}
-/* C: tight cluster joined by a solid line, dashed road out to square end badges */
-.tvC .tl{background:repeating-linear-gradient(90deg,#C9D3D7 0 7px,transparent 7px 13px)}
-.tvC .gl{position:absolute;top:14px;height:5px;border-radius:3px;background:#0F3038;opacity:.12;z-index:1}
-.tvC .cap{padding-top:3px}.tvC .cap b{width:28px;height:28px;border-radius:8px}
-.tvC .grp .st{min-width:84px;padding-top:11px}.tvC .grp .st b{width:11px;height:11px;border-width:2.5px}
-.tvC .grp .st span{font:500 11.5px "IBM Plex Mono",monospace}
-@media(max-width:900px){.trail{margin:0 8px}.st{min-width:34px}.tvA .grp .st,.tvC .grp .st{min-width:30px}.tvB .grp .st{min-width:34px}.tvB .grp .st b{width:34px}}
+
+.hero a.res,#fin a.res{margin:0!important;display:inline-flex!important;align-items:center;gap:8px}
+.hero h1 i{font-style:normal;color:var(--gold)}
+.hero .who{display:flex;align-items:center;gap:16px}
+.hero .who img{border-width:3px!important;flex:none}
+.hero dl{margin:0}.hero dd{margin:0}
+a.mx{display:inline-block;margin-left:8px;font:600 14px "Albert Sans",sans-serif;color:#B06F0C;text-decoration:none;border-bottom:1.5px solid rgba(242,169,59,.6)}
+.tl2,.gh,.icl{display:flex;flex-wrap:wrap;align-items:center}
+.tl2 a,.tl2 button,.icl a,.icl button{background:none;border:0;padding:0;cursor:pointer;color:var(--ink);text-decoration:none;font:700 16px "Albert Sans",sans-serif}
+.tl2{gap:26px;margin-top:22px}.tl2 a,.tl2 button{border-bottom:2px solid var(--gold);padding-bottom:2px}
+.tl2 span,.gh span,.icl span{font:500 12px "IBM Plex Mono",monospace;color:var(--soft);margin-left:4px}.tl2 a span{font:inherit;color:#C47F12}
+.gh{gap:10px;margin-top:22px}.gh a,.gh button{display:inline-flex;align-items:center;min-height:40px;padding:6px 16px;border-radius:10px;background:transparent;border:1.5px solid rgba(15,48,56,.25);color:var(--ink);text-decoration:none;font:600 15px "Albert Sans",sans-serif;cursor:pointer}
+.gh a:hover,.gh button:hover{border-color:var(--ink)}
+.icl{gap:22px;margin-top:20px}.icl a,.icl button{display:inline-flex;align-items:center;gap:8px}.icl svg{width:18px;height:18px;color:var(--ink)}
+.tl2 a:hover,.icl a:hover,.icl button:hover{color:#B06F0C}
+/* 1 card */
+.g1 .wrap{background:#fff;border-radius:20px;padding:28px 30px 26px;box-shadow:0 14px 40px rgba(10,40,51,.14);max-width:540px!important}
+.g1 .who img{width:64px!important}.g1 h1{font-size:clamp(30px,2.6vw,40px)!important;letter-spacing:-.02em}
+.g1 .sub{margin:4px 0 0!important;font:500 13px "IBM Plex Mono",monospace!important;color:var(--soft)!important}
+.g1 .intro{font-size:17px!important;color:#24454D!important;margin-top:18px!important;max-width:none!important}
+.g1 dl{margin-top:16px}.g1 dl div{display:grid;grid-template-columns:118px 1fr;gap:12px;padding:9px 0;border-top:1px solid #E6ECEE}
+.g1 dt{font-size:14px;color:var(--soft)}.g1 dd{font-size:15.5px;font-weight:600;color:var(--ink)}
+/* 2 panel */
+.pane.hero.g2{background:#FFF8EC;box-shadow:-1px 0 0 rgba(15,48,56,.08);padding:0 clamp(24px,3.4vw,56px)!important}
+.g2 .eyebrow{font:600 12px "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#C47F12;margin:0 0 14px!important}
+.g2 .who img{width:72px!important}.g2 h1{font-size:clamp(38px,3.6vw,54px)!important;line-height:.98}
+.g2 .intro{font-size:19px!important;color:#24454D!important;margin-top:18px!important;max-width:30ch!important;line-height:1.45}
+.g2 dl{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;margin-top:26px}
+.g2 dl div:last-child{grid-column:1/-1}
+.g2 dt{font-size:13px;color:var(--soft);margin-bottom:2px}.g2 dd{font-size:16px;font-weight:600;color:var(--ink);line-height:1.35}
+/* 3 tiles */
+.g3 .who img{width:58px!important}.g3 h1{font-size:clamp(34px,3.2vw,48px)!important;background:rgba(255,255,255,.88);padding:10px 16px;border-radius:14px;letter-spacing:-.02em}
+.g3 .intro{background:rgba(255,255,255,.88);padding:12px 16px;border-radius:14px;font-size:17px!important;color:#24454D!important;margin-top:10px!important;max-width:none!important;display:inline-block}
+.g3 dl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.g3 dl div{background:rgba(255,255,255,.88);border-radius:14px;padding:11px 14px}.g3 dl div:last-child{grid-column:1/-1}
+.g3 dt{font:600 12px "IBM Plex Mono",monospace;color:#C47F12;margin-bottom:3px}.g3 dd{font-size:15.5px;font-weight:600;color:var(--ink);line-height:1.35}
+.g3 .icl{background:rgba(255,255,255,.88);border-radius:14px;padding:12px 16px;margin-top:10px;display:inline-flex}
+.g3 .hint{display:inline-block;background:rgba(255,255,255,.7);padding:3px 8px;border-radius:6px}
+#fin .msg .tl2,#fin .msg .gh,#fin .msg .icl{justify-content:center}
+#fin .msg .tl2,#fin .msg .icl{display:inline-flex;background:rgba(255,255,255,.9);padding:12px 22px;border-radius:14px;margin-top:18px}
+@media(max-width:760px){.g1 .wrap{padding:18px;border-radius:16px}.g1 dl,.g2 dl,.g3 dl{display:none}.g1 h1{font-size:28px!important}.pane.hero.g2{padding:0 18px!important}.g2 h1{font-size:34px!important}.g2 .intro,.g3 .intro{font-size:16px!important}.g3 h1{font-size:28px!important}.tl2{gap:18px}.icl{gap:16px}}
+
+.cbig,.cpair,.csign{justify-content:center}
+.cbig .wrap,.cpair .wrap,.csign .wrap{width:auto!important}.cbig .wrap{max-width:580px!important}.cpair .wrap{max-width:500px!important}.csign .wrap{max-width:540px!important}
+.cbig .wrap{padding:36px 40px 32px}
+.cbig .who img{width:84px!important}.cbig h1{font-size:clamp(36px,3.3vw,50px)!important}
+.cbig .intro{font-size:19px!important}.cbig dl div{grid-template-columns:132px 1fr;padding:11px 0}.cbig dt{font-size:15px}.cbig dd{font-size:17px}
+.cbig .tl2 a,.cbig .tl2 button{font-size:17px}
+.pane.hero.cpair{align-items:flex-end;padding-bottom:0!important}
+.cpair .wrap{border-radius:20px 20px 6px 6px;box-shadow:0 18px 40px rgba(10,40,51,.12),0 4px 0 #C9B48E}
+.pane.hero.csign{align-items:flex-end;padding-bottom:0!important}
+.csign .wrap{position:relative;margin-bottom:72px;background:#FFF8EC!important;border:5px solid #8A5A3B;border-radius:16px!important;box-shadow:0 10px 0 rgba(47,94,74,.18)!important}
+.csign .wrap::before,.csign .wrap::after{content:"";position:absolute;top:100%;margin-top:5px;width:16px;height:72px;background:linear-gradient(90deg,#8A5A3B 60%,#7A4E33 60%);border-radius:0 0 3px 3px}
+.csign .wrap::before{left:22%}.csign .wrap::after{right:22%}
+.csign dl div{border-top-color:#EFE3CC!important}
+@media(max-width:760px){.csign .wrap{margin-bottom:0}.csign .wrap::before,.csign .wrap::after{display:none}.cbig .wrap{padding:18px}}
 </style>
 </head>
 <body>
-<nav class="nav" id="nav"><a class="logo" href="#top" data-go="-1">chandler<i>.</i></a><div class="trail tvC" id="trail"><i class="tl" id="tl"></i><i class="gl" id="gl"></i><i class="tf" id="tf"></i><a class="st cap" href="#top" data-go="-1"><b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.2L8 3l6 5.2V14h-4v-3.6H6V14H2z" fill="currentColor"/></svg></b><span>About</span></a><div class="grp"><a class="st" href="#c0" data-go="0"><b></b><span>Data & AI</span></a><a class="st" href="#c1" data-go="1"><b></b><span>Stealth</span></a><a class="st" href="#c2" data-go="2"><b></b><span>Sparkball</span></a><a class="st" href="#c3" data-go="3"><b></b><span>Consulting</span></a></div><a class="st cap" href="#c4" data-go="4"><b><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="3.6" width="12.4" height="9.2" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.6 4.6L8 8.6l5.4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></b><span>Contact</span></a><span class="dot" id="dot"><img src="assets/max.png" alt=""></span></div></nav>
+<nav class="nav" id="nav"><a class="logo" href="#top" data-go="-1">chandler<i>.</i></a><div class="trail" id="trail"><i class="tl" id="tl"></i><i class="tf" id="tf"></i><a class="st cap" href="#top" data-go="-1"><b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.2L8 3l6 5.2V14h-4v-3.6H6V14H2z" fill="currentColor"/></svg></b><span>About</span></a><a class="st" href="#c0" data-go="0"><b></b><span>Data & AI</span></a><a class="st" href="#c1" data-go="1"><b></b><span>Stealth</span></a><a class="st" href="#c2" data-go="2"><b></b><span>Sparkball</span></a><a class="st" href="#c3" data-go="3"><b></b><span>Consulting</span></a><a class="st cap" href="#c4" data-go="4"><b><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="3.6" width="12.4" height="9.2" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.6 4.6L8 8.6l5.4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></b><span>Contact</span></a><span class="dot" id="dot"><img src="assets/max.png" alt=""></span></div></nav>
 
 <div class="track" id="track"><div class="stage" id="stage">
 <div class="panes" id="panes">
-<section class="pane hero ab3" id="top"><div class="wrap">
-   <h1>Hi, I'm Chandler<i>.</i></h1>
-   <p>Here's where I've been, newest first. Max and I walk through one place for each.</p>
-   <ol><li><a href="#c0" data-go="0"><small>Now</small><b>Data &amp; AI<span>Licensing data to AI labs</span></b></a></li><li><a href="#c1" data-go="1"><small>2026</small><b>Stealth<span>A new product</span></b></a></li><li><a href="#c2" data-go="2"><small>2021</small><b>Sparkball<span>Co-founder &amp; CEO</span></b></a></li><li><a href="#c3" data-go="3"><small>2012</small><b>Consulting<span>Azure, ten years</span></b></a></li></ol>
-   <div class="lk"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn ↗</a><a class="res" href="#">Résumé ↗</a><button type="button" class="mail">Email <span>Copy address</span></button></div>
+<section class="pane hero g1 cbig" id="top"><div class="wrap">
+   <div class="who"><img src="assets/chandler.webp" alt="Chandler Thomlison"><div><h1>Chandler Thomlison<i>.</i></h1><p class="sub">Data, AI and games</p></div></div>
+   <p class="intro">I've worked across enterprise cloud, games and AI since 2012. These days it's data and AI.</p>
+   <dl><div><dt>Now</dt><dd>Data &amp; AI lead</dd></div><div><dt>Building</dt><dd>Something new, in stealth</dd></div><div><dt>2021–2026</dt><dd>Co-founder &amp; CEO, Opti Games (Sparkball)</dd></div><div><dt>2012–2022</dt><dd>Azure consulting at Avanade and 3Cloud</dd></div><div><dt>Best friends</dt><dd>Max, golden retriever <a class="mx" href="#">Photos of Max ↗</a></dd></div></dl>
+   <div class="tl2"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn <span>↗</span></a><a class="res" href="#">Résumé <span>↗</span></a><button type="button" class="mail">Email <span>copy</span></button></div>
  </div></section>
 <section class="pane ch" id="c0"><div class="wrap"><div class="num">01</div><div class="l"><div class="scene-tag" style="--dotc:#0F3038"><i></i>Scene: the data library</div>
     <div class="kick">Now · Data &amp; AI Licensing</div>
@@ -268,7 +301,7 @@ html{scroll-behavior:auto}
 <div class="strip" id="strip" aria-hidden="true">
  <div id="cam"><div id="far"></div><div id="near"></div><div class="rider" id="rider"><svg viewBox="0 0 110 100" overflow="visible" aria-hidden="true"><rect class="lg" x="20" y="58" width="8" height="30" rx="4" fill="#2E4A6B"/><rect class="lg" x="30" y="58" width="8" height="30" rx="4" fill="#24405F"/><rect x="14" y="22" width="30" height="42" rx="14" fill="#41608A"/><circle cx="29" cy="12" r="11" fill="#C98A64"/><path d="M18 9a11 11 0 0 1 22 0c-6-3-14-3-22 0z" fill="#5A3B28"/><path d="M62 74q-10 -6 -8 -16" stroke="#E39A2E" stroke-width="5" fill="none" stroke-linecap="round"/><rect class="lg" x="66" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><rect class="lg" x="88" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><ellipse cx="80" cy="77" rx="20" ry="10.5" fill="#F2A93B"/><ellipse cx="93" cy="77" rx="8" ry="8.5" fill="#F7B44A"/><ellipse cx="95" cy="68" rx="7" ry="9" fill="#F2A93B"/><circle cx="99" cy="61" r="9.5" fill="#F2A93B"/><ellipse cx="107" cy="64" rx="6.5" ry="4.5" fill="#F7C46A"/><ellipse cx="113" cy="62.5" rx="2.3" ry="1.9" fill="#0A2833"/><path d="M106 67q2 5 5 1z" fill="#FF8A72"/><circle cx="101.5" cy="58.5" r="1.5" fill="#0A2833"/><path d="M95 54q-7 2 -6 11q1 4 4 3q4 -7 2 -14z" fill="#D88A22"/><rect x="90" y="63" width="5" height="10" rx="2" fill="#FF6D5A" transform="rotate(-25 92 68)"/><path d="M42 40Q66 60 92 66" stroke="#FF6D5A" stroke-width="1.8" fill="none"/></svg></div></div>
 </div>
-<div id="wipe" aria-hidden="true"><div><small id="wk">START</small><b id="wn">About<i>.</i></b><span class="ld"><i></i><i></i><i></i></span></div></div><div id="fin"><div id="finsvg" aria-hidden="true"></div><div class="msg"><h2>Contact<i>.</i></h2><div class="lk"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn ↗</a><a class="res" href="#">Résumé ↗</a><button type="button" class="mail">Email <span>Copy address</span></button></div></div></div><div id="start"><div id="startsvg" aria-hidden="true"></div></div>
+<div id="wipe" aria-hidden="true"><div><small id="wk">START</small><b id="wn">About<i>.</i></b><span class="ld"><i></i><i></i><i></i></span></div></div><div id="fin"><div id="finsvg" aria-hidden="true"></div><div class="msg"><h2>Contact<i>.</i></h2><div class="tl2"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn <span>↗</span></a><a class="res" href="#">Résumé <span>↗</span></a><button type="button" class="mail">Email <span>copy</span></button></div></div></div><div id="start"><div id="startsvg" aria-hidden="true"></div></div>
 </div></div>
 
 
@@ -625,8 +658,8 @@ const ABOUTS={
   s+=BOX(880,GB.walk+14,FX.stand2,"pb")+`<g class="pb">`+FX.dogSit(1010,GB.walk+26,.7)+`</g>`;
   return {svg:s,gy:GB.gy,xr:880,wk:W2,fx:860,txt:{x0:330,x1:1270,y1:410,mob:410,align:"center"}}},
  /* B: house on the left with a full-width porch, he sits on the bench, Max on the porch boards */
- porch(){const cx=330,b=GB.base;let s=`<defs>${FX.sky("a2s","#7CC6EE","#CFEDFA","#F4FAF6")}${FX.lawnG("a2g","#93CFAE","#6DB28F")}</defs><rect width="1600" height="900" fill="url(#a2s)"/>`+FX.sun(180,140,48)+FX.cloud(560,150,.9,.9)+FX.cloud(1300,110,1.1,.85,"drift d2")+FX.cloud(980,250,.6,.7,"drift d3");
-  s+=FX.ground("a2g",{far:"#D5EADD"})+FX.ytree(620,b+20,.82,["#3F7A61","#4E8F72","#5FA383"]);
+ porch(cx=330,tx=cx+290,mx=cx+440){const b=GB.base;let s=`<defs>${FX.sky("a2s","#7CC6EE","#CFEDFA","#F4FAF6")}${FX.lawnG("a2g","#93CFAE","#6DB28F")}</defs><rect width="1600" height="900" fill="url(#a2s)"/>`+FX.sun(180,140,48)+FX.cloud(560,150,.9,.9)+FX.cloud(1300,110,1.1,.85,"drift d2")+FX.cloud(980,250,.6,.7,"drift d3");
+  s+=FX.ground("a2g",{far:"#D5EADD"})+FX.ytree(tx,b+20,.82,["#3F7A61","#4E8F72","#5FA383"]);
   s+=FX.house(cx,b,{wall:"#DFF1EA",line:"#CBE4DA",roof:"#41608A",roofD:"#2E4A6B",trim2:"#24405F",door:"#FF6D5A",trim:"#FFFFFF",shut:"#5FB8A0",box:"#41608A"});
   /* full-width porch: deck, roof, posts, rail, steps on the right end */
   s+=`<rect x="${cx-206}" y="${b-30}" width="412" height="24" fill="#8A5A3B"/><rect x="${cx-206}" y="${b-34}" width="412" height="8" rx="2" fill="#A87449"/><path d="M${cx-216} ${b-196}H${cx+216}L${cx+200} ${b-214}H${cx-200}Z" fill="#41608A"/><rect x="${cx-216}" y="${b-198}" width="432" height="10" fill="#2E4A6B"/>`;
@@ -636,10 +669,10 @@ const ABOUTS={
   s+=`<path d="M${cx+230} ${b+6}H${cx+300}L${cx+330} ${GB.walk}H${cx+240}Z" fill="#E6DCC8"/>`;
   s+=`<rect x="${cx+58}" y="${b-84}" width="128" height="12" rx="4" fill="#C9573F"/><rect x="${cx+64}" y="${b-72}" width="8" height="38" fill="#8A5A3B"/><rect x="${cx+172}" y="${b-72}" width="8" height="38" fill="#8A5A3B"/><rect x="${cx+60}" y="${b-130}" width="124" height="10" rx="4" fill="#C9573F"/>`;
   s+=`<rect x="${cx+150}" y="${b-104}" width="26" height="20" rx="8" fill="#FFC84A"/>`;
-  s+=FX.bush(cx-250,b+10,1)+FX.fence(0,cx+222,GB.walk-2)+FX.fence(cx+348,1600,GB.walk-2)+FX.mailbox(cx+440,GB.walk+2,"#FF6D5A");
+  s+=FX.bush(cx-250,b+10,1)+FX.fence(0,cx+222,GB.walk-2)+FX.fence(cx+348,1600,GB.walk-2)+FX.mailbox(mx,GB.walk+2,"#FF6D5A");
   s+=BOX(cx+62,b-84+35,FX.mug2,"pa")+`<g class="pa">`+FX.dogLie(cx-6,b-34,.7,true)+`<text class="rise" x="${cx+50}" y="${b-90}" font-family="Gabarito,sans-serif" font-weight="800" font-size="20" fill="#5F7F86">z</text></g>`;
   s+=BOX(cx+340,GB.walk+14,FX.stand2,"pb")+`<g class="pb">`+FX.dogSit(cx+470,GB.walk+26,.7)+`</g>`;
-  return {svg:s,gy:GB.gy,xr:cx+340,wk:W2,fx:470,txt:{x0:820,x1:1500,y1:770,mob:420,align:"left"}}},
+  return {svg:s,gy:GB.gy,xr:cx+340,wk:W2,fx:cx+140,txt:{x0:820,x1:1500,y1:770,mob:420,align:"left"}}},
  /* C: house on the left in a row of homes, he ties his shoes on the step, Max waits with the leash */
  shoes(){const cx=360,b=GB.base;let s=`<defs>${FX.sky("a3s","#A7D9F2","#E6F5FB","#FFEACB")}${FX.lawnG("a3g")}</defs><rect width="1600" height="900" fill="url(#a3s)"/>`+FX.sun(1180,600,60)+FX.cloud(700,140,1,.9)+FX.cloud(1380,200,.8,.85,"drift d2")+FX.gull(560,230,1.1);
   s+=`<path d="M0 640C300 610 520 626 800 618S1300 600 1600 628V700H0Z" fill="#CFE5D6"/>`;
@@ -656,8 +689,14 @@ const ABOUTS={
   return {svg:s,gy:GB.gy,xr:cx+190,wk:W2,fx:470,txt:{x0:780,x1:1500,y1:560,mob:440,align:"left"}}}
 };
 ENDS.contact={name:"Contact",when:"Last stop",kick:"LAST STOP",sign:"Last stop →",sky:["#FFD9A8","#FFF1DC"],far:()=>"",near:()=>"",fin:FINALES.hammock};
+ABOUTS.porch_card=()=>Object.assign(ABOUTS.porch(),{txt:{x0:840,x1:1490,y1:800,mob:430}});
+ABOUTS.porch_panel=()=>Object.assign(ABOUTS.porch(),{txt:{x0:800,x1:9999,y1:9999,mob:430}});
+ABOUTS.porch_tiles=()=>Object.assign(ABOUTS.porch(),{txt:{x0:830,x1:1500,y1:790,mob:430}});
+ABOUTS.card_big=()=>Object.assign(ABOUTS.porch(),{txt:{x0:730,x1:1520,y1:832,mob:430}});
+ABOUTS.card_pair=()=>Object.assign(ABOUTS.porch(470,770,110),{txt:{x0:880,x1:1520,y1:792,mob:430}});
+ABOUTS.card_sign=()=>Object.assign(ABOUTS.porch(),{txt:{x0:730,x1:1520,y1:818,mob:430}});
 
-const END=ENDS.contact;const START=ABOUTS.shoes;const EX=START?.9:0;
+const END=ENDS.contact;const START=ABOUTS.card_big;const EX=START?.4:0;
 const ZONES={sky:i=>i===4?END.sky:SETS.playful.sky(i),far:(i,U)=>i===4?END.far(U):SETS.playful.far(i,U),near:(i,U)=>i===4?END.near(U):SETS.playful.near(i,U)+(i===3?K.end(U,END.sign):"")};
 </script>
 <script>
@@ -680,7 +719,7 @@ function build(){
   H=Math.round(Math.min(small?150:230,innerHeight*(small?.19:.26)));
   const R=document.documentElement.style;R.setProperty("--sh",H+"px");R.setProperty("--nh",Math.round(nav.getBoundingClientRect().bottom)+"px");
   U=W*200/H;wx=small?W*.06:W*.3;R.setProperty("--wx",wx+"px");
-  S=Math.round(innerHeight*(MODE==="G"?.95:1.15));track.style.height=((6+EX)*S+innerHeight)+"px";
+  S=Math.round(innerHeight*(MODE==="G"?.75:1.15));track.style.height=((6+EX)*S+innerHeight)+"px";
   if(MODE!=="G"){farBox.innerHTML=[0,1,2,3].map(i=>`<div class="fz">${ZONES.wrap(U,ZONES.far(i,U))}</div>`).join("");fz=[...farBox.children];
   near.style.width=(6*W)+"px";near.style.left=(-W)+"px";
   near.innerHTML=[-1,0,1,2,3,4].map(i=>`<div class="nz" style="left:${(i+1)*W}px;width:${W}px">${ZONES.wrap(U,ZONES.near(Math.min(i,3),U,i<0||i>3))}</div>`).join("");}
@@ -695,6 +734,7 @@ function build(){
 }
 function fit(){panes.forEach(p=>{const w=p.querySelector(".wrap");w.style.transform="";const cs=getComputedStyle(p);const av=p.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);const s=Math.min(1,av/w.offsetHeight);if(s<1)w.style.transform=`scale(${s.toFixed(3)})`})}
 function showPanes(a){panes.forEach((p,j)=>{p.classList.toggle("on",j-1===a);p.classList.toggle("past",j-1<a);p.inert=j-1!==a});if(TINT)stage.style.setProperty("--bg",TINT[a+1]);document.body.dataset.at=a}
+let finT0=null;function finTick(){if(finT0===null)return;frame();if(performance.now()-finT0<2100)requestAnimationFrame(finTick)}
 let last=-9,shown=-9,lastX=null,busy=false,u=0,pw=0,drawn=null,AW=0,jump=false;
 /* each area is wider than the screen; the camera pans through it */
 function drawArea(sa){drawn=sa;AW=Math.round(W*(small?1.8:1.35));const UA=AW*200/H,FW=Math.round(W+(AW-W)*.5),UF=FW*200/H,z=Math.max(0,sa);
@@ -734,12 +774,12 @@ function frame(){
     const cam=Math.max(0,Math.min(AW-W,wxw-(W*.4-rw/2)));
     near.style.transform=`translateX(${-cam}px)`;if(farBox.firstChild)farBox.firstChild.style.transform=`translateX(${-cam*.5}px)`;
     rider.style.left=(wxw-cam)+"px";
-    const fin=sa===4&&!!END.fin;stage.classList.toggle("fin",fin);
-    if(fin&&FIN){const x0=Math.max(FIN.vx,0)-FIN.wk,p=Math.min(1,f/.55),vx=x0+p*(FIN.x1-x0),k=FIN.wk,bk=rider.classList.contains("back");
-      $("fw").setAttribute("transform",`translate(${vx} ${FIN.gy-k*100/110})`+(bk?` translate(${k} 0) scale(-1 1)`:""));$("fw").firstElementChild.setAttribute("width",k);$("fw").firstElementChild.setAttribute("height",k*100/110);$("fin").classList.toggle("rest",f>.55)}
+    const fin=sa===4&&!!END.fin;stage.classList.toggle("fin",fin);if(fin){if(finT0===null){finT0=performance.now();if(!still)requestAnimationFrame(finTick)}}else finT0=null;const FP=still||finT0===null?1:Math.min(1,(performance.now()-finT0)/2000);
+    if(fin&&FIN){const x0=Math.max(FIN.vx,0)-FIN.wk,p=sm(Math.min(1,FP/.6)),vx=x0+p*(FIN.x1-x0),k=FIN.wk,bk=rider.classList.contains("back");
+      $("fw").setAttribute("transform",`translate(${vx} ${FIN.gy-k*100/110})`+(bk?` translate(${k} 0) scale(-1 1)`:""));$("fw").firstElementChild.setAttribute("width",k);$("fw").firstElementChild.setAttribute("height",k*100/110);$("fin").classList.toggle("rest",FP>.62);if(!still){const g=FP<.6?Math.sin(performance.now()/80)*24:0;$("fw").querySelectorAll(".lg").forEach((l,i)=>{const [ang,cx,cy]=[[g,24,60],[-g,34,60],[-g,69,82],[g,91,82]][i%4];l.setAttribute("transform",`rotate(${ang} ${cx} ${cy})`)})}}
     const stt=sa===-1&&!!SV;stage.classList.toggle("strt",stt);
-    if(stt){$("start").dataset.p=f<.36?"a":f<.5?"b":"c";const vis=900*W/innerHeight,right=(vis<1600?SV.vx+vis:800+vis/2)+10,p2=cl((f-.52)/.48),vx=SV.xr+p2*(right-SV.xr),k=SV.wk,bk=rider.classList.contains("back");
-      $("sw").setAttribute("transform",`translate(${vx} ${SV.gy-k*100/110})`+(bk?` translate(${k} 0) scale(-1 1)`:""));$("sw").firstElementChild.setAttribute("width",k);$("sw").firstElementChild.setAttribute("height",k*100/110);$("panes").style.opacity=1-sm((f-.28)/.12)}else $("panes").style.opacity="";
+    if(stt){$("start").dataset.p=f<.3?"a":f<.46?"b":"c";const vis=900*W/innerHeight,right=(vis<1600?SV.vx+vis:800+vis/2)+10,p2=cl((f-.48)/.52),vx=SV.xr+p2*(right-SV.xr),k=SV.wk,bk=rider.classList.contains("back");
+      $("sw").setAttribute("transform",`translate(${vx} ${SV.gy-k*100/110})`+(bk?` translate(${k} 0) scale(-1 1)`:""));$("sw").firstElementChild.setAttribute("width",k);$("sw").firstElementChild.setAttribute("height",k*100/110);$("panes").style.opacity=1-sm((f-.2)/.1)}else $("panes").style.opacity="";
     if(lastX!==null&&Math.abs(wxw-lastX)>.5)rider.classList.toggle("back",wxw<lastX);
     if(!still&&lastX!==null){const mv=Math.min(1,Math.abs(wxw-lastX)/2);const g=Math.sin(wxw/14)*24*mv;legs.forEach((l,i)=>{const [ang,cx,cy]=[[g,24,60],[-g,34,60],[-g,69,82],[g,91,82]][i%4];l.setAttribute("transform",`rotate(${ang} ${cx} ${cy})`)})}
     lastX=wxw;
