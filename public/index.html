@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandler, four neighborhoods</title>
+<title>Chandler, walking interlude</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -81,33 +81,49 @@ p{margin:0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.strip{transition:none}}
 
-.strip{position:fixed;left:0;right:0;bottom:0;height:var(--sh);z-index:20;overflow:hidden;background:linear-gradient(var(--s1,#061A21),var(--s2,#1D4A57));transition:transform .4s}
-.strip.away{transform:translateY(110%)}
+html{scroll-behavior:auto}
+.track{position:relative}
+.stage{position:sticky;top:0;height:100vh;overflow:hidden;background:var(--bg,#fff);transition:background-color .7s}
+.panes{position:absolute;left:0;right:0;top:var(--nh,68px);bottom:var(--sh);z-index:2}
+.pane.ch,.pane.hero{position:absolute;inset:0;min-height:0;display:flex;align-items:center;padding:16px max(5vw,16px);background:none}
+.pane .wrap{transform-origin:50% 50%}
+.hint{margin-top:22px;font:500 13px "IBM Plex Mono",monospace;color:var(--soft)}
+.strip{position:absolute;left:0;right:0;bottom:0;height:var(--sh);z-index:3;overflow:hidden;background:linear-gradient(var(--s1,#061A21),var(--s2,#1D4A57))}
+#cam{position:absolute;left:0;right:0;bottom:0;height:var(--sh);transform-origin:var(--wx) 100%}
 .fz,.nz{position:absolute;top:0;bottom:0}
 .fz{left:0;right:0;will-change:transform,opacity}
 #near{position:absolute;top:0;bottom:0;will-change:transform;z-index:2}
-.rider{position:absolute;left:var(--wx);z-index:5}
+.rider{position:absolute;left:var(--wx);z-index:5;bottom:calc(var(--sh)*.12);width:clamp(52px,4.6vw,76px)}
 .rider svg{display:block;width:100%;height:auto;overflow:visible}
-@media(prefers-reduced-motion:reduce){.strip{transition:none}}
-.rider{bottom:calc(var(--sh)*.12);width:clamp(52px,4.6vw,76px)}
-.ch .wrap{position:relative}
-.scene-tag{display:inline-flex;align-items:center;gap:8px;font:600 13px "IBM Plex Mono",monospace;color:var(--soft);margin-bottom:10px}
-.scene-tag i{width:10px;height:10px;border-radius:50%;background:var(--dotc)}
+@media(max-width:900px){.pane .xtra{display:none}.pane.ch,.pane.hero{padding:12px 18px}.hero img{width:96px}.hero h1{font-size:46px}}
+
+.pane{opacity:0;visibility:hidden}
+.pane.on{opacity:1;visibility:visible}
+.panes{will-change:opacity}
+.ghost{position:absolute;left:0;top:calc(var(--nh) + 4px);z-index:1;white-space:nowrap;padding-left:max(5vw,16px);font:900 clamp(96px,17vw,260px)/.9 Gabarito,sans-serif;letter-spacing:-.035em;color:transparent;-webkit-text-stroke:1.5px #E9EFF1;pointer-events:none;will-change:transform}
+#strip{will-change:height}
+#cam{will-change:transform}
+.lab{position:absolute;left:50%;top:max(18px,8%);transform:translateX(-50%);background:#fff;color:var(--ink);border-radius:18px;padding:12px 22px;text-align:center;font:900 clamp(30px,4vw,56px)/1 Gabarito,sans-serif;letter-spacing:-.02em;box-shadow:0 12px 40px rgba(6,26,33,.25);z-index:6;opacity:0;white-space:nowrap}
+.lab small{display:block;font:700 14px "Albert Sans",sans-serif;letter-spacing:0;color:var(--soft);margin-bottom:4px}
+.lab i{font-style:normal;color:var(--gold)}
 </style>
 </head>
 <body>
-<nav class="nav"><a class="logo" href="#top">chandler<i>.</i></a><a class="l" href="#c0">Data & AI</a><a class="l" href="#c1">Live Opti</a><a class="l" href="#c2">Sparkball</a><a class="l" href="#c3">Consulting</a><a class="hi" href="#links">Say hi</a></nav>
+<nav class="nav" id="nav"><a class="logo" href="#top" data-go="-1">chandler<i>.</i></a><a class="l" href="#c0" data-go="0">Data & AI</a><a class="l" href="#c1" data-go="1">Live Opti</a><a class="l" href="#c2" data-go="2">Sparkball</a><a class="l" href="#c3" data-go="3">Consulting</a><a class="hi" href="#links">Say hi</a></nav>
 
-<header class="hero" id="top"><div class="wrap">
+<div class="track" id="track"><div class="stage" id="stage">
+<div class="ghost" id="ghost" aria-hidden="true">Hello</div>
+<div class="panes" id="panes">
+<section class="pane hero" id="top"><div class="wrap">
   <img src="assets/chandler.webp" alt="Chandler Thomlison">
   <div>
    <h1>Hi, I'm Chandler<i>.</i></h1>
-   <p>Here's what I'm doing now and what came before, newest first. Max and I walk through a different part of town for each one.</p>
-   <div class="idx"><a href="#c0"><small>Now</small>Data & AI</a><a href="#c1"><small>Also</small>Live Opti</a><a href="#c2"><small>Before</small>Sparkball</a><a href="#c3"><small>Before that</small>Consulting</a></div>
+   <p>What I'm doing now and what came before, newest first. Max and I walk between them.</p>
+   <div class="idx"><a href="#c0" data-go="0"><small>Now</small>Data & AI</a><a href="#c1" data-go="1"><small>Also</small>Live Opti</a><a href="#c2" data-go="2"><small>Before</small>Sparkball</a><a href="#c3" data-go="3"><small>Before that</small>Consulting</a></div>
+   <p class="hint">Scroll to start walking →</p>
   </div>
-</div></header>
-
-<section class="ch" id="c0" style="--tint:#EEF2F4"><div class="wrap"><div class="num">01</div><div class="l"><div class="scene-tag" style="--dotc:#0F3038"><i></i>Scene: the lab at night</div>
+</div></section>
+<section class="pane ch" id="c0"><div class="wrap"><div class="num">01</div><div class="l">
     <div class="kick">Now · Data &amp; AI Lead</div>
     <h2>Data & AI<i>.</i></h2>
     <p class="lead">I help teams license their data to AI labs, safely, and without anyone accidentally signing their life away.</p></div><div class="r">
@@ -117,7 +133,7 @@ p{margin:0}
      <div><b>Ship it</b><span>Delivery that keeps data where it belongs.</span></div>
     </div>
    </div></div></section>
-<section class="ch" id="c1" style="--tint:#FFF3E4"><div class="wrap"><div class="num">02</div><div class="l"><div class="scene-tag" style="--dotc:#F2A93B"><i></i>Scene: the backyard at sunset</div>
+<section class="pane ch" id="c1"><div class="wrap"><div class="num">02</div><div class="l">
     <div class="kick">Also · Founder · 2026</div>
     <h2>Live Opti<i>.</i></h2>
     <p class="lead">A personal AI that remembers you. It feels good to be heard, and better to be remembered.</p><a class="cta" href="https://liveopti.ai/">Meet Opti at liveopti.ai ↗</a></div><div class="r">
@@ -127,14 +143,14 @@ p{margin:0}
     </div>
     <div class="vows xtra"><span>Never presumes</span><span>Never algorithms you</span><span>Never replaces a human</span></div>
    </div></div></section>
-<section class="ch" id="c2" style="--tint:#EAF6F1"><div class="wrap"><div class="num">03</div><div class="l"><div class="scene-tag" style="--dotc:#5FB8A0"><i></i>Scene: the stadium, midday</div>
+<section class="pane ch" id="c2"><div class="wrap"><div class="num">03</div><div class="l">
     <div class="kick">Before · Co-Founder &amp; CEO, Opti Games · 2021–2026</div>
     <h2>Sparkball<i>.</i></h2>
     <p class="lead">A 4v4 sport brawler: part soccer, part fighting game. We built a studio around it.</p><a class="cta" href="https://store.steampowered.com/search/?term=Sparkball">Watch the trailer ↗</a></div><div class="r">
     <div class="vid"><video src="assets/sparkball-clip.mp4" poster="assets/sparkball.webp" autoplay muted loop playsinline aria-label="Sparkball gameplay"></video></div>
     <div class="nums"><div><b>$10M+</b>raised</div><div><b>161,387</b>wishlists</div><div><b>4.8/5</b>fun</div></div>
    </div></div></section>
-<section class="ch" id="c3" style="--tint:#F6F1EA"><div class="wrap"><div class="num">04</div><div class="l"><div class="scene-tag" style="--dotc:#5FB8EE"><i></i>Scene: downtown, morning</div>
+<section class="pane ch" id="c3"><div class="wrap"><div class="num">04</div><div class="l">
     <div class="kick">Before that · 2012–2022 · Dallas</div>
     <h2>Consulting<i>.</i></h2>
     <p class="lead">Ten years designing and running Azure for big companies.</p></div><div class="r">
@@ -145,6 +161,12 @@ p{margin:0}
     <div class="chips xtra"><span>Lonestar Gridworks</span><span>Brazos Health Partners</span><span>Cottonwood Bank</span><span>Northline Freight</span><span>Redbird Energy</span><span>Mesa Grocers</span></div>
     <p class="fine">Client names are placeholders.</p>
    </div></div></section>
+</div>
+<div class="strip" id="strip" aria-hidden="true">
+ <div id="cam"><div id="far"></div><div id="near"></div><div class="rider" id="rider"><svg viewBox="0 0 110 100"><g><rect class="lg" x="20" y="58" width="8" height="30" rx="4" fill="#2E4A6B"/><rect class="lg" x="30" y="58" width="8" height="30" rx="4" fill="#24405F"/></g><rect x="14" y="22" width="30" height="42" rx="14" fill="#41608A"/><circle cx="29" cy="12" r="11" fill="#C98A64"/><path d="M18 9a11 11 0 0 1 22 0c-6-3-14-3-22 0z" fill="#5A3B28"/><line x1="42" y1="40" x2="66" y2="66" stroke="#B9CDD2" stroke-width="2"/><ellipse cx="80" cy="78" rx="20" ry="11" fill="#F2A93B"/><rect class="lg" x="66" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><rect class="lg" x="88" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><circle cx="98" cy="66" r="11" fill="#F2A93B"/><ellipse cx="92" cy="68" rx="4" ry="8" fill="#D88A22"/><circle cx="101" cy="64" r="1.8" fill="#0A2833"/><ellipse cx="107" cy="69" rx="3" ry="2.2" fill="#0A2833"/><path d="M60 72q-8-10 0-16" stroke="#F2A93B" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="88" y="73" width="8" height="3" rx="1.5" fill="#FF6D5A"/></svg></div></div>
+ <div class="lab" id="lab"></div>
+</div>
+</div></div>
 
 <footer class="foot" id="links"><div class="in">
   <h2>Say hi.</h2>
@@ -164,13 +186,6 @@ p{margin:0}
     <div><small>Education</small><b>MBA, LSU Shreveport</b><span>BA, Southern Methodist University</span></div>
   </div>
 </div></footer>
-
-<div class="strip" id="strip" aria-hidden="true">
- <div id="far"></div>
- <div id="near"></div>
- 
- <div class="rider" id="rider"><svg viewBox="0 0 110 100"><g><rect class="lg" x="20" y="58" width="8" height="30" rx="4" fill="#2E4A6B"/><rect class="lg" x="30" y="58" width="8" height="30" rx="4" fill="#24405F"/></g><rect x="14" y="22" width="30" height="42" rx="14" fill="#41608A"/><circle cx="29" cy="12" r="11" fill="#C98A64"/><path d="M18 9a11 11 0 0 1 22 0c-6-3-14-3-22 0z" fill="#5A3B28"/><line x1="42" y1="40" x2="66" y2="66" stroke="#B9CDD2" stroke-width="2"/><ellipse cx="80" cy="78" rx="20" ry="11" fill="#F2A93B"/><rect class="lg" x="66" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><rect class="lg" x="88" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><circle cx="98" cy="66" r="11" fill="#F2A93B"/><ellipse cx="92" cy="68" rx="4" ry="8" fill="#D88A22"/><circle cx="101" cy="64" r="1.8" fill="#0A2833"/><ellipse cx="107" cy="69" rx="3" ry="2.2" fill="#0A2833"/><path d="M60 72q-8-10 0-16" stroke="#F2A93B" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="88" y="73" width="8" height="3" rx="1.5" fill="#FF6D5A"/></svg></div>
-</div>
 
 <script>
 /* four scenes for the bottom strip: each chapter gets its own place */
@@ -235,47 +250,72 @@ near(i,U,plain){
 wrap(U,inner){return `<svg viewBox="0 0 ${U} 200" width="100%" height="100%" preserveAspectRatio="none">${inner}</svg>`}
 };
 
+
 </script>
 <script>
 {
+const MODE="C",TINT=null;
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $=id=>document.getElementById(id);
-const strip=$("strip"),near=$("near"),farBox=$("far"),rider=$("rider");
-const secs=[0,1,2,3].map(i=>$("c"+i)),foot=$("links"),navl=[...document.querySelectorAll(".nav a.l")];
-const legs=[...rider.querySelectorAll(".lg")],wheels=[...rider.querySelectorAll(".wh")];
-let W,H,U,fz=[];
+const strip=$("strip"),cam=$("cam"),near=$("near"),farBox=$("far"),rider=$("rider"),track=$("track"),stage=$("stage"),nav=$("nav"),paneBox=$("panes");
+const panes=[$("top"),$("c0"),$("c1"),$("c2"),$("c3")];
+const legs=[...rider.querySelectorAll(".lg")],gos=[...document.querySelectorAll("[data-go]")];
+const NAMES=["Data & AI","Live Opti","Sparkball","Consulting"],WHEN=["Now","Also","Before","Before that"];
+let W,H,U,S,wx,fz=[],am=[],small;
+const cl=t=>Math.min(1,Math.max(0,t)),sm=t=>{t=cl(t);return t*t*(3-2*t)};
+const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const mix=(a,b,t)=>{const A=hx(a),B=hx(b);return `rgb(${A.map((v,i)=>Math.round(v+(B[i]-v)*t))})`};
 function build(){
-  W=innerWidth;const small=W<900;H=Math.round(Math.min(small?160:230,innerHeight*(small?.2:0.26)));
-  document.documentElement.style.setProperty("--sh",H+"px");U=W*200/H;
-  strip.style.setProperty("--wx",(small?W*.05:W*0.3)+"px");
+  W=innerWidth;small=W<900;
+  stage.style.height=innerHeight+"px";
+  H=Math.round(Math.min(small?150:210,innerHeight*(small?.19:0.24)));
+  const R=document.documentElement.style;R.setProperty("--sh",H+"px");R.setProperty("--nh",Math.round(nav.getBoundingClientRect().bottom)+"px");
+  U=W*200/H;wx=small?W*.06:W*0.3;R.setProperty("--wx",wx+"px");
+  S=Math.round(innerHeight*1.6);track.style.height=(5*S+innerHeight)+"px";
   farBox.innerHTML=[0,1,2,3].map(i=>`<div class="fz">${ZONES.wrap(U,ZONES.far(i,U))}</div>`).join("");fz=[...farBox.children];
   near.style.width=(6*W)+"px";near.style.left=(-W)+"px";
   near.innerHTML=[-1,0,1,2,3,4].map(i=>`<div class="nz" style="left:${(i+1)*W}px;width:${W}px">${ZONES.wrap(U,ZONES.near(Math.min(i,3),U,i<0||i>3))}</div>`).join("");
-  frame();
+  if(MODE==="B"){const amb=$("amb"),ah=Math.round(amb.getBoundingClientRect().height);amb.innerHTML=[0,1,2,3].map(i=>`<div class="az"><svg width="${2*W}" height="${ah}" viewBox="0 0 ${2*W} ${ah}">${AMB(i,W,ah)}</svg></div>`).join("");am=[...amb.children]}
+  fit();last=-9;lastX=null;frame();
 }
-const sm=t=>{t=Math.min(1,Math.max(0,t));return t*t*(3-2*t)};
-const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
-const mix=(a,b,t)=>{const A=hx(a),B=hx(b);return `rgb(${A.map((v,i)=>Math.round(v+(B[i]-v)*t))})`};
-let lastX=null,last=-9;
+function fit(){panes.forEach(p=>{const w=p.querySelector(".wrap");w.style.transform="";const cs=getComputedStyle(p);const av=p.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);const s=Math.min(1,av/w.offsetHeight);if(s<1)w.style.transform=`scale(${s.toFixed(3)})`})}
+let last=-9,lastX=null,lastB=-1;
 function frame(){
-  const ym=innerHeight*.5,c=secs.map(s=>{const r=s.getBoundingClientRect();return r.top+r.height*.5});
-  let pos;
-  if(ym<=c[0])pos=-.7*sm((c[0]-ym)/(innerHeight*.9));
-  else if(ym>=c[3])pos=3+.6*sm((ym-c[3])/(innerHeight*.9));
-  else{let i=0;while(i<2&&ym>c[i+1])i++;const f=(ym-c[i])/(c[i+1]-c[i]);pos=i+sm((f-.25)/.5)}
-  const x=pos*W;
-  near.style.transform=`translateX(${-x}px)`;strip.style.setProperty("--dash",(-x)+"px");
-  fz.forEach((z,i)=>{const d=pos-Math.max(-.2,Math.min(3.2,i));z.style.opacity=Math.max(0,Math.min(1,1.5-Math.abs(pos<0&&i===0?0:pos>3&&i===3?0:d)*2.2));z.style.transform=still?"none":`translateX(${-d*W*.3}px)`});
-  const q=Math.max(0,Math.min(2.999,pos)),k=Math.floor(q),t=sm((q-k-.3)/.4);
-  strip.style.setProperty("--s1",mix(ZONES.sky[k][0],ZONES.sky[k+1][0],t));strip.style.setProperty("--s2",mix(ZONES.sky[k][1],ZONES.sky[k+1][1],t));
-  strip.classList.toggle("away",foot.getBoundingClientRect().top<innerHeight-40);
-  const a=Math.max(-1,Math.min(3,Math.round(pos)));if(a!==last){navl.forEach((n,i)=>n.classList.toggle("on",i===a));document.body.dataset.at=a;last=a}
-  if(!still&&lastX!==null){const mv=Math.min(1,Math.abs(x-lastX)/3);const g=Math.sin(x/18)*24*mv;[[0,g,24,60],[1,-g,34,60],[2,-g,69,82],[3,g,91,82]].forEach(([i,ang,cx,cy])=>legs[i]&&legs[i].setAttribute("transform",`rotate(${ang} ${cx} ${cy})`));wheels.forEach(w=>w.setAttribute("transform",`rotate(${x*1.4} ${w.dataset.cx} 92)`))}
+  const u=cl((scrollY-track.offsetTop)/S/5)*5;
+  const p0=-1.5+wx/W,pw=u<1?p0+u*(-.5-p0):u-1.5,x=(pw+.5)*W-wx;
+  near.style.transform=`translateX(${-x}px)`;
+  const op=i=>{const d=(pw<0&&i===0)||(pw>3&&i===3)?0:pw-i;return [cl(1.5-Math.abs(d)*2.2),d]};
+  fz.forEach((z,i)=>{const [o,d]=op(i);z.style.opacity=o;z.style.transform=still?"none":`translateX(${-d*W*.3}px)`});
+  if(am.length){const off=((x*.18)%W+W)%W;am.forEach((z,i)=>{z.style.opacity=op(i)[0];z.style.transform=still?"none":`translateX(${-off}px)`})}
+  const q=Math.max(0,Math.min(2.999,pw)),k=Math.floor(q),t=sm((q-k-.3)/.4);
+  const host=MODE==="B"?stage:strip;
+  host.style.setProperty("--s1",mix(ZONES.sky[k][0],ZONES.sky[k+1][0],t));host.style.setProperty("--s2",mix(ZONES.sky[k][1],ZONES.sky[k+1][1],t));
+  const a=Math.max(-1,Math.min(3,Math.floor(pw+.5)));
+  if(a!==last){
+    panes.forEach((p,j)=>{p.classList.toggle("on",j-1===a);p.classList.toggle("past",j-1<a);p.inert=j-1!==a});
+    gos.forEach(g=>{const j=+g.dataset.go;g.classList.toggle("on",j===a);g.classList.toggle("done",j<a)});
+    if(TINT)stage.style.setProperty("--bg",TINT[a+1]);
+    if(MODE==="C")$("ghost").textContent=a<0?"Hello":NAMES[a];
+    document.body.dataset.at=a;last=a;
+  }
+  if(MODE==="A"){const f=Math.max(.04,Math.min(.96,(pw+.5)/4));$("dot").style.left=f*100+"%";$("tf").style.width=Math.max(0,f-.125)*100+"%"}
+  if(MODE==="C"){
+    let dist=9,bi=0;[-.5,.5,1.5,2.5].forEach((b,i)=>{const dd=Math.abs(pw-b);if(dd<dist){dist=dd;bi=i}});
+    const bump=still?0:1-sm(dist/.27),kmax=Math.min(small?1.9:2.4,(innerHeight-nav.getBoundingClientRect().bottom-10)/H),kk=1+(kmax-1)*bump;
+    strip.style.height=H*kk+"px";cam.style.transform=`scale(${kk})`;
+    paneBox.style.opacity=1-sm((bump-.05)/.35);
+    const lab=$("lab");lab.style.opacity=sm((bump-.5)/.3);
+    if(bi!==lastB){lab.innerHTML=`<small>${WHEN[bi]}</small>${NAMES[bi]}<i>.</i>`;lastB=bi}
+    $("ghost").style.transform=still?"none":`translateX(${-(pw-a)*W*.22}px)`;
+  }
+  if(!still&&lastX!==null){const mv=Math.min(1,Math.abs(x-lastX)/3);const g=Math.sin(x/18)*24*mv;[[0,g,24,60],[1,-g,34,60],[2,-g,69,82],[3,g,91,82]].forEach(([i,ang,cx,cy])=>legs[i]&&legs[i].setAttribute("transform",`rotate(${ang} ${cx} ${cy})`))}
   lastX=x;
 }
+gos.forEach(g=>g.addEventListener("click",e=>{e.preventDefault();const j=+g.dataset.go;scrollTo({top:track.offsetTop+(j<0?0:(j+1.5)*S),behavior:still?"auto":"smooth"})}));
 let tick=false;
 addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(()=>{frame();tick=false})}},{passive:true});
-addEventListener("resize",build);build();
+let rz;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(build,120)});
+build();document.fonts&&document.fonts.ready.then(fit);
 const m=$("mail");m.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("chandler@liveopti.com");m.lastElementChild.textContent="Copied"}catch{m.lastElementChild.textContent="Select to copy"}});
 }
 </script>
