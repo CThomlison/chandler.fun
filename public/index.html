@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandler, ending: last stop</title>
+<title>Chandler, opener: morning hammock</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -122,38 +122,62 @@ html{scroll-behavior:auto}
 .ld i:nth-child(2){animation-delay:.15s}.ld i:nth-child(3){animation-delay:.3s}
 @keyframes ld{50%{opacity:.2;transform:translateY(-4px)}}
 
-.strip svg .bob{animation:bob 2.4s ease-in-out infinite}
-.strip svg .d1{animation-delay:-.6s}.strip svg .d2{animation-delay:-1.2s}.strip svg .d3{animation-delay:-1.8s}
+.stage svg .bob{animation:bob 2.4s ease-in-out infinite}
+.stage svg .d1{animation-delay:-.6s}.stage svg .d2{animation-delay:-1.2s}.stage svg .d3{animation-delay:-1.8s}
 @keyframes bob{50%{transform:translateY(-4px)}}
-.strip svg .blink{animation:blink 1.4s steps(2,jump-none) infinite}
+.stage svg .blink{animation:blink 1.4s steps(2,jump-none) infinite}
 @keyframes blink{50%{opacity:.25}}
-.strip svg .sway{animation:sway 3.2s ease-in-out infinite}
+.stage svg .sway{animation:sway 3.2s ease-in-out infinite}
 @keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
-.strip svg .bounce{animation:bounce .55s cubic-bezier(.3,0,.7,1) infinite alternate}
+.stage svg .bounce{animation:bounce .55s cubic-bezier(.3,0,.7,1) infinite alternate}
 @keyframes bounce{to{transform:translateY(-22px)}}
-.strip svg .rise{animation:rise 2.2s ease-in-out infinite}
+.stage svg .rise{animation:rise 2.2s ease-in-out infinite}
 @keyframes rise{0%{opacity:0;transform:translateY(4px)}50%{opacity:.9}100%{opacity:0;transform:translateY(-6px)}}
-.strip svg .drift{animation:drift 14s ease-in-out infinite alternate}
+.stage svg .drift{animation:drift 14s ease-in-out infinite alternate}
 @keyframes drift{to{transform:translateX(40px)}}
-@media(prefers-reduced-motion:reduce){.strip svg *{animation:none!important}}
+@media(prefers-reduced-motion:reduce){.stage svg *{animation:none!important}}
 
 .lk{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .lk a,.lk button{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:8px 14px;border-radius:999px;background:var(--pale);color:var(--ink);text-decoration:none;font:600 15px "Albert Sans",sans-serif;border:0;cursor:pointer}
+.lk a.res{background:var(--ink);color:#fff}
 .lk button span{font:500 12px "IBM Plex Mono",monospace;color:var(--soft)}
-.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.acts .cta{margin-top:0;border:0;cursor:pointer;font:700 16px "Albert Sans",sans-serif;gap:10px}
-.cta span{font:500 12px "IBM Plex Mono",monospace;opacity:.75}
-.cta.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
-@media(max-width:900px){.lk a,.lk button{font-size:14px;min-height:40px;padding:6px 12px}}
+#fin{position:absolute;inset:0;z-index:4;display:none;background:#EAF0F3}
+.stage.fin #fin{display:block}
+.stage.fin .panes,.stage.fin .strip{visibility:hidden}
+#finsvg{position:absolute;inset:0}
+#fin .sl{opacity:0;transition:opacity .7s}
+.stage svg .fall{animation:fall 7s linear infinite}
+@keyframes fall{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:1}100%{transform:translate(-60px,420px) rotate(220deg);opacity:0}}
+#fin svg .fall{transform-box:fill-box;transform-origin:center}
+#fin.rest .sl{opacity:1}
+#fw{transition:opacity .35s}
+#fin.rest #fw{opacity:0}
+#fin .msg{position:absolute;left:max(6vw,20px);top:calc(var(--nh) + 6vh);max-width:460px;z-index:2}
+#fin h2{font-size:clamp(46px,6vw,96px);font-weight:900;letter-spacing:-.025em;margin:6px 0 14px}
+#fin h2 i{font-style:normal;color:var(--gold)}
+#fin .cta.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink);text-decoration:none}
+@media(max-width:900px){.lk a,.lk button{font-size:14px;min-height:40px;padding:6px 12px}#fin .msg{top:calc(var(--nh) + 3vh);right:20px}#fin h2{font-size:44px}}
 
-.rs div{display:grid;grid-template-columns:6.5em 1fr;gap:12px;padding:11px 0;border-top:1px solid #E7D9BF}
-.rs div:last-child{border-bottom:1px solid #E7D9BF}
-.rs small{color:#9A7A3E;font:500 13px "IBM Plex Mono",monospace;padding-top:3px}
-.rs b{font:800 18px Gabarito,sans-serif;display:block}.rs span{color:var(--body);font-size:15px}
+#start{position:absolute;inset:0;z-index:1;display:none}
+.stage.strt #start{display:block}
+.stage.strt .strip{visibility:hidden}
+.stage.strt .panes{bottom:0}
+#startsvg{position:absolute;inset:0}
+#start .pa,#start .pb,#start .pbc,#sw{transition:opacity .35s}
+#start[data-p="a"] .pb,#start[data-p="a"] .pbc,#start[data-p="a"] #sw{opacity:0}
+#start[data-p="b"] .pa,#start[data-p="b"] #sw{opacity:0}
+#start[data-p="c"] .pa,#start[data-p="c"] .pb{opacity:0}
+.stage svg .flick{animation:flick .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes flick{to{transform:scale(.92,1.06)}}
+.stage.strt .pane.hero{align-items:flex-start;padding-top:4vh}
+.stage.strt .hero .wrap{grid-template-columns:1fr;max-width:560px;margin:0;gap:14px}
+.stage.strt .hero img{width:96px}
+.stage.strt .hero h1{font-size:clamp(46px,5.4vw,84px)}
+@media(prefers-reduced-motion:reduce){.stage svg .flick{animation:none}}
 </style>
 </head>
 <body>
-<nav class="nav" id="nav"><a class="logo" href="#top" data-go="-1">chandler<i>.</i></a><div class="trail"><i class="tl"></i><i class="tf" id="tf"></i><a class="st" href="#top" data-go="-1"><b></b><span>About</span></a><a class="st" href="#c0" data-go="0"><b></b><span>Data & AI</span></a><a class="st" href="#c1" data-go="1"><b></b><span>Stealth</span></a><a class="st" href="#c2" data-go="2"><b></b><span>Sparkball</span></a><a class="st" href="#c3" data-go="3"><b></b><span>Consulting</span></a><a class="st" href="#c4" data-go="4"><b></b><span>The end</span></a><span class="dot" id="dot"><img src="assets/max.png" alt=""></span></div></nav>
+<nav class="nav" id="nav"><a class="logo" href="#top" data-go="-1">chandler<i>.</i></a><div class="trail"><i class="tl"></i><i class="tf" id="tf"></i><a class="st" href="#top" data-go="-1"><b></b><span>About</span></a><a class="st" href="#c0" data-go="0"><b></b><span>Data & AI</span></a><a class="st" href="#c1" data-go="1"><b></b><span>Stealth</span></a><a class="st" href="#c2" data-go="2"><b></b><span>Sparkball</span></a><a class="st" href="#c3" data-go="3"><b></b><span>Consulting</span></a><a class="st" href="#c4" data-go="4"><b></b><span>Unwind</span></a><span class="dot" id="dot"><img src="assets/max.png" alt=""></span></div></nav>
 
 <div class="track" id="track"><div class="stage" id="stage">
 <div class="panes" id="panes">
@@ -162,7 +186,7 @@ html{scroll-behavior:auto}
   <div>
    <h1>Hi, I'm Chandler<i>.</i></h1>
    <p>What I'm doing now and what came before, newest first. Max and I walk through one place for each.</p>
-   <div class="lk"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn ↗</a><a href="https://github.com/CThomlison">GitHub ↗</a><a href="https://store.steampowered.com/search/?term=Sparkball">Sparkball on Steam ↗</a><button type="button" class="mail">chandler@liveopti.com <span>Copy</span></button></div>
+   <div class="lk"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn ↗</a><a href="https://github.com/CThomlison">GitHub ↗</a><a href="https://store.steampowered.com/search/?term=Sparkball">Sparkball on Steam ↗</a><a class="res" href="#">Résumé ↗</a><button type="button" class="mail">chandler@liveopti.com <span>Copy</span></button></div>
    <p class="hint">Scroll to start walking →</p>
   </div>
 </div></section>
@@ -204,17 +228,12 @@ html{scroll-behavior:auto}
     <div class="chips xtra"><span>Lonestar Gridworks</span><span>Brazos Health Partners</span><span>Cottonwood Bank</span><span>Northline Freight</span><span>Redbird Energy</span><span>Mesa Grocers</span></div>
     <p class="fine">Client names are placeholders.</p>
    </div></div></section>
-<section class="pane ch" id="c4"><div class="wrap"><div class="num">05</div><div class="l">
-    <div class="kick">Last stop</div>
-    <h2>Thanks for walking<i>.</i></h2>
-    <p class="lead">That's the whole tour, newest to oldest. If any of it sounds like something we should build together, my inbox is open.</p>
-    <div class="acts"><button type="button" class="cta mail">chandler@liveopti.com <span>Copy</span></button><a class="cta alt" href="#top" data-go="-1">Walk it again ↺</a></div></div>
-   <div class="r"><div class="rs"><div><small>Now</small><p><b>Data &amp; AI Lead</b><span>Data & AI</span></p></div><div><small>2026</small><p><b>Founder</b><span>Stealth</span></p></div><div><small>2021–2026</small><p><b>Co-Founder &amp; CEO</b><span>Opti Games (Sparkball)</span></p></div><div><small>2021–2022</small><p><b>Solutions Director</b><span>3Cloud</span></p></div><div><small>2012–2021</small><p><b>Manager, Innovation &amp; Offerings</b><span>Avanade</span></p></div><div><small>School</small><p><b>MBA, LSU Shreveport</b><span>BA, SMU</span></p></div></div></div></div></section>
+<section class="pane ch" id="c4"><div class="wrap"></div></section>
 </div>
 <div class="strip" id="strip" aria-hidden="true">
  <div id="cam"><div id="far"></div><div id="near"></div><div class="rider" id="rider"><svg viewBox="0 0 110 100"><g><rect class="lg" x="20" y="58" width="8" height="30" rx="4" fill="#2E4A6B"/><rect class="lg" x="30" y="58" width="8" height="30" rx="4" fill="#24405F"/></g><rect x="14" y="22" width="30" height="42" rx="14" fill="#41608A"/><circle cx="29" cy="12" r="11" fill="#C98A64"/><path d="M18 9a11 11 0 0 1 22 0c-6-3-14-3-22 0z" fill="#5A3B28"/><line x1="42" y1="40" x2="66" y2="66" stroke="#B9CDD2" stroke-width="2"/><ellipse cx="80" cy="78" rx="20" ry="11" fill="#F2A93B"/><rect class="lg" x="66" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><rect class="lg" x="88" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><circle cx="98" cy="66" r="11" fill="#F2A93B"/><ellipse cx="92" cy="68" rx="4" ry="8" fill="#D88A22"/><circle cx="101" cy="64" r="1.8" fill="#0A2833"/><ellipse cx="107" cy="69" rx="3" ry="2.2" fill="#0A2833"/><path d="M60 72q-8-10 0-16" stroke="#F2A93B" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="88" y="73" width="8" height="3" rx="1.5" fill="#FF6D5A"/></svg></div></div>
 </div>
-<div id="wipe" aria-hidden="true"><div><small id="wk">START</small><b id="wn">About<i>.</i></b><span class="ld"><i></i><i></i><i></i></span></div></div>
+<div id="wipe" aria-hidden="true"><div><small id="wk">START</small><b id="wn">About<i>.</i></b><span class="ld"><i></i><i></i><i></i></span></div></div><div id="fin"><div id="finsvg" aria-hidden="true"></div></div><div id="start"><div id="startsvg" aria-hidden="true"></div></div>
 </div></div>
 
 
@@ -393,17 +412,126 @@ const ENDS={
    s+=K.bubble(U*.86,96,64,"Write back!");return s}}
 };
 
-const END=ENDS.bench;
+const WALK_SVG=`<rect class="lg" x="20" y="58" width="8" height="30" rx="4" fill="#2E4A6B"/><rect class="lg" x="30" y="58" width="8" height="30" rx="4" fill="#24405F"/><rect x="14" y="22" width="30" height="42" rx="14" fill="#41608A"/><circle cx="29" cy="12" r="11" fill="#C98A64"/><path d="M18 9a11 11 0 0 1 22 0c-6-3-14-3-22 0z" fill="#5A3B28"/><line x1="42" y1="40" x2="66" y2="66" stroke="#B9CDD2" stroke-width="2"/><ellipse cx="80" cy="78" rx="20" ry="11" fill="#F2A93B"/><rect class="lg" x="66" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><rect class="lg" x="88" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><circle cx="98" cy="66" r="11" fill="#F2A93B"/><ellipse cx="92" cy="68" rx="4" ry="8" fill="#D88A22"/><circle cx="101" cy="64" r="1.8" fill="#0A2833"/><ellipse cx="107" cy="69" rx="3" ry="2.2" fill="#0A2833"/><path d="M60 72q-8-10 0-16" stroke="#F2A93B" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+/* Full-screen finales. Fixed 1600x900 canvas, shown with xMidYMax slice so phones crop the sides.
+   One scale throughout: a standing person is about 160 units tall. Horizon around y 560-640. */
+const FX={
+ cloud(x,y,s,o=.9,cls="drift"){return `<g class="${cls}" fill="#fff" opacity="${o}"><ellipse cx="${x}" cy="${y}" rx="${70*s}" ry="${24*s}"/><circle cx="${x-24*s}" cy="${y-14*s}" r="${28*s}"/><circle cx="${x+18*s}" cy="${y-24*s}" r="${34*s}"/></g>`},
+ gull(x,y,s=1){return `<path d="M${x-12*s} ${y}q${6*s} ${-8*s} ${12*s} 0q${6*s} ${-8*s} ${12*s} 0" stroke="#41545C" stroke-width="${2.4*s}" fill="none" stroke-linecap="round"/>`},
+ tuft(x,y,c,s=1){return `<path d="M${x-14*s} ${y}q${4*s} ${-26*s} ${10*s} ${-30*s}q${-2*s} ${18*s} ${4*s} ${30*s}q${4*s} ${-22*s} ${14*s} ${-34*s}q${-4*s} ${22*s} ${2*s} ${34*s}q${6*s} ${-14*s} ${16*s} ${-20*s}q${-6*s} ${12*s} ${-4*s} ${20*s}z" fill="${c}"/>`},
+ flower(x,y,c){return `<line x1="${x}" y1="${y}" x2="${x}" y2="${y-26}" stroke="#3F7A61" stroke-width="3"/>`+[0,72,144,216,288].map(a=>`<circle cx="${x+Math.cos(a*Math.PI/180)*7}" cy="${y-30+Math.sin(a*Math.PI/180)*7}" r="6" fill="${c}"/>`).join("")+`<circle cx="${x}" cy="${y-30}" r="4.5" fill="#FFC84A"/>`},
+ tree(x,base){return `<path d="M${x-26} ${base}C${x-20} ${base-180} ${x-16} ${base-320} ${x-9} ${base-430}L${x+9} ${base-430}C${x+16} ${base-320} ${x+20} ${base-180} ${x+26} ${base}Z" fill="#8A5A3B"/><path d="M${x+6} ${base-300}q50 -30 70 -90" stroke="#8A5A3B" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M${x-26} ${base}q-14 6 -26 4M${x+26} ${base}q14 6 26 4" stroke="#7A4E33" stroke-width="8" stroke-linecap="round"/>`
+  +`<circle cx="${x-98}" cy="${base-432}" r="80" fill="#3F7A61"/><circle cx="${x+104}" cy="${base-438}" r="84" fill="#3F7A61"/><circle cx="${x}" cy="${base-472}" r="118" fill="#4E8F72"/><circle cx="${x-40}" cy="${base-532}" r="86" fill="#5FA383"/><circle cx="${x+58}" cy="${base-510}" r="74" fill="#5FA383"/><circle cx="${x-34}" cy="${base-544}" r="42" fill="#76BA96" opacity=".7"/>`},
+ bigMax(x,g,s=1,glasses=false){return `<path d="M${x-58*s} ${g-14*s}q-30 0 -28 -26" stroke="#E39A2E" stroke-width="${12*s}" fill="none" stroke-linecap="round"/><ellipse cx="${x}" cy="${g-22*s}" rx="${62*s}" ry="${26*s}" fill="#F2A93B"/><ellipse cx="${x-20*s}" cy="${g-6*s}" rx="${24*s}" ry="${8*s}" fill="#E39A2E"/><circle cx="${x+58*s}" cy="${g-30*s}" r="${25*s}" fill="#F2A93B"/><ellipse cx="${x+76*s}" cy="${g-22*s}" rx="${14*s}" ry="${10*s}" fill="#FFC84A"/><ellipse cx="${x+88*s}" cy="${g-25*s}" rx="${5*s}" ry="${4*s}" fill="#0A2833"/><ellipse cx="${x+46*s}" cy="${g-28*s}" rx="${9*s}" ry="${18*s}" fill="#D88A22" transform="rotate(20 ${x+46*s} ${g-28*s})"/>`
+  +(glasses?`<rect x="${x+56*s}" y="${g-44*s}" width="${16*s}" height="${9*s}" rx="${3*s}" fill="#0A2833"/><rect x="${x+73*s}" y="${g-44*s}" width="${14*s}" height="${9*s}" rx="${3*s}" fill="#0A2833"/><line x1="${x+70*s}" y1="${g-40*s}" x2="${x+74*s}" y2="${g-40*s}" stroke="#0A2833" stroke-width="${2*s}"/>`:`<path d="M${x+60*s} ${g-38*s}q${6*s} ${4*s} ${12*s} 0" stroke="#0A2833" stroke-width="${2.6*s}" fill="none" stroke-linecap="round"/>`)},
+ spark(x,y,r){return `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/><path d="M${x-r} ${y}a${r} ${r} 0 0 1 ${r} ${-r}v${r}z" fill="#FF6D5A"/><path d="M${x+r} ${y}a${r} ${r} 0 0 1 ${-r} ${r}v${-r}z" fill="#5FB8EE"/><path d="M${x} ${y-r*.55}l${r*.16} ${r*.38} ${r*.4} ${r*.17}-${r*.4} ${r*.17}-${r*.16} ${r*.38}-${r*.16}-${r*.38}-${r*.4}-${r*.17} ${r*.4}-${r*.17}z" fill="#FFC84A"/>`}
+};
+Object.assign(FX,{
+ hills(gid){let s=`<path d="M0 600C260 535 470 548 720 585S1160 540 1600 590V900H0Z" fill="#BCD9C6"/>`;[[150,575],[205,568],[1420,575],[1470,582]].forEach(([x,y])=>s+=`<circle cx="${x}" cy="${y}" r="26" fill="#A6CBB6"/>`);
+  return s+`<path d="M0 650C320 600 620 650 900 632S1360 612 1600 652V900H0Z" fill="#9FCDB3"/><path d="M0 700C420 676 1180 676 1600 700V900H0Z" fill="url(#${gid})"/>`},
+ hammockRig(dx){return `<g transform="translate(${dx} 0)"><ellipse cx="800" cy="792" rx="300" ry="24" fill="#3F7A61" opacity=".3"/>`+FX.tree(470,780)+FX.tree(1130,780)
+  +`<path d="M482 560L566 604M1118 560L1034 604" stroke="#C9B48E" stroke-width="5"/><rect x="556" y="590" width="8" height="34" rx="3" fill="#8A5A3B"/><rect x="1036" y="590" width="8" height="34" rx="3" fill="#8A5A3B"/>`
+  +`<path d="M560 600Q800 696 1040 600L1040 618Q800 732 560 618Z" fill="#FF7E68"/><path d="M560 606Q800 704 1040 606M560 612Q800 716 1040 612" stroke="#FFF1DC" stroke-width="3.5" fill="none"/></g>`},
+ sleeper(dx){let s=`<g transform="translate(${dx} 0)"><ellipse cx="648" cy="616" rx="38" ry="14" fill="#FFF8EC" transform="rotate(-12 648 616)"/>`
+   +`<path d="M786 628Q862 634 930 618" stroke="#24405F" stroke-width="27" fill="none" stroke-linecap="round"/><path d="M846 624Q892 620 934 606" stroke="#2E4A6B" stroke-width="22" fill="none" stroke-linecap="round"/>`
+   +`<ellipse cx="948" cy="616" rx="14" ry="9" fill="#5A3B28" transform="rotate(-28 948 616)"/><ellipse cx="950" cy="601" rx="13" ry="8.5" fill="#6B4A33" transform="rotate(-40 950 601)"/>`
+   +`<path d="M692 612Q740 622 788 626" stroke="#41608A" stroke-width="42" fill="none" stroke-linecap="round"/><path d="M700 600Q744 608 784 610" stroke="#5F80A8" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>`
+   +`<path d="M728 604L754 582L780 606Z" fill="#FF6D5A"/><path d="M754 582L754 605" stroke="#FFF1DC" stroke-width="2.5"/>`
+   +`<path d="M700 606Q712 614 720 616" stroke="#41608A" stroke-width="17" fill="none" stroke-linecap="round"/><path d="M716 616Q740 624 762 612" stroke="#C98A64" stroke-width="11" fill="none" stroke-linecap="round"/><circle cx="764" cy="610" r="7" fill="#C98A64"/>`
+   +`<rect x="676" y="598" width="16" height="14" rx="5" fill="#B47A55"/><circle cx="662" cy="594" r="24" fill="#C98A64"/><path d="M640 604a24 24 0 0 1 34 -30q-4 12 -18 16q-8 4 -16 14z" fill="#5A3B28"/><path d="M664 594q5 3 10 0" stroke="#0A2833" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M683 590q4 2 2 6" stroke="#B47A55" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+   [[690,552,32],[716,524,28],[746,498,24]].forEach(([x,y,f],k)=>s+=`<text class="rise d${k}" x="${x}" y="${y}" font-family="Gabarito,sans-serif" font-weight="800" font-size="${f}" fill="#7A9297">z</text>`);
+   return s+`</g>`},
+ foreground(){let s="";[[90,880,"#4E8F72",1.6],[260,870,"#5FA383",1.2],[1360,884,"#4E8F72",1.5],[1520,872,"#5FA383",1.3],[700,890,"#5FA383",1]].forEach(([x,y,c,k])=>s+=FX.tuft(x,y,c,k));
+  [[180,872,"#FF8A72"],[215,866,"#FFF8EC"],[1450,876,"#FFC84A"],[1405,870,"#FF8A72"]].forEach(([x,y,c])=>s+=FX.flower(x,y,c));return s},
+ /* poses in the walker's own 110x100 box, so they match the walking figure exactly */
+ box(x,y,inner,cls=""){return `<g class="${cls}"><svg x="${x}" y="${y}" width="178" height="162" viewBox="0 0 110 100" overflow="visible">${inner}</svg></g>`},
+ head:`<circle cx="31" cy="13" r="11" fill="#C98A64"/><path d="M20 10a11 11 0 0 1 22 0c-6-3-14-3-22 0z" fill="#5A3B28"/>`,
+ seat:`<path d="M30 62H56" stroke="#24405F" stroke-width="12" stroke-linecap="round"/><path d="M56 62V86" stroke="#2E4A6B" stroke-width="10" stroke-linecap="round"/><ellipse cx="60" cy="89" rx="7" ry="4" fill="#5A3B28"/><rect x="16" y="24" width="28" height="42" rx="14" fill="#41608A"/>`,
+ get sitMug(){return this.seat+this.head+`<path d="M34 38Q44 48 52 42" stroke="#C98A64" stroke-width="6" fill="none" stroke-linecap="round"/><rect x="50" y="33" width="10" height="11" rx="2" fill="#FF6D5A"/><path d="M60 36q4 2 0 6" stroke="#FF6D5A" stroke-width="2" fill="none"/><path class="rise" d="M55 30q-2-4 0-8q2-4 0-8" stroke="#fff" stroke-width="1.6" fill="none"/>`},
+ get sitStretch(){return this.seat+`<path d="M22 32L14 6M40 32L48 6" stroke="#41608A" stroke-width="7" stroke-linecap="round"/><circle cx="14" cy="5" r="4" fill="#C98A64"/><circle cx="48" cy="5" r="4" fill="#C98A64"/>`+this.head+`<ellipse cx="36" cy="17" rx="1.8" ry="2.4" fill="#0A2833"/>`},
+ stand:`<rect x="20" y="58" width="8" height="30" rx="4" fill="#2E4A6B"/><rect x="30" y="58" width="8" height="30" rx="4" fill="#24405F"/><rect x="14" y="22" width="30" height="42" rx="14" fill="#41608A"/><path d="M18 30L8 2M40 30L50 2" stroke="#41608A" stroke-width="7" stroke-linecap="round"/><circle cx="8" cy="1" r="4" fill="#C98A64"/><circle cx="50" cy="1" r="4" fill="#C98A64"/><circle cx="29" cy="12" r="11" fill="#C98A64"/><path d="M18 9a11 11 0 0 1 22 0c-6-3-14-3-22 0z" fill="#5A3B28"/><ellipse cx="34" cy="16" rx="1.8" ry="2.4" fill="#0A2833"/>`,
+ maxSit:`<path d="M70 94q-9-3-5-12" stroke="#F2A93B" stroke-width="5" fill="none" stroke-linecap="round"/><ellipse cx="80" cy="80" rx="12" ry="14" fill="#F2A93B"/><rect x="73" y="86" width="6" height="10" rx="3" fill="#E39A2E"/><rect x="83" y="86" width="6" height="10" rx="3" fill="#E39A2E"/><circle cx="87" cy="62" r="11" fill="#F2A93B"/><ellipse cx="81" cy="64" rx="4" ry="8" fill="#D88A22"/><circle cx="90" cy="60" r="1.8" fill="#0A2833"/><ellipse cx="96" cy="65" rx="3" ry="2.2" fill="#0A2833"/>`
+});
+const STAND=(G)=>G-142;const SEAT=(S)=>S-107;
+const STARTS={
+ porch(){let s=`<defs><linearGradient id="ps" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6C3B4"/><stop offset=".7" stop-color="#FFEBD3"/></linearGradient><linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#82C4A6"/><stop offset="1" stop-color="#5BA486"/></linearGradient></defs>`;
+  s+=`<rect width="1600" height="900" fill="url(#ps)"/><circle cx="330" cy="600" r="150" fill="#FFE2A8" opacity=".5"/><circle cx="330" cy="600" r="92" fill="#FFC84A"/>`+FX.cloud(620,170,1.2,.85)+FX.cloud(1150,110,.9,.7,"drift d2")+FX.gull(760,260,1.2)+FX.hills("pg");
+  s+=`<ellipse cx="1220" cy="836" rx="300" ry="20" fill="#3F7A61" opacity=".25"/><rect x="1000" y="430" width="440" height="330" fill="#FFF8EC"/><rect x="1360" y="300" width="40" height="110" fill="#C9573F"/><path class="rise" d="M1380 290q-10 -16 0 -32q10 -16 0 -32" stroke="#fff" stroke-width="6" fill="none" opacity=".8"/><path d="M968 440L1220 262L1472 440Z" fill="#FF6D5A"/><rect x="960" y="432" width="520" height="14" rx="4" fill="#C9573F"/>`;
+  [[1040,500],[1310,500]].forEach(([x,y])=>s+=`<rect x="${x}" y="${y}" width="92" height="84" rx="4" fill="#FFD27A"/><path d="M${x+46} ${y}V${y+84}M${x} ${y+42}H${x+92}" stroke="#FFF8EC" stroke-width="6"/><rect x="${x-6}" y="${y+84}" width="104" height="16" rx="3" fill="#8A5A3B"/>`+[0,1,2,3].map(k=>`<circle cx="${x+12+k*24}" cy="${y+82}" r="9" fill="${["#FF8A72","#FFF8EC","#FFC84A","#FF8A72"][k]}"/>`).join(""));
+  s+=`<rect x="1172" y="566" width="84" height="194" rx="6" fill="#0A2833"/><circle cx="1240" cy="668" r="5" fill="#FFC84A"/><rect x="990" y="590" width="460" height="14" rx="3" fill="#C9573F"/><rect x="1004" y="604" width="12" height="156" fill="#FFF1DC"/><rect x="1424" y="604" width="12" height="156" fill="#FFF1DC"/>`;
+  s+=`<rect x="990" y="756" width="460" height="22" fill="#8A5A3B"/><rect x="1150" y="778" width="128" height="20" fill="#A87449"/><rect x="1140" y="798" width="148" height="20" fill="#8A5A3B"/>`;
+  [[1300,846,60],[1380,866,64],[1470,884,70]].forEach(([x,y,w])=>s+=`<ellipse cx="${x}" cy="${y}" rx="${w/2}" ry="10" fill="#E6D7BE"/>`);
+  s+=`<g class="pbc"><rect x="1270" y="742" width="14" height="15" rx="3" fill="#FF6D5A"/></g>`;
+  s+=FX.box(1112,SEAT(778),FX.sitMug,"pa")+`<g class="pa">`+FX.bigMax(1350,758,.62)+`</g>`;
+  s+=FX.box(1150,STAND(818),FX.stand+FX.maxSit,"pb");
+  s+=FX.foreground();
+  return {svg:s,gy:838,xr:1150,wk:178,fx:1180}},
+ hammock(){let s=`<defs><linearGradient id="ms" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE1F2"/><stop offset=".7" stop-color="#FFF0DA"/></linearGradient><linearGradient id="mg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#82C4A6"/><stop offset="1" stop-color="#5BA486"/></linearGradient></defs>`;
+  s+=`<rect width="1600" height="900" fill="url(#ms)"/><circle cx="300" cy="600" r="150" fill="#FFF0C4" opacity=".6"/><circle cx="300" cy="600" r="90" fill="#FFD27A"/>`+FX.cloud(560,180,1.3,.9)+FX.cloud(1000,110,.9,.8,"drift d2")+FX.gull(700,250,1.2)+FX.hills("mg");
+  const dx=450;s+=FX.hammockRig(dx);
+  s+=`<g class="pa">`+FX.sleeper(dx)+FX.bigMax(770+dx,800,1.05)+`</g>`;
+  s+=FX.box(1130,SEAT(646),FX.sitStretch,"pb")+`<g class="pb"><svg x="${1190}" y="${STAND(800)}" width="178" height="162" viewBox="0 0 110 100" overflow="visible">${FX.maxSit}</svg></g>`;
+  s+=FX.spark(1415,798,17)+FX.foreground();
+  return {svg:s,gy:820,xr:1190,wk:178,fx:1250}},
+ camp(){let s=`<defs><linearGradient id="cs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34507A"/><stop offset=".72" stop-color="#F6B88C"/></linearGradient><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4E8670"/><stop offset="1" stop-color="#335F4E"/></linearGradient></defs>`;
+  s+=`<rect width="1600" height="900" fill="url(#cs)"/>`;for(let k=0;k<26;k++)s+=`<circle class="${k%4?"":"blink"}" cx="${(k*131)%1600}" cy="${30+(k*53)%220}" r="${k%3?1.6:2.4}" fill="#fff" opacity="${.9-((k*53)%220)/300}"/>`;
+  s+=`<path d="M0 640L180 470L330 590L520 420L720 600L900 470L1100 610L1300 450L1480 590L1600 520V900H0Z" fill="#6A7FA0"/><path d="M520 420l-50 47h100zM1300 450l-46 43h92z" fill="#E7F4F1" opacity=".8"/>`;
+  for(let x=-20,k=0;x<1640;x+=46,k++){const h=70+(k%3)*24;s+=`<path d="M${x} 690L${x+26} ${690-h}L${x+52} 690Z" fill="#2E5446"/>`}
+  s+=`<path d="M0 700C420 682 1180 682 1600 700V900H0Z" fill="url(#cg)"/>`;
+  const tx=1300;s+=`<ellipse cx="${tx}" cy="822" rx="160" ry="16" fill="#1F3F33" opacity=".4"/><path d="M${tx-130} 818L${tx} 590L${tx+130} 818Z" fill="#FF6D5A"/><path d="M${tx} 590L${tx+130} 818L${tx+60} 818Z" fill="#E2523F"/><path d="M${tx-44} 818L${tx} 690L${tx+44} 818Z" fill="#5A2018"/><path d="M${tx} 690L${tx+44} 818L${tx+62} 818Z" fill="#FFB3A6"/><line x1="${tx}" y1="590" x2="${tx}" y2="574" stroke="#41545C" stroke-width="5"/><path d="M${tx-130} 818L${tx-190} 830M${tx+130} 818L${tx+190} 830" stroke="#E7F4F1" stroke-width="2"/>`;
+  const fx=1030;s+=`<ellipse cx="${fx}" cy="826" rx="70" ry="12" fill="#1F3F33" opacity=".4"/>`+[-50,-26,0,26,50].map(d=>`<circle cx="${fx+d}" cy="${820+Math.abs(d)*.1}" r="11" fill="#8798A6"/>`).join("")+`<rect x="${fx-44}" y="806" width="88" height="14" rx="7" fill="#7A4E33" transform="rotate(14 ${fx} 813)"/><rect x="${fx-44}" y="806" width="88" height="14" rx="7" fill="#8A5A3B" transform="rotate(-14 ${fx} 813)"/>`;
+  s+=`<g class="flick"><path d="M${fx} 712q34 44 22 80q-10 16 -22 16q-12 0 -22 -16q-12 -36 22 -80z" fill="#FF6D5A"/><path d="M${fx} 744q20 28 12 50q-6 10 -12 10q-6 0 -12 -10q-8 -22 12 -50z" fill="#FFC84A"/></g><path class="rise" d="M${fx+6} 700q-14 -24 0 -48q14 -24 0 -48" stroke="#E7F4F1" stroke-width="6" fill="none" opacity=".5"/>`;
+  s+=`<rect x="760" y="790" width="150" height="34" rx="17" fill="#8A5A3B"/><circle cx="776" cy="807" r="13" fill="#C79A6A"/>`;
+  s+=`<g class="pa"><circle cx="${tx+4}" cy="776" r="26" fill="#C98A64"/><path d="M${tx-22} 772a26 26 0 0 1 52 0c-14-7-38-7-52 0z" fill="#5A3B28"/><ellipse cx="${tx+12}" cy="786" rx="3.6" ry="4.6" fill="#0A2833"/><rect x="${tx-22}" y="798" width="52" height="20" rx="10" fill="#41608A"/>`+FX.bigMax(880,846,.8)+`<text class="rise d2" x="960" y="790" font-family="Gabarito,sans-serif" font-weight="800" font-size="22" fill="#E7F4F1">z</text></g>`;
+  s+=FX.box(1110,STAND(830),FX.stand+FX.maxSit,"pb");
+  [[90,884,"#2E5446",1.6],[300,876,"#3E6E5C",1.2],[1480,884,"#2E5446",1.5],[1560,872,"#3E6E5C",1.2]].forEach(([x,y,c,k])=>s+=FX.tuft(x,y,c,k));
+  return {svg:s,gy:850,xr:1110,wk:178,fx:1180}}
+};
+
+const FINALES={
+ hammock(){let s=`<defs><linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD9A8"/><stop offset=".65" stop-color="#FFF1DC"/></linearGradient><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#82C4A6"/><stop offset="1" stop-color="#5BA486"/></linearGradient></defs>`;
+  s+=`<rect width="1600" height="900" fill="url(#hs)"/><circle cx="800" cy="420" r="190" fill="#FFE2A8" opacity=".5"/><circle cx="800" cy="420" r="128" fill="#FFD27A" opacity=".55"/><circle cx="800" cy="420" r="86" fill="#FFC84A"/>`;
+  s+=FX.cloud(300,190,1.4,.85)+FX.cloud(820,120,1,.7,"drift d2")+FX.gull(560,250,1.3)+FX.gull(605,232,1);
+  s+=FX.hills("hg");
+  s+=FX.hammockRig(0)+`<g class="sl">`+FX.sleeper(0)+FX.bigMax(770,800,1.05)+`<text class="rise d3" x="880" y="742" font-family="Gabarito,sans-serif" font-weight="800" font-size="22" fill="#7A9297">z</text></g>`+FX.spark(965,798,17);
+  s+=`<ellipse cx="1290" cy="818" rx="44" ry="12" fill="#3F7A61" opacity=".3"/><rect x="1252" y="762" width="76" height="52" fill="#8A5A3B"/><ellipse cx="1290" cy="762" rx="38" ry="12" fill="#C79A6A"/><ellipse cx="1290" cy="762" rx="24" ry="7" fill="#B0845A"/><path d="M1300 712h20l-4 46h-12z" fill="#FFF1C9" opacity=".95"/><rect x="1302" y="726" width="16" height="30" fill="#FFD27A"/><line x1="1314" y1="716" x2="1326" y2="690" stroke="#FF6D5A" stroke-width="3"/><circle cx="1312" cy="724" r="7" fill="#FFE47A"/>`;
+  s+=FX.foreground();
+  [[560,300],[980,250],[1080,420]].forEach(([x,y],k)=>s+=`<ellipse class="fall d${k}" cx="${x}" cy="${y}" rx="8" ry="4" fill="#76BA96"/>`);
+  return {svg:s,gy:806,x1:420,wk:178}},
+ beach(){let s=`<defs><linearGradient id="bs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ED0F0"/><stop offset=".75" stop-color="#E6F6FC"/></linearGradient><linearGradient id="bw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3E9ED6"/><stop offset="1" stop-color="#7FD0EE"/></linearGradient><linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6E6C6"/><stop offset="1" stop-color="#E7CC9C"/></linearGradient></defs>`;
+  s+=`<rect width="1600" height="900" fill="url(#bs)"/><circle cx="1290" cy="190" r="128" fill="#FFF8DC" opacity=".35"/><circle cx="1290" cy="190" r="94" fill="#FFE9A6" opacity=".55"/><circle cx="1290" cy="190" r="66" fill="#FFC84A"/>`;
+  s+=FX.cloud(260,160,1.3,.9)+FX.cloud(760,110,.9,.75,"drift d2")+FX.gull(560,230,1.4)+FX.gull(612,214,1.1)+FX.gull(1040,280,1);
+  s+=`<rect x="0" y="470" width="1600" height="200" fill="url(#bw)"/><rect x="0" y="468" width="1600" height="4" fill="#2F8CC4" opacity=".5"/>`;
+  [[180,500,40],[420,530,60],[700,510,30],[980,545,50],[1240,505,40],[1460,535,56],[300,585,70],[860,600,80],[1300,590,64]].forEach(([x,y,w],k)=>s+=`<rect class="blink d${k%4}" x="${x}" y="${y}" width="${w}" height="3" rx="1.5" fill="#fff" opacity=".7"/>`);
+  s+=`<g class="bob"><path d="M372 494h64l-10 14h-44z" fill="#fff"/><path d="M402 492V420l30 70z" fill="#FFF8EC"/><path d="M398 492V436l-22 56z" fill="#FF6D5A"/></g>`;
+  s+=`<path d="M0 652C380 630 880 668 1600 636V680C900 708 380 672 0 694Z" fill="#E2C996"/><path class="bob" d="M0 652C380 630 880 668 1600 636" stroke="#fff" stroke-width="7" fill="none" opacity=".9"/>`;
+  s+=`<path d="M0 676C400 664 900 694 1600 662V900H0Z" fill="url(#bd)"/>`;
+  s+=`<ellipse cx="985" cy="842" rx="250" ry="28" fill="#D3B07C" opacity=".55"/>`;
+  s+=`<line x1="1012" y1="846" x2="968" y2="420" stroke="#6B4A33" stroke-width="10" stroke-linecap="round"/>`;
+  {const ax=962,ay=330,L=[780,476],R=[1150,450],n=6;for(let k=0;k<n;k++){const p=(t)=>[L[0]+(R[0]-L[0])*t,L[1]+(R[1]-L[1])*t];const a=p(k/n),b=p((k+1)/n),c=k%2?"#FFF4E0":"#FF6D5A";s+=`<path d="M${ax} ${ay}L${a[0]} ${a[1]}Q${(a[0]+b[0])/2} ${(a[1]+b[1])/2+26} ${b[0]} ${b[1]}Z" fill="${c}"/>`}s+=`<circle cx="${ax}" cy="${ay}" r="7" fill="#6B4A33"/>`}
+  s+=`<path d="M864 784L878 840M1076 784L1090 840" stroke="#2E6E80" stroke-width="10" stroke-linecap="round"/><path d="M846 782H1096" stroke="#3E7C8C" stroke-width="18" stroke-linecap="round"/><path d="M850 780L806 684" stroke="#3E7C8C" stroke-width="18" stroke-linecap="round"/><path d="M860 778H1090" stroke="#E7F4F1" stroke-width="5" stroke-dasharray="14 10"/>`;
+  s+=`<g class="sl"><path d="M846 760L816 702" stroke="#41608A" stroke-width="46" stroke-linecap="round"/><path d="M858 768H936" stroke="#FF6D5A" stroke-width="34" stroke-linecap="round"/><path d="M936 768L1062 760" stroke="#C98A64" stroke-width="20" stroke-linecap="round"/><ellipse cx="1074" cy="752" rx="10" ry="15" fill="#B47A55"/><path d="M846 724Q880 748 916 742" stroke="#C98A64" stroke-width="13" fill="none" stroke-linecap="round"/><circle cx="808" cy="664" r="27" fill="#C98A64"/><rect x="800" y="656" width="34" height="12" rx="4" fill="#0A2833"/><ellipse cx="804" cy="644" rx="54" ry="11" fill="#FFC84A"/><path d="M776 644a28 26 0 0 1 56 0z" fill="#FFD27A"/><rect x="777" y="634" width="54" height="8" fill="#FF6D5A"/></g>`;
+  s+=`<path d="M1150 790h56l-6 50h-44z" fill="#8A5A3B"/><ellipse cx="1178" cy="790" rx="34" ry="9" fill="#A87449"/><circle cx="1168" cy="768" r="20" fill="#7A4E33"/><circle cx="1168" cy="764" r="11" fill="#FFF8EC"/><line x1="1172" y1="760" x2="1190" y2="730" stroke="#5FB8EE" stroke-width="3"/><path d="M1182 738l14 -10l-2 14z" fill="#FF6D5A"/>`;
+  s+=`<path d="M570 830L752 830L736 856L556 856Z" fill="#5FB8A0"/><path d="M600 830L618 830L602 856L584 856ZM650 830L668 830L652 856L634 856ZM700 830L718 830L702 856L684 856Z" fill="#fff"/>`;
+  s+=`<g class="sl">`+FX.bigMax(650,846,1.05,true)+`</g>`+FX.spark(480,836,24);
+  s+=`<rect x="170" y="820" width="110" height="46" fill="#E2C38D"/><rect x="196" y="782" width="58" height="40" fill="#E2C38D"/>`+[170,196,222,248].map(x=>`<rect x="${x}" y="808" width="14" height="14" fill="#E2C38D"/>`).join("")+`<rect x="196" y="770" width="12" height="14" fill="#E2C38D"/><rect x="242" y="770" width="12" height="14" fill="#E2C38D"/><line x1="225" y1="782" x2="225" y2="730" stroke="#6B4A33" stroke-width="3"/><g class="sway" style="transform-origin:225px 732px"><path d="M225 732l30 9-30 9z" fill="#FF6D5A"/></g><rect x="214" y="838" width="22" height="28" rx="11" fill="#CDAE7A"/>`;
+  s+=`<path d="M1380 872l8 -22 8 22 22 2-18 12 6 22-18-12-18 12 6-22-18-12z" fill="#FF8A72"/><path d="M1490 860q14 -18 28 0q-14 10 -28 0z" fill="#FFF8EC"/>`;
+  return {svg:s,gy:846,x1:400,wk:178,fx:900}}
+};
+ENDS.hammock={name:"Unwind",when:"Last stop",kick:"LAST STOP",sign:"Last stop →",sky:["#FFD9A8","#FFF1DC"],far:()=>"",near:()=>"",fin:FINALES.hammock};
+ENDS.beach={name:"Unwind",when:"Last stop",kick:"LAST STOP",sign:"Last stop →",sky:["#8ED0F0","#E6F6FC"],far:()=>"",near:()=>"",fin:FINALES.beach};
+
+const END=ENDS.hammock;const START=STARTS.hammock;const EX=START?.9:0;
 const ZONES={sky:i=>i===4?END.sky:SETS.playful.sky(i),far:(i,U)=>i===4?END.far(U):SETS.playful.far(i,U),near:(i,U)=>i===4?END.near(U):SETS.playful.near(i,U)+(i===3?K.end(U,END.sign):"")};
 </script>
 <script>
 {
-const MODE="G",TINT=["#FFFFFF", "#EEF2F4", "#FFF3E4", "#EAF6F1", "#F6F1EA", "#FFF6E8"];
+const MODE="G",TINT=["#FFFFFF", "#EEF2F4", "#FFF3E4", "#EAF6F1", "#F6F1EA", "#EAF0F3"];
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $=id=>document.getElementById(id);
 const strip=$("strip"),near=$("near"),farBox=$("far"),rider=$("rider"),track=$("track"),stage=$("stage"),nav=$("nav");
 const panes=[$("top"),$("c0"),$("c1"),$("c2"),$("c3"),$("c4")];
-const legs=[...rider.querySelectorAll(".lg")],gos=[...document.querySelectorAll("[data-go]")];
+let FIN=null,SV=null,legs=[...rider.querySelectorAll(".lg")],gos=[...document.querySelectorAll("[data-go]")];
 const NAMES=["Data & AI","Stealth","Sparkball","Consulting",END.name],WHEN=["Now","Also","Before","Before that",END.when];
 let W,H,U,S,wx,fz=[],small;
 const cl=t=>Math.min(1,Math.max(0,t)),sm=t=>{t=cl(t);return t*t*(3-2*t)};
@@ -415,10 +543,12 @@ function build(){
   H=Math.round(Math.min(small?150:230,innerHeight*(small?.19:.26)));
   const R=document.documentElement.style;R.setProperty("--sh",H+"px");R.setProperty("--nh",Math.round(nav.getBoundingClientRect().bottom)+"px");
   U=W*200/H;wx=small?W*.06:W*.3;R.setProperty("--wx",wx+"px");
-  S=Math.round(innerHeight*(MODE==="G"?.95:1.15));track.style.height=(6*S+innerHeight)+"px";
+  S=Math.round(innerHeight*(MODE==="G"?.95:1.15));track.style.height=((6+EX)*S+innerHeight)+"px";
   if(MODE!=="G"){farBox.innerHTML=[0,1,2,3].map(i=>`<div class="fz">${ZONES.wrap(U,ZONES.far(i,U))}</div>`).join("");fz=[...farBox.children];
   near.style.width=(6*W)+"px";near.style.left=(-W)+"px";
   near.innerHTML=[-1,0,1,2,3,4].map(i=>`<div class="nz" style="left:${(i+1)*W}px;width:${W}px">${ZONES.wrap(U,ZONES.near(Math.min(i,3),U,i<0||i>3))}</div>`).join("");}
+  if(END.fin){FIN=END.fin();{const vis=900*W/innerHeight;FIN.vx=vis<1600?Math.max(0,Math.min(1600-vis,(FIN.fx||800)-vis/2)):800-vis/2;FIN.vb=vis<1600?`${FIN.vx} 0 ${vis} 900`:"0 0 1600 900"}$("finsvg").innerHTML=`<svg viewBox="${FIN.vb}" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">${FIN.svg}<g id="fw"><svg viewBox="0 0 110 100" overflow="visible">${WALK_SVG}</svg></g></svg>`;legs=[...document.querySelectorAll(".lg")]}
+  if(START){SV=START();{const vis=900*W/innerHeight;SV.vx=vis<1600?Math.max(0,Math.min(1600-vis,SV.fx-vis/2)):800-vis/2;SV.vb=vis<1600?`${SV.vx} 0 ${vis} 900`:"0 0 1600 900"}$("startsvg").innerHTML=`<svg viewBox="${SV.vb}" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">${SV.svg}<g id="sw"><svg viewBox="0 0 110 100" overflow="visible">${WALK_SVG}</svg></g></svg>`;legs=[...document.querySelectorAll(".lg")]}
   fit();last=-9;shown=-9;lastX=null;drawn=null;frame();
 }
 function fit(){panes.forEach(p=>{const w=p.querySelector(".wrap");w.style.transform="";const cs=getComputedStyle(p);const av=p.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);const s=Math.min(1,av/w.offsetHeight);if(s<1)w.style.transform=`scale(${s.toFixed(3)})`})}
@@ -432,7 +562,7 @@ function drawArea(sa){drawn=sa;AW=Math.round(W*(small?1.8:1.35));const UA=AW*200
 /* game mode: one area on screen at a time, a full-screen wipe between areas */
 const wipe=$("wipe");
 function card(a){$("wk").textContent=a<0?"START":(a===4?END.kick:"AREA 0"+(a+1)+" · "+WHEN[a]);$("wn").innerHTML=(a<0?"About":NAMES[a])+"<i>.</i>"}
-function riderC(){const r=rider.getBoundingClientRect(),s=stage.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height*.4-s.top]}
+function riderC(){const r=(stage.classList.contains("fin")?$("fw"):stage.classList.contains("strt")?$("sw"):rider).getBoundingClientRect(),s=stage.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height*.4-s.top]}
 function circ(r,[x,y]){return `circle(${r}px at ${x}px ${y}px)`}
 function runWipe(){
   if(still){shown=last;showPanes(shown);frame();return}
@@ -450,7 +580,7 @@ function runWipe(){
   };
 }
 function frame(){
-  u=cl((scrollY-track.offsetTop)/S/6)*6;
+  {const raw=(scrollY-track.offsetTop)/S;u=cl((raw<1+EX?raw/(1+EX):raw-EX)/6)*6}
   const a=Math.max(-1,Math.min(4,Math.floor(u-1)));
   if(MODE==="G"){
     pw=u-1.5;
@@ -462,8 +592,14 @@ function frame(){
     const cam=Math.max(0,Math.min(AW-W,wxw-(W*.4-rw/2)));
     near.style.transform=`translateX(${-cam}px)`;if(farBox.firstChild)farBox.firstChild.style.transform=`translateX(${-cam*.5}px)`;
     rider.style.left=(wxw-cam)+"px";
+    const fin=sa===4&&!!END.fin;stage.classList.toggle("fin",fin);
+    if(fin&&FIN){const x0=Math.max(FIN.vx,0)-FIN.wk,p=Math.min(1,f/.55),vx=x0+p*(FIN.x1-x0),k=FIN.wk,bk=rider.classList.contains("back");
+      $("fw").setAttribute("transform",`translate(${vx} ${FIN.gy-k*100/110})`+(bk?` translate(${k} 0) scale(-1 1)`:""));$("fw").firstElementChild.setAttribute("width",k);$("fw").firstElementChild.setAttribute("height",k*100/110);$("fin").classList.toggle("rest",f>.55)}
+    const stt=sa===-1&&!!SV;stage.classList.toggle("strt",stt);
+    if(stt){$("start").dataset.p=f<.36?"a":f<.5?"b":"c";const vis=900*W/innerHeight,right=(vis<1600?SV.vx+vis:800+vis/2)+10,p2=cl((f-.52)/.48),vx=SV.xr+p2*(right-SV.xr),k=SV.wk,bk=rider.classList.contains("back");
+      $("sw").setAttribute("transform",`translate(${vx} ${SV.gy-k*100/110})`+(bk?` translate(${k} 0) scale(-1 1)`:""));$("sw").firstElementChild.setAttribute("width",k);$("sw").firstElementChild.setAttribute("height",k*100/110);$("panes").style.opacity=1-sm((f-.28)/.12)}else $("panes").style.opacity="";
     if(lastX!==null&&Math.abs(wxw-lastX)>.5)rider.classList.toggle("back",wxw<lastX);
-    if(!still&&lastX!==null){const mv=Math.min(1,Math.abs(wxw-lastX)/2);const g=Math.sin(wxw/14)*24*mv;[[0,g,24,60],[1,-g,34,60],[2,-g,69,82],[3,g,91,82]].forEach(([i,ang,cx,cy])=>legs[i]&&legs[i].setAttribute("transform",`rotate(${ang} ${cx} ${cy})`))}
+    if(!still&&lastX!==null){const mv=Math.min(1,Math.abs(wxw-lastX)/2);const g=Math.sin(wxw/14)*24*mv;legs.forEach((l,i)=>{const [ang,cx,cy]=[[g,24,60],[-g,34,60],[-g,69,82],[g,91,82]][i%4];l.setAttribute("transform",`rotate(${ang} ${cx} ${cy})`)})}
     lastX=wxw;
   }else{
     const p0=-1.5+wx/W;pw=u<1?p0+u*(-.5-p0):u-1.5;const x=(pw+.5)*W-wx;
@@ -473,12 +609,12 @@ function frame(){
     strip.style.setProperty("--s1",mix(ZONES.sky[k][0],ZONES.sky[k+1][0],t));strip.style.setProperty("--s2",mix(ZONES.sky[k][1],ZONES.sky[k+1][1],t));
     const b=Math.max(-1,Math.min(3,Math.floor(pw+.5)));
     if(b!==last){showPanes(b);gos.forEach(g=>{const j=+g.dataset.go;g.classList.toggle("on",j===b);g.classList.toggle("done",j<b)});last=b}
-    if(!still&&lastX!==null){const mv=Math.min(1,Math.abs(x-lastX)/3);const g=Math.sin(x/18)*24*mv;[[0,g,24,60],[1,-g,34,60],[2,-g,69,82],[3,g,91,82]].forEach(([i,ang,cx,cy])=>legs[i]&&legs[i].setAttribute("transform",`rotate(${ang} ${cx} ${cy})`))}
+    if(!still&&lastX!==null){const mv=Math.min(1,Math.abs(x-lastX)/3);const g=Math.sin(x/18)*24*mv;legs.forEach((l,i)=>{const [ang,cx,cy]=[[g,24,60],[-g,34,60],[-g,69,82],[g,91,82]][i%4];l.setAttribute("transform",`rotate(${ang} ${cx} ${cy})`)})}
     lastX=x;
   }
   const f=Math.max(1/12,Math.min(11/12,u/6));$("dot").style.left=f*100+"%";$("tf").style.width=(f-1/12)*100+"%";
 }
-gos.forEach(g=>g.addEventListener("click",e=>{e.preventDefault();const j=+g.dataset.go;const top=track.offsetTop+(j<0?0:(j+1.5)*S);if(MODE==="G"){jump=true;scrollTo({top,behavior:"instant"})}else scrollTo({top,behavior:still?"auto":"smooth"})}));
+gos.forEach(g=>g.addEventListener("click",e=>{e.preventDefault();const j=+g.dataset.go;const top=track.offsetTop+(j<0?0:(j+1.5+EX)*S);if(MODE==="G"){jump=true;scrollTo({top,behavior:"instant"})}else scrollTo({top,behavior:still?"auto":"smooth"})}));
 let tick=false;
 addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(()=>{frame();tick=false})}},{passive:true});
 let rz;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(build,120)});
