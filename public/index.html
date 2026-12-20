@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandler, scenes: playful</title>
+<title>Chandler, ending: last stop</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -98,8 +98,8 @@ html{scroll-behavior:auto}
 .rider.back svg{transform:scaleX(-1)}
 .nav{background:rgba(255,255,255,.9)}
 .logo{margin-right:0}
-.trail{position:relative;flex:1;max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);align-self:stretch}
-.tl,.tf{position:absolute;left:10%;right:10%;top:15px;height:3px;border-radius:2px;background:#DCE3E6}
+.trail{position:relative;flex:1;max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(6,1fr);align-self:stretch}
+.tl,.tf{position:absolute;left:8.333%;right:8.333%;top:15px;height:3px;border-radius:2px;background:#DCE3E6}
 .tf{right:auto;width:0;background:var(--gold)}
 .st{position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;text-decoration:none;font:600 13.5px "Albert Sans",sans-serif;color:var(--soft);padding-top:8px;min-height:44px}
 .st b{width:17px;height:17px;border-radius:50%;background:#fff;border:3px solid #DCE3E6;z-index:1}
@@ -136,10 +136,24 @@ html{scroll-behavior:auto}
 .strip svg .drift{animation:drift 14s ease-in-out infinite alternate}
 @keyframes drift{to{transform:translateX(40px)}}
 @media(prefers-reduced-motion:reduce){.strip svg *{animation:none!important}}
+
+.lk{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.lk a,.lk button{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:8px 14px;border-radius:999px;background:var(--pale);color:var(--ink);text-decoration:none;font:600 15px "Albert Sans",sans-serif;border:0;cursor:pointer}
+.lk button span{font:500 12px "IBM Plex Mono",monospace;color:var(--soft)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.acts .cta{margin-top:0;border:0;cursor:pointer;font:700 16px "Albert Sans",sans-serif;gap:10px}
+.cta span{font:500 12px "IBM Plex Mono",monospace;opacity:.75}
+.cta.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+@media(max-width:900px){.lk a,.lk button{font-size:14px;min-height:40px;padding:6px 12px}}
+
+.rs div{display:grid;grid-template-columns:6.5em 1fr;gap:12px;padding:11px 0;border-top:1px solid #E7D9BF}
+.rs div:last-child{border-bottom:1px solid #E7D9BF}
+.rs small{color:#9A7A3E;font:500 13px "IBM Plex Mono",monospace;padding-top:3px}
+.rs b{font:800 18px Gabarito,sans-serif;display:block}.rs span{color:var(--body);font-size:15px}
 </style>
 </head>
 <body>
-<nav class="nav" id="nav"><a class="logo" href="#top" data-go="-1">chandler<i>.</i></a><div class="trail"><i class="tl"></i><i class="tf" id="tf"></i><a class="st" href="#top" data-go="-1"><b></b><span>About</span></a><a class="st" href="#c0" data-go="0"><b></b><span>Data & AI</span></a><a class="st" href="#c1" data-go="1"><b></b><span>Stealth</span></a><a class="st" href="#c2" data-go="2"><b></b><span>Sparkball</span></a><a class="st" href="#c3" data-go="3"><b></b><span>Consulting</span></a><span class="dot" id="dot"><img src="assets/max.png" alt=""></span></div><a class="hi" href="#links">Say hi</a></nav>
+<nav class="nav" id="nav"><a class="logo" href="#top" data-go="-1">chandler<i>.</i></a><div class="trail"><i class="tl"></i><i class="tf" id="tf"></i><a class="st" href="#top" data-go="-1"><b></b><span>About</span></a><a class="st" href="#c0" data-go="0"><b></b><span>Data & AI</span></a><a class="st" href="#c1" data-go="1"><b></b><span>Stealth</span></a><a class="st" href="#c2" data-go="2"><b></b><span>Sparkball</span></a><a class="st" href="#c3" data-go="3"><b></b><span>Consulting</span></a><a class="st" href="#c4" data-go="4"><b></b><span>The end</span></a><span class="dot" id="dot"><img src="assets/max.png" alt=""></span></div></nav>
 
 <div class="track" id="track"><div class="stage" id="stage">
 <div class="panes" id="panes">
@@ -148,7 +162,7 @@ html{scroll-behavior:auto}
   <div>
    <h1>Hi, I'm Chandler<i>.</i></h1>
    <p>What I'm doing now and what came before, newest first. Max and I walk through one place for each.</p>
-   <div class="idx"><a href="#c0" data-go="0"><small>Now</small>Data & AI</a><a href="#c1" data-go="1"><small>Also</small>Stealth</a><a href="#c2" data-go="2"><small>Before</small>Sparkball</a><a href="#c3" data-go="3"><small>Before that</small>Consulting</a></div>
+   <div class="lk"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn ↗</a><a href="https://github.com/CThomlison">GitHub ↗</a><a href="https://store.steampowered.com/search/?term=Sparkball">Sparkball on Steam ↗</a><button type="button" class="mail">chandler@liveopti.com <span>Copy</span></button></div>
    <p class="hint">Scroll to start walking →</p>
   </div>
 </div></section>
@@ -190,6 +204,12 @@ html{scroll-behavior:auto}
     <div class="chips xtra"><span>Lonestar Gridworks</span><span>Brazos Health Partners</span><span>Cottonwood Bank</span><span>Northline Freight</span><span>Redbird Energy</span><span>Mesa Grocers</span></div>
     <p class="fine">Client names are placeholders.</p>
    </div></div></section>
+<section class="pane ch" id="c4"><div class="wrap"><div class="num">05</div><div class="l">
+    <div class="kick">Last stop</div>
+    <h2>Thanks for walking<i>.</i></h2>
+    <p class="lead">That's the whole tour, newest to oldest. If any of it sounds like something we should build together, my inbox is open.</p>
+    <div class="acts"><button type="button" class="cta mail">chandler@liveopti.com <span>Copy</span></button><a class="cta alt" href="#top" data-go="-1">Walk it again ↺</a></div></div>
+   <div class="r"><div class="rs"><div><small>Now</small><p><b>Data &amp; AI Lead</b><span>Data & AI</span></p></div><div><small>2026</small><p><b>Founder</b><span>Stealth</span></p></div><div><small>2021–2026</small><p><b>Co-Founder &amp; CEO</b><span>Opti Games (Sparkball)</span></p></div><div><small>2021–2022</small><p><b>Solutions Director</b><span>3Cloud</span></p></div><div><small>2012–2021</small><p><b>Manager, Innovation &amp; Offerings</b><span>Avanade</span></p></div><div><small>School</small><p><b>MBA, LSU Shreveport</b><span>BA, SMU</span></p></div></div></div></div></section>
 </div>
 <div class="strip" id="strip" aria-hidden="true">
  <div id="cam"><div id="far"></div><div id="near"></div><div class="rider" id="rider"><svg viewBox="0 0 110 100"><g><rect class="lg" x="20" y="58" width="8" height="30" rx="4" fill="#2E4A6B"/><rect class="lg" x="30" y="58" width="8" height="30" rx="4" fill="#24405F"/></g><rect x="14" y="22" width="30" height="42" rx="14" fill="#41608A"/><circle cx="29" cy="12" r="11" fill="#C98A64"/><path d="M18 9a11 11 0 0 1 22 0c-6-3-14-3-22 0z" fill="#5A3B28"/><line x1="42" y1="40" x2="66" y2="66" stroke="#B9CDD2" stroke-width="2"/><ellipse cx="80" cy="78" rx="20" ry="11" fill="#F2A93B"/><rect class="lg" x="66" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><rect class="lg" x="88" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><circle cx="98" cy="66" r="11" fill="#F2A93B"/><ellipse cx="92" cy="68" rx="4" ry="8" fill="#D88A22"/><circle cx="101" cy="64" r="1.8" fill="#0A2833"/><ellipse cx="107" cy="69" rx="3" ry="2.2" fill="#0A2833"/><path d="M60 72q-8-10 0-16" stroke="#F2A93B" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="88" y="73" width="8" height="3" rx="1.5" fill="#FF6D5A"/></svg></div></div>
@@ -197,23 +217,7 @@ html{scroll-behavior:auto}
 <div id="wipe" aria-hidden="true"><div><small id="wk">START</small><b id="wn">About<i>.</i></b><span class="ld"><i></i><i></i><i></i></span></div></div>
 </div></div>
 
-<footer class="foot" id="links"><div class="in">
-  <h2>Say hi.</h2>
-  <div class="links">
-        <a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn <span>↗</span></a>
-    <a href="https://github.com/CThomlison">GitHub <span>↗</span></a>
-    <a href="https://store.steampowered.com/search/?term=Sparkball">Sparkball on Steam <span>↗</span></a>
-    <button type="button" id="mail">chandler@liveopti.com <span>Copy</span></button>
-  </div>
-  <div class="res">
-    <div><small>Now</small><b>Data &amp; AI Lead</b><span>Data & AI</span></div>
-    <div><small>2026 – now</small><b>Founder</b><span>Stealth</span></div>
-    <div><small>2021 – 2026</small><b>Co-Founder &amp; CEO</b><span>Opti Games (Sparkball)</span></div>
-    <div><small>2021 – 2022</small><b>Solutions Director</b><span>3Cloud</span></div>
-    <div><small>2012 – 2021</small><b>Manager, Innovation &amp; Offerings</b><span>Avanade</span></div>
-    <div><small>Education</small><b>MBA, LSU Shreveport</b><span>BA, Southern Methodist University</span></div>
-  </div>
-</div></footer>
+
 
 <script>
 /* Scene sets for the walking strip. Each set has five areas: -1 (About) and 0..3 (chapters).
@@ -365,17 +369,42 @@ SETS.loud={
   return s}
 };
 
-const ZONES=SETS.playful;
+/* ---------------- endings: a sixth area after Consulting ---------------- */
+const ENDS={
+ bench:{name:"The end",when:"Last stop",kick:"LAST STOP",sign:"Last stop →",sky:["#F7A86B","#FFE3B5"],
+  far(U){return `<circle cx="${U*.6}" cy="112" r="26" fill="#FFC84A"/><path d="M0 130Q${U*.3} 112 ${U*.55} 126T${U} 122V130Z" fill="#E59A6A"/><rect x="0" y="128" width="${U}" height="22" fill="#5FB8EE"/><rect x="${U*.6-24}" y="132" width="48" height="2" fill="#FFE7A8"/><rect x="${U*.6-14}" y="138" width="28" height="2" fill="#FFE7A8"/><rect x="${U*.6-6}" y="144" width="12" height="2" fill="#FFE7A8"/>`},
+  near(U){let s=K.ground(U,"#5FB8A0","#7FCBB2")+K.tree(U*.2);const b=U*.5;
+   s+=`<rect x="${b-30}" y="122" width="60" height="5" rx="2" fill="#8A5A3B"/><rect x="${b-30}" y="112" width="60" height="5" rx="2" fill="#8A5A3B"/><rect x="${b-26}" y="127" width="4" height="23" fill="#5A3B28"/><rect x="${b+22}" y="127" width="4" height="23" fill="#5A3B28"/>`+K.bubble(b,82,92,"Same time tomorrow?");
+   const e=U*.74;s+=`<rect x="${e-2}" y="108" width="4" height="42" fill="#8A5A3B"/><path d="M${e-30} 92h56l8 9-8 9h-56z" fill="#FFF8EC"/>`+K.t(e,105,11,"THE END","#0F3038",900);
+   s+=K.lamp(U*.9);for(let k=0;k<6;k++)s+=`<circle class="blink" style="animation-delay:${k*.3}s" cx="${U*.3+k*U*.09}" cy="${90+(k%3)*12}" r="1.6" fill="#FFE7A8"/>`;return s}},
+ credits:{name:"Credits",when:"The end",kick:"THE END",sign:"Credits →",sky:["#0A2833","#1D4A57"],
+  far(U){return K.stars(U,40,70)+`<path d="M0 150V124Q${U*.3} 104 ${U*.6} 122T${U} 118V150Z" fill="#163C47"/>`},
+  near(U){let s=K.ground(U,"#0F3038","#2C5560");const c=U*.5;
+   s+=`<rect x="${c-80}" y="100" width="4" height="50" fill="#41545C"/><rect x="${c+76}" y="100" width="4" height="50" fill="#41545C"/><rect x="${c-100}" y="30" width="200" height="76" rx="3" fill="#E7F4F1"/>`+`<g class="blink">`+K.t(c,72,24,"THE END","#0A2833",900)+`</g>`+K.t(c,92,7,"thanks for watching","#41608A",700,"Albert Sans");
+   [[U*.22,"#FF6D5A"],[U*.34,"#5FB8EE"],[U*.68,"#F2A93B"],[U*.8,"#B98CD1"]].forEach(([x,col])=>s+=`<path d="M${x-22} 146v-10q2-8 10-9l6-8h14l6 8q10 1 10 9v10z" fill="${col}"/><circle cx="${x-12}" cy="147" r="4" fill="#0A2833"/><circle cx="${x+12}" cy="147" r="4" fill="#0A2833"/>`);
+   const p=U*.92;s+=`<rect x="${p-14}" y="118" width="28" height="32" rx="3" fill="#FF6D5A"/><rect x="${p-14}" y="118" width="28" height="8" fill="#fff"/>`+K.t(p,136,6,"POP","#fff",900)+`<circle class="bob" cx="${p-5}" cy="114" r="3" fill="#FFF8EC"/><circle class="bob d2" cx="${p+4}" cy="112" r="3" fill="#FFF8EC"/>`;return s}},
+ postcard:{name:"Write me",when:"Last stop",kick:"LAST STOP",sign:"Post office →",sky:["#BFE3F2","#FFF3E4"],
+  far(U){let s="";for(let x=0,k=0;x<U;x+=64,k++){const h=34+14*(k%3);s+=`<rect x="${x}" y="${150-h}" width="58" height="${h}" fill="#D6E6EC"/><path d="M${x-4} ${150-h}h66l-8-10h-50z" fill="#C5D8E0"/>`}return s+K.cloud(U*.3,36,1,"#fff","drift")},
+  near(U){let s=K.ground(U,"#D5DCE0","#EEF0F4");const x=U*.4;
+   s+=`<rect x="${x-70}" y="64" width="140" height="86" fill="#FFF8EC"/><rect x="${x-76}" y="58" width="152" height="10" fill="#FF6D5A"/>`+K.t(x,84,13,"POST OFFICE","#0F3038",900)+`<rect x="${x-14}" y="104" width="28" height="46" rx="3" fill="#0A2833"/><rect x="${x-56}" y="98" width="30" height="24" fill="#BFE3F2"/><rect x="${x+26}" y="98" width="30" height="24" fill="#BFE3F2"/>`;
+   s+=`<rect x="${x+70}" y="40" width="2" height="24" fill="#41545C"/><g class="sway" style="transform-origin:${x+72}px 42px"><rect x="${x+72}" y="40" width="18" height="11" fill="#F2A93B"/></g>`;
+   const m=U*.68;s+=`<rect x="${m-3}" y="128" width="6" height="22" fill="#24405F"/><path d="M${m-16} 130v-24a16 16 0 0 1 32 0v24z" fill="#5FB8EE"/><rect x="${m-8}" y="108" width="16" height="3" fill="#0A2833"/>`;
+   [[m-30,70,0],[m+6,56,1],[m+36,74,2]].forEach(([ex,ey,k])=>s+=`<g class="bob d${k}"><rect x="${ex}" y="${ey}" width="18" height="12" rx="1.5" fill="#fff"/><path d="M${ex} ${ey}l9 7 9-7" stroke="#B9CDD2" stroke-width="1.2" fill="none"/></g>`);
+   s+=K.bubble(U*.86,96,64,"Write back!");return s}}
+};
+
+const END=ENDS.bench;
+const ZONES={sky:i=>i===4?END.sky:SETS.playful.sky(i),far:(i,U)=>i===4?END.far(U):SETS.playful.far(i,U),near:(i,U)=>i===4?END.near(U):SETS.playful.near(i,U)+(i===3?K.end(U,END.sign):"")};
 </script>
 <script>
 {
-const MODE="G",TINT=["#FFFFFF", "#EEF2F4", "#FFF3E4", "#EAF6F1", "#F6F1EA"];
+const MODE="G",TINT=["#FFFFFF", "#EEF2F4", "#FFF3E4", "#EAF6F1", "#F6F1EA", "#FFF6E8"];
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $=id=>document.getElementById(id);
 const strip=$("strip"),near=$("near"),farBox=$("far"),rider=$("rider"),track=$("track"),stage=$("stage"),nav=$("nav");
-const panes=[$("top"),$("c0"),$("c1"),$("c2"),$("c3")];
+const panes=[$("top"),$("c0"),$("c1"),$("c2"),$("c3"),$("c4")];
 const legs=[...rider.querySelectorAll(".lg")],gos=[...document.querySelectorAll("[data-go]")];
-const NAMES=["Data & AI","Stealth","Sparkball","Consulting"],WHEN=["Now","Also","Before","Before that"];
+const NAMES=["Data & AI","Stealth","Sparkball","Consulting",END.name],WHEN=["Now","Also","Before","Before that",END.when];
 let W,H,U,S,wx,fz=[],small;
 const cl=t=>Math.min(1,Math.max(0,t)),sm=t=>{t=cl(t);return t*t*(3-2*t)};
 const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
@@ -386,7 +415,7 @@ function build(){
   H=Math.round(Math.min(small?150:230,innerHeight*(small?.19:.26)));
   const R=document.documentElement.style;R.setProperty("--sh",H+"px");R.setProperty("--nh",Math.round(nav.getBoundingClientRect().bottom)+"px");
   U=W*200/H;wx=small?W*.06:W*.3;R.setProperty("--wx",wx+"px");
-  S=Math.round(innerHeight*(MODE==="G"?.95:1.15));track.style.height=(5*S+innerHeight)+"px";
+  S=Math.round(innerHeight*(MODE==="G"?.95:1.15));track.style.height=(6*S+innerHeight)+"px";
   if(MODE!=="G"){farBox.innerHTML=[0,1,2,3].map(i=>`<div class="fz">${ZONES.wrap(U,ZONES.far(i,U))}</div>`).join("");fz=[...farBox.children];
   near.style.width=(6*W)+"px";near.style.left=(-W)+"px";
   near.innerHTML=[-1,0,1,2,3,4].map(i=>`<div class="nz" style="left:${(i+1)*W}px;width:${W}px">${ZONES.wrap(U,ZONES.near(Math.min(i,3),U,i<0||i>3))}</div>`).join("");}
@@ -402,7 +431,7 @@ function drawArea(sa){drawn=sa;AW=Math.round(W*(small?1.8:1.35));const UA=AW*200
   const sk=ZONES.sky(sa);strip.style.setProperty("--s1",sk[0]);strip.style.setProperty("--s2",sk[1]);}
 /* game mode: one area on screen at a time, a full-screen wipe between areas */
 const wipe=$("wipe");
-function card(a){$("wk").textContent=a<0?"START":"AREA 0"+(a+1)+" · "+WHEN[a];$("wn").innerHTML=(a<0?"About":NAMES[a])+"<i>.</i>"}
+function card(a){$("wk").textContent=a<0?"START":(a===4?END.kick:"AREA 0"+(a+1)+" · "+WHEN[a]);$("wn").innerHTML=(a<0?"About":NAMES[a])+"<i>.</i>"}
 function riderC(){const r=rider.getBoundingClientRect(),s=stage.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height*.4-s.top]}
 function circ(r,[x,y]){return `circle(${r}px at ${x}px ${y}px)`}
 function runWipe(){
@@ -421,8 +450,8 @@ function runWipe(){
   };
 }
 function frame(){
-  u=cl((scrollY-track.offsetTop)/S/5)*5;
-  const a=Math.max(-1,Math.min(3,Math.floor(u-1)));
+  u=cl((scrollY-track.offsetTop)/S/6)*6;
+  const a=Math.max(-1,Math.min(4,Math.floor(u-1)));
   if(MODE==="G"){
     pw=u-1.5;
     if(a!==last){last=a;gos.forEach(g=>{const j=+g.dataset.go;g.classList.toggle("on",j===a);g.classList.toggle("done",j<a)});if(shown===-9||jump){shown=a;showPanes(a);lastX=null}else if(!busy)runWipe()}
@@ -447,14 +476,14 @@ function frame(){
     if(!still&&lastX!==null){const mv=Math.min(1,Math.abs(x-lastX)/3);const g=Math.sin(x/18)*24*mv;[[0,g,24,60],[1,-g,34,60],[2,-g,69,82],[3,g,91,82]].forEach(([i,ang,cx,cy])=>legs[i]&&legs[i].setAttribute("transform",`rotate(${ang} ${cx} ${cy})`))}
     lastX=x;
   }
-  const f=Math.max(.04,Math.min(.96,(MODE==="G"?u:pw+1.5)/5));$("dot").style.left=f*100+"%";$("tf").style.width=Math.max(0,f-.1)*100+"%";
+  const f=Math.max(1/12,Math.min(11/12,u/6));$("dot").style.left=f*100+"%";$("tf").style.width=(f-1/12)*100+"%";
 }
 gos.forEach(g=>g.addEventListener("click",e=>{e.preventDefault();const j=+g.dataset.go;const top=track.offsetTop+(j<0?0:(j+1.5)*S);if(MODE==="G"){jump=true;scrollTo({top,behavior:"instant"})}else scrollTo({top,behavior:still?"auto":"smooth"})}));
 let tick=false;
 addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(()=>{frame();tick=false})}},{passive:true});
 let rz;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(build,120)});
 build();document.fonts&&document.fonts.ready.then(fit);
-const m=$("mail");m.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("chandler@liveopti.com");m.lastElementChild.textContent="Copied"}catch{m.lastElementChild.textContent="Select to copy"}});
+document.querySelectorAll(".mail").forEach(m=>m.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("chandler@liveopti.com");m.lastElementChild.textContent="Copied"}catch{m.lastElementChild.textContent="Select to copy"}}));
 }
 </script>
 </body>
