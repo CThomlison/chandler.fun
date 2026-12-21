@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandler, About A: title card</title>
+<title>Chandler, signboard 1: Max photo link</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -204,6 +204,8 @@ a.mx{display:inline-block;margin-left:8px;font:600 14px "Albert Sans",sans-serif
 .gh a:hover,.gh button:hover{border-color:var(--ink)}
 .icl{gap:22px;margin-top:20px}.icl a,.icl button{display:inline-flex;align-items:center;gap:8px}.icl svg{width:18px;height:18px;color:var(--ink)}
 .tl2 a:hover,.icl a:hover,.icl button:hover{color:#B06F0C}
+.tl2 .mail:hover{color:#B06F0C}.tl2 .mail span:not(.tip){font:inherit;color:#C47F12}.mail{position:relative}.mail .tip{position:absolute;left:50%;bottom:calc(100% + 10px);margin:0!important;transform:translate(-50%,4px);opacity:0;pointer-events:none;background:#0A2833;color:#fff!important;font:600 11px/1 "IBM Plex Mono",monospace!important;letter-spacing:.08em;padding:7px 10px;border-radius:7px;white-space:nowrap;transition:opacity .15s,transform .15s;z-index:5}
+.mail .tip::after{content:"";position:absolute;left:50%;top:100%;margin-left:-5px;border:5px solid transparent;border-top-color:#0A2833}.mail.tp .tip{opacity:1;transform:translate(-50%,0)}
 /* 1 card */
 .g1 .wrap{background:#fff;border-radius:20px;padding:28px 30px 26px;box-shadow:0 14px 40px rgba(10,40,51,.14);max-width:540px!important}
 .g1 .who img{width:64px!important}.g1 h1{font-size:clamp(30px,2.6vw,40px)!important;letter-spacing:-.02em}
@@ -293,6 +295,125 @@ a.mx{display:inline-block;margin-left:8px;font:600 14px "Albert Sans",sans-serif
 @media(max-width:760px){.pane.hero.ag{font-size:15px;padding:8px 18px!important}.ti h1{font-size:2.6em!important}.pcd h1{font-size:2.5em!important}.pcd .hint{display:none}
  .pane.hero.dlg{padding:14px 12px 0!important;font-size:13px}.dlg .wrap{grid-template-columns:1fr;padding:1.3em 1.1em 1em}.dlg .pt{display:none}.dlg .nx{display:none}}
 @media(prefers-reduced-motion:reduce){.dlg .nx{animation:none}}
+
+@media(min-width:761px){.pane.ch .rows b{font-size:23px;color:#0A2833}.pane.ch .rows span{font-size:19px;line-height:1.45;color:#24454D}.pane.ch .rows div{grid-template-columns:5.4em 1fr;padding:15px 0}}
+#dot,#tf{transition:left .55s cubic-bezier(.3,.7,.3,1),width .55s cubic-bezier(.3,.7,.3,1)}
+@media(prefers-reduced-motion:reduce){#dot,#tf{transition:none}}
+.pane .nums{grid-template-columns:repeat(3,1fr)!important}
+#wipe .wc{position:relative;z-index:2}
+.mt{position:relative;display:block;width:min(320px,70vw);height:30px;margin:26px auto 0}
+.mt::before{content:"";position:absolute;left:0;right:0;top:13px;height:3px;border-radius:2px;background:rgba(231,244,241,.25)}
+.mt i{position:absolute;top:8px;width:13px;height:13px;margin-left:-6.5px;border-radius:50%;background:#0A2833;border:2.5px solid var(--gold);box-sizing:border-box}
+.mt b{position:absolute;top:0;width:30px;height:30px;margin-left:-15px;border-radius:50%;background:#fff;border:2px solid var(--gold);overflow:hidden}
+.mt b img{width:100%;height:100%;object-fit:cover}
+#areafs{position:absolute;inset:0;z-index:1;display:none}.stage.full #areafs{display:block}
+#areasvg{position:absolute;inset:0}
+.stage.full .strip{visibility:hidden}
+.stage.full .pane.ch{align-items:center}
+.stage.full .scene-tag{display:none}
+
+/* dialogue with pages, Max's line and a quest log */
+.dq .wrap{cursor:default}
+.dq .say{cursor:pointer}
+.dq .nm{transition:background .2s}.dq .wrap[data-who="MAX"] .nm{background:#FFC84A}
+.dq .pt img{transition:opacity .15s}
+.dq .wrap[data-who="MAX"] .pt img{object-fit:cover;background:#F7E7C6}
+.dq .dqx{margin:.3em 0 0!important;min-height:1.4em;color:#9FB6BC!important;font:italic 500 .95em "Albert Sans",sans-serif!important}
+.dq .dqx a{font-style:normal;font-weight:700;color:#FFC84A;text-decoration:none;margin-left:.7em}
+.dq .dqx a:hover{color:#fff}
+.dq .nx{background:none;border:0;padding:.2em 0;cursor:pointer;color:#9FB6BC}
+.dq .nx:hover{color:#fff}
+.dq [hidden]{display:none!important}
+.dq .dql ul{list-style:none;margin:.2em 0 0;padding:0;display:grid;max-width:44em;grid-template-columns:1fr 1fr;gap:.6em 2.2em}
+.dq .dql button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:1.2em 6.4em minmax(0,1fr);align-items:baseline;width:100%;color:#F3F7F6;font:500 1.02em/1.35 "Albert Sans",sans-serif}
+.dq .dql button:focus-visible{outline:2px solid #FFC84A;outline-offset:4px;border-radius:4px}
+.dq .dql .d{color:#F2A93B;font-size:.8em}.dq .dql .d.ok{color:#5FB8A0}
+.dq .dql .w{font:500 .78em "IBM Plex Mono",monospace;color:#9FB6BC}
+.dq .dql button:hover b,.dq .dql button:focus-visible b{color:#FFC84A}
+.dq .dql b{font-weight:600}.dq .dql small{display:block;color:#9FB6BC;font-size:.82em}
+@media(max-width:760px){.pane.hero.dq{align-items:flex-end!important;padding-bottom:14px!important;overflow:visible}.dq .wrap{min-height:0!important;padding-bottom:.9em!important}.dq .chs{gap:.45em 1.2em}.dq .dql ul{grid-template-columns:1fr;gap:.45em}.dq .dql button{grid-template-columns:1.2em 5.6em minmax(0,1fr)}.dq .nx{display:inline-block!important;position:static;margin-top:.6em}.dq .nx[hidden]{display:none!important}}
+
+/* overview on the postcard paper */
+.pov .intro{max-width:30ch!important}
+.pov dl{margin:1.2em 0 0;font-size:.9em;max-width:26em}
+.pov dl div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:.7em;padding:.48em 0;border-top:1px solid #E3D9C6}
+.pov dt{font:500 .8em/1.75 "IBM Plex Mono",monospace;color:#7A8E93;letter-spacing:.02em}
+.pov dd{margin:0;font-weight:600;color:#0A2833;line-height:1.4}
+.pov .tl2{margin-top:1.2em!important}.pov .hint{margin-top:1.4em!important}
+.pov a.mx{font-size:.9em;margin-left:.4em}
+/* standing card, shared */
+.pane.hero.sc{padding:0!important;align-items:stretch;justify-content:stretch}
+.sc .wrap{display:grid!important;box-sizing:border-box;width:100%!important;max-width:none!important;min-height:100%;grid-template-columns:minmax(0,1fr);align-content:start;position:relative}
+.sc .hd{display:flex;align-items:center;gap:.85em}
+.sc .hd img{width:3.5em!important;height:3.5em;border:.16em solid var(--gold)!important;border-radius:50%;object-fit:cover;flex:none}
+.sc h1{font-size:2em!important;line-height:1;letter-spacing:-.02em;margin:0!important}
+.sc .sub{margin:.35em 0 0!important;font:500 .74em "IBM Plex Mono",monospace!important;letter-spacing:.03em}
+.sc .intro{font-size:1.06em!important;line-height:1.5;margin:0!important;max-width:36ch!important}
+.sc dl{margin:0;font-size:.94em}
+.sc dl div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:.8em;padding:.5em 0;border-top:1px solid #E3EAEC}
+.sc dt{font:500 .8em/1.8 "IBM Plex Mono",monospace;color:#5E7B84}
+.sc dd{margin:0;font-weight:600;color:#0A2833;line-height:1.4}
+.sc .tl2{gap:1.6em;margin:0!important}.sc a.mx{font-size:.9em;margin-left:.4em}
+/* A: a sign on two posts */
+.pane.hero.s1{align-items:flex-end}.s1 .wrap{min-height:0!important;row-gap:0!important;background:#fff;border-radius:.8em;padding:0;grid-template-rows:auto auto auto;box-shadow:0 .3em 0 rgba(47,94,74,.25),0 1em 2.2em rgba(10,40,51,.12)}
+.s1 .wrap::before,.s1 .wrap::after{content:"";position:absolute;top:100%;left:18%;width:.85em;height:7.2em;background:linear-gradient(90deg,#7A4E33,#94613F);border-radius:0 0 .25em .25em}
+.s1 .wrap::after{left:auto;right:18%}
+.s1 .hd{background:#41608A;border-radius:.8em .8em 0 0;padding:1em 1.5em}.s1 h1{color:#fff}.s1 .sub{color:#CFE0F0!important}.s1 .hd img{border-color:#FFC84A!important}
+.s1 .bd{padding:1.15em 1.5em .9em;display:grid;gap:1em;align-content:start}
+.s1 .tl2{padding:.85em 1.5em .95em;border-top:1px solid #E3EAEC;background:#F6F9F9;border-radius:0 0 .8em .8em}
+/* B: a wide banner in the sky, two columns */
+.s2 .wrap{background:#fff;border-radius:1em;padding:1.6em 1.9em;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);column-gap:2.2em;align-content:center;box-shadow:0 1em 2.4em rgba(10,40,51,.12)}
+.s2 .wrap::before{content:"";position:absolute;left:1.9em;right:1.9em;top:0;height:.32em;background:var(--gold);border-radius:0 0 .3em .3em}
+.s2 .l{display:grid;gap:1em;align-content:center}.s2 .tl2{gap:1.15em;flex-wrap:nowrap!important;white-space:nowrap}.s2 .sub{color:#5E7B84!important}
+.s2 dl{align-self:center}.s2 dl div:first-child{border-top:0}
+/* C: compact dark card */
+.s3 .wrap{background:#0F3038;border-radius:1em;padding:1.5em 1.6em 1.3em;gap:1.05em;align-content:center;box-shadow:inset 0 0 0 .14em rgba(242,169,59,.55),0 1em 2.2em rgba(10,40,51,.22)}
+.s3 h1{color:#F3F7F6!important}.s3 h1 i{color:#F2A93B}.s3 .sub{color:#F2A93B!important}.s3 .intro{color:#D7E3E2!important}
+.s3 dl{display:grid;grid-template-columns:1fr 1fr;gap:.2em 1.4em}.s3 dl div{grid-template-columns:1fr;gap:0;border-top:1px solid rgba(231,244,241,.14)}.s3 dl div:last-child{grid-column:1/-1;grid-template-columns:auto 1fr;gap:.8em;align-items:baseline}
+.s3 dt{color:#F2A93B;line-height:1.6}.s3 dd{color:#F3F7F6}
+.s3 .tl2 a,.s3 .tl2 button{color:#FFC84A!important;border-color:rgba(255,200,74,.5)!important}.s3 .tl2 span{color:#9FB6BC!important}.s3 a.mx{color:#FFC84A}
+@media(max-width:760px){.pane.hero.sc{font-size:15px;padding:8px 14px!important;align-items:center}.sc .wrap{display:block!important;min-height:0}.sc .wrap>*+*{margin-top:.9em!important}.sc dl{display:none}.sc h1{font-size:1.8em!important}
+ .s1 .wrap::before,.s1 .wrap::after{display:none}.s1 .bd{padding:1em}.s1 .hd{padding:.9em 1em}.s1 .tl2{padding:.8em 1em}.s2 .wrap,.s3 .wrap{padding:1.2em}.pov dl{display:none}}
+
+/* refined planks */
+.s1 .sh .ar{width:.72em;height:.86em;flex:none;display:block}
+.s1 .pk{display:inline-flex;align-items:center;gap:.5em;color:#FFF5E4;font:700 .9em/1 Gabarito,sans-serif;letter-spacing:.02em;white-space:nowrap;
+ background:radial-gradient(circle at .55em 50%,#5B3A26 0 .11em,transparent .13em),radial-gradient(circle at calc(100% - .55em) 50%,#5B3A26 0 .11em,transparent .13em),repeating-linear-gradient(180deg,rgba(255,255,255,.05) 0 1px,transparent 1px 6px),linear-gradient(#A26B45,#8E5B39);
+ padding:.62em 1.35em;border-radius:.3em;box-shadow:inset 0 -.16em 0 rgba(0,0,0,.18),0 .5em .9em rgba(10,40,51,.16)}
+.s1 .sp{padding-top:1.5em}
+.s1 .sp .sw{position:relative;transform-origin:50% 0;animation:shs 3.6s ease-in-out infinite}
+.s1 .sp .rp{position:absolute;top:-1.5em;left:22%;width:.16em;height:1.75em;background:repeating-linear-gradient(180deg,#7A5638 0 .22em,#5E3F28 .22em .4em);border-radius:.08em}
+.s1 .sp .rp.r{left:auto;right:22%}
+.s1 .sp .rp::before{content:"";position:absolute;top:-.3em;left:50%;width:.48em;height:.48em;margin-left:-.24em;border:.12em solid #4A5A60;border-radius:50%;box-sizing:border-box;background:transparent}
+.s1 .sp2 .pk{flex-direction:column;gap:.35em;padding:.62em 1.4em 1.15em;clip-path:polygon(0 0,100% 0,100% 72%,50% 100%,0 72%);border-radius:.3em .3em 0 0;background:repeating-linear-gradient(180deg,rgba(255,255,255,.05) 0 1px,transparent 1px 6px),linear-gradient(#A26B45,#8E5B39)}
+.s1 .sp2 .pk b{display:block;color:#FFC84A;animation:shb 1.4s ease-in-out infinite}
+.s1 .sh.sp3{top:calc(100% + 3em);left:16%;right:16%;transform:none;text-align:center}
+.s1 .sp3 .pk{display:flex;justify-content:center;width:100%;box-sizing:border-box;border-radius:.2em;padding:.6em .8em;background:radial-gradient(circle at .75em 30%,#4A3020 0 .1em,transparent .12em),radial-gradient(circle at .75em 70%,#4A3020 0 .1em,transparent .12em),radial-gradient(circle at calc(100% - .75em) 30%,#4A3020 0 .1em,transparent .12em),radial-gradient(circle at calc(100% - .75em) 70%,#4A3020 0 .1em,transparent .12em),repeating-linear-gradient(180deg,rgba(255,255,255,.05) 0 1px,transparent 1px 6px),linear-gradient(#A26B45,#8E5B39)}
+.s1 .sp3 .ar{color:#FFC84A;animation:shb 1.4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.s1 .sp .sw,.s1 .sp2 .pk b,.s1 .sp3 .ar{animation:none}}
+@media(max-width:760px){.s1 .sh.sp,.s1 .sh.sp3{position:static;transform:none;display:table!important;margin:1em auto 0!important;padding-top:0}.s1 .sp .rp{display:none}.s1 .sp3 .pk{width:auto}}
+.s1 p.sh1{color:#0A2833!important;opacity:1!important}.s1 p.sh3{color:#FFC84A!important;opacity:1!important}.s1 p.sh2{opacity:1!important}
+.s1 .sh{position:absolute;left:50%;top:100%;transform:translateX(-50%);white-space:nowrap;margin:0!important;z-index:1}
+.sh1{margin-top:2.1em!important;font:700 .95em "Albert Sans",sans-serif;color:#0A2833;letter-spacing:.01em;text-shadow:0 1px 0 rgba(255,255,255,.35)}
+.sh1 b{display:inline-block;color:#B06F0C;margin-left:.25em;animation:shb 1.4s ease-in-out infinite}
+@keyframes shb{50%{transform:translateY(.3em)}}
+.sh2{padding-top:1.5em}.sh2::before,.sh2::after{content:"";position:absolute;top:0;left:22%;width:.12em;height:1.6em;background:#5B3A26}.sh2::after{left:auto;right:22%}
+.sh2 span{display:flex;align-items:center;gap:.45em;background:linear-gradient(#A8714A,#94613F);color:#FFF3DE;font:700 .76em/1 Gabarito,sans-serif;letter-spacing:.02em;padding:.55em 1em;border-radius:.3em;box-shadow:0 .2em 0 #6E4630,0 .6em 1em rgba(10,40,51,.18);transform-origin:50% -1.5em;animation:shs 3.2s ease-in-out infinite}
+@keyframes shs{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.2deg)}}
+.sh3{margin-top:2em!important;display:inline-flex!important;align-items:center;gap:.6em;background:#0F3038;color:#FFC84A;font:700 .86em "Albert Sans",sans-serif;padding:.5em 1.1em .5em .75em;border-radius:2em;box-shadow:0 .5em 1.2em rgba(10,40,51,.22)}
+.sh3 .ms{position:relative;width:.95em;height:1.4em;border:.13em solid #FFC84A;border-radius:.5em;box-sizing:border-box;display:block}
+.sh3 .ms i{position:absolute;left:50%;top:.2em;width:.16em;height:.3em;margin-left:-.08em;border-radius:.1em;background:#FFC84A;animation:shm 1.5s ease-in-out infinite}
+@keyframes shm{0%{transform:translateY(0);opacity:1}70%{transform:translateY(.45em);opacity:0}100%{opacity:0}}
+.sh2 .ar{width:.7em;height:.85em;flex:none;display:block}
+@media(prefers-reduced-motion:reduce){.sh1 b,.sh2 span,.sh3 .ms i{animation:none}}
+@media(max-width:760px){.s1 .sh{position:static;transform:none;display:table!important;margin:1em auto 0!important}.s1 .wrap{overflow:visible}.s1 .sh.sh2{position:absolute;top:100%;left:50%;transform:translateX(-50%);display:block!important;margin:0!important;padding-top:1.15em}.sh2::before,.sh2::after{height:1.25em}.s1 .sh3{display:flex!important;width:max-content}}
+.s1 a.mxi{display:inline-flex;align-items:center;gap:.25em;vertical-align:middle;margin-left:.45em;text-decoration:none;color:#B06F0C;font-weight:700}
+.s1 a.mxi img{width:1.75em;height:1.75em;border-radius:50%;border:.12em solid var(--gold);background:#F7E7C6;object-fit:cover;transition:transform .15s}
+.s1 a.mxi span{font-size:.85em}.s1 a.mxi:hover img{transform:scale(1.12) rotate(-6deg)}
+.s1 a.mxa{color:#0A2833;text-decoration:none;border-bottom:1.5px solid rgba(242,169,59,.7)}.s1 a.mxa span{color:#B06F0C;font-size:.85em}.s1 a.mxa:hover{color:#B06F0C}
+.s1 .tl2{gap:1em!important;flex-wrap:nowrap!important;white-space:nowrap}.s1 .tl2 a,.s1 .tl2 button{font-size:.93em!important}
+.s1 .tl2.k4{gap:1em;flex-wrap:nowrap!important;white-space:nowrap}.s1 .tl2.k4 a,.s1 .tl2.k4 button{font-size:.93em!important}
+@media(max-width:760px){.s1 .tl2.k4{flex-wrap:wrap!important}}
 </style>
 </head>
 <body>
@@ -300,15 +421,11 @@ a.mx{display:inline-block;margin-left:8px;font:600 14px "Albert Sans",sans-serif
 
 <div class="track" id="track"><div class="stage" id="stage">
 <div class="panes" id="panes">
-<section class="pane hero ag ti" id="top"><div class="wrap">
-   <p class="hey"><img src="assets/chandler.webp" alt="Chandler Thomlison">Hi, I'm</p>
-   <h1>Chandler<br>Thomlison<i>.</i></h1>
-   <p class="intro">I've worked across enterprise cloud, games and AI since 2012. These days it's data and AI.</p><div class="tl2"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn <span>↗</span></a><a class="res" href="#">Résumé <span>↗</span></a><button type="button" class="mail">Email <span>copy</span></button></div><p class="mxl">Max is coming too.<a class="mx" href="#">Photos of Max ↗</a></p>
- </div></section>
+<section class="pane hero sc s1" id="top"><div class="wrap"><div class="hd"><img src="assets/chandler.webp" alt="Chandler Thomlison"><div><h1>Chandler Thomlison<i>.</i></h1><p class="sub">Lifelong Builder</p></div></div><div class="bd"><p class="intro">Overly analytical human being obsessed with finding a balance between optimism and optimization.</p><dl><div><dt>Current</dt><dd>Data &amp; AI Licensing</dd></div><div><dt>Building</dt><dd>AI for your humanity, not your productivity</dd></div><div><dt>2021–2026</dt><dd>Founder, Opti Games (Sparkball)</dd></div><div><dt>2012–2022</dt><dd>Corporate Consulting</dd></div><div><dt>Best Friend</dt><dd>Max <a class="mxi" href="#" aria-label="Photos of Max"><img src="assets/max.png" alt=""><span>↗</span></a></dd></div></dl></div><div class="tl2"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn <span>↗</span></a><a class="res" href="#">Résumé <span>↗</span></a><button type="button" class="mail">Email <span>↗</span><span class="tip" role="status" aria-live="polite"></span></button><a class="sch" href="https://meet.chandler.fun" target="_blank" rel="noopener">Calendar <span>↗</span></a></div></div></section>
 <section class="pane ch" id="c0"><div class="wrap"><div class="num">01</div><div class="l"><div class="scene-tag" style="--dotc:#0F3038"><i></i>Scene: the data library</div>
     <div class="kick">Now · Data &amp; AI Licensing</div>
     <h2>Data &amp; AI<i>.</i></h2>
-    <p class="lead">I help teams license their data to AI labs, safely, and without anyone accidentally signing their life away.</p></div><div class="r">
+    <p class="lead">I help teams license their data to AI labs, safely, and without anyone accidentally signing their life away.</p><a class="cta" href="https://catalog.optiventures.ai" target="_blank" rel="noopener">Browse the catalog ↗</a></div><div class="r">
     <div class="rows">
      <div><b>Price it</b><span>What a dataset is worth to a lab, and why.</span></div>
      <div><b>Clear it</b><span>Rights, consent and terms that hold up.</span></div>
@@ -318,7 +435,7 @@ a.mx{display:inline-block;margin-left:8px;font:600 14px "Albert Sans",sans-serif
 <section class="pane ch" id="c1"><div class="wrap"><div class="num">02</div><div class="l"><div class="scene-tag" style="--dotc:#F2A93B"><i></i>Scene: the corner cafe</div>
     <div class="kick">Also · Founder · 2026</div>
     <h2>Stealth<i>.</i></h2>
-    <p class="lead">A personal AI that remembers you. It feels good to be heard, and better to be remembered.</p></div><div class="r">
+    <p class="lead">Spent a year pouring nearly every thought, feeling, and question into AI, now building one that meets you with empathy and intention for living rather than doing.</p></div><div class="r">
     <div class="pf">
      <div class="p"><h3>The problem.</h3>Every chat starts from zero, so you explain yourself again and again.</div>
      <div class="f"><h3>The fix.</h3>It keeps your context with you, not the model, so it moves with you.</div>
@@ -326,11 +443,11 @@ a.mx{display:inline-block;margin-left:8px;font:600 14px "Albert Sans",sans-serif
     <div class="vows xtra"><span>Never presumes</span><span>Never algorithms you</span><span>Never replaces a human</span></div>
    </div></div></section>
 <section class="pane ch" id="c2"><div class="wrap"><div class="num">03</div><div class="l"><div class="scene-tag" style="--dotc:#5FB8A0"><i></i>Scene: the street court</div>
-    <div class="kick">Before · Co-Founder &amp; CEO, Opti Games · 2021–2026</div>
+    <div class="kick">2021–2026 · Founder, Opti Games</div>
     <h2>Sparkball<i>.</i></h2>
-    <p class="lead">A 4v4 sport brawler: part soccer, part fighting game. We built a studio around it.</p><a class="cta" href="https://store.steampowered.com/search/?term=Sparkball">Watch the trailer ↗</a></div><div class="r">
+    <p class="lead">Ballin&#39; and brawlin&#39; MOBA designed to be the first competitive online game that made you happier after playing.</p><a class="cta" href="https://store.steampowered.com/search/?term=Sparkball">Watch the trailer ↗</a></div><div class="r">
     <div class="vid"><video src="assets/sparkball-clip.mp4" poster="assets/sparkball.webp" autoplay muted loop playsinline aria-label="Sparkball gameplay"></video></div>
-    <div class="nums"><div><b>$10M+</b>raised</div><div><b>161,387</b>wishlists</div><div><b>4.8/5</b>fun</div></div>
+    <div class="nums"><div><b>$10M+</b>raised</div><div><b>4.7/5</b>fun?</div><div><b>4.8/5</b>happy?</div></div>
    </div></div></section>
 <section class="pane ch" id="c3"><div class="wrap"><div class="num">04</div><div class="l"><div class="scene-tag" style="--dotc:#5FB8EE"><i></i>Scene: the office in the clouds</div>
     <div class="kick">Before that · 2012–2022 · Dallas</div>
@@ -348,7 +465,7 @@ a.mx{display:inline-block;margin-left:8px;font:600 14px "Albert Sans",sans-serif
 <div class="strip" id="strip" aria-hidden="true">
  <div id="cam"><div id="far"></div><div id="near"></div><div class="rider" id="rider"><svg viewBox="0 0 110 100" overflow="visible" aria-hidden="true"><rect class="lg" x="20" y="58" width="8" height="30" rx="4" fill="#2E4A6B"/><rect class="lg" x="30" y="58" width="8" height="30" rx="4" fill="#24405F"/><rect x="14" y="22" width="30" height="42" rx="14" fill="#41608A"/><circle cx="29" cy="12" r="11" fill="#C98A64"/><path d="M18 9a11 11 0 0 1 22 0c-6-3-14-3-22 0z" fill="#5A3B28"/><path d="M62 74q-10 -6 -8 -16" stroke="#E39A2E" stroke-width="5" fill="none" stroke-linecap="round"/><rect class="lg" x="66" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><rect class="lg" x="88" y="82" width="6" height="14" rx="3" fill="#E39A2E"/><ellipse cx="80" cy="77" rx="20" ry="10.5" fill="#F2A93B"/><ellipse cx="93" cy="77" rx="8" ry="8.5" fill="#F7B44A"/><ellipse cx="95" cy="68" rx="7" ry="9" fill="#F2A93B"/><circle cx="99" cy="61" r="9.5" fill="#F2A93B"/><ellipse cx="107" cy="64" rx="6.5" ry="4.5" fill="#F7C46A"/><ellipse cx="113" cy="62.5" rx="2.3" ry="1.9" fill="#0A2833"/><path d="M106 67q2 5 5 1z" fill="#FF8A72"/><circle cx="101.5" cy="58.5" r="1.5" fill="#0A2833"/><path d="M95 54q-7 2 -6 11q1 4 4 3q4 -7 2 -14z" fill="#D88A22"/><rect x="90" y="63" width="5" height="10" rx="2" fill="#FF6D5A" transform="rotate(-25 92 68)"/><path d="M42 40Q66 60 92 66" stroke="#FF6D5A" stroke-width="1.8" fill="none"/></svg></div></div>
 </div>
-<script>window.TRANS="slide";window.WSTYLE="preview"</script><div id="wipe" class="ws-preview" aria-hidden="true"><div id="wbg"></div><div class="wc"><small id="wk">START</small><b id="wn">About<i>.</i></b><span class="mt"><i style="left:0%"></i><i style="left:20%"></i><i style="left:40%"></i><i style="left:60%"></i><i style="left:80%"></i><i style="left:100%"></i><b id="mtd" style="left:0%"><img src="assets/max.png" alt=""></b></span></div></div><div id="fin"><div id="finsvg" aria-hidden="true"></div><div class="msg"><h2>Contact<i>.</i></h2><div class="tl2"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn <span>↗</span></a><a class="res" href="#">Résumé <span>↗</span></a><button type="button" class="mail">Email <span>copy</span></button></div></div></div><div id="start"><div id="startsvg" aria-hidden="true"></div></div>
+<script>window.TRANS="slide";window.WSTYLE="map"</script><div id="wipe" class="ws-map" aria-hidden="true"><div id="wbg"></div><div class="wc"><small id="wk">START</small><b id="wn">About<i>.</i></b><span class="mt mapt"><i style="left:0%"><svg viewBox="0 0 48 48"><path d="M6 22L24 7l18 15v18H6z" fill="#FFF8EC"/><path d="M2 23L24 4l22 19" stroke="#41608A" stroke-width="5" fill="none" stroke-linejoin="round"/><rect x="19" y="26" width="10" height="14" rx="2" fill="#FF6D5A"/></svg><em>About</em></i><i style="left:20%"><svg viewBox="0 0 48 48"><path d="M4 16L24 5l20 11z" fill="#B98CD1"/><rect x="6" y="17" width="36" height="4" fill="#E7F4F1"/><rect x="9" y="22" width="5" height="14" fill="#E7F4F1"/><rect x="18" y="22" width="5" height="14" fill="#E7F4F1"/><rect x="27" y="22" width="5" height="14" fill="#E7F4F1"/><rect x="36" y="22" width="5" height="14" fill="#E7F4F1"/><rect x="4" y="37" width="40" height="5" fill="#E7F4F1"/></svg><em>Data &amp; AI</em></i><i style="left:40%"><svg viewBox="0 0 48 48"><path d="M10 16h26v14a10 10 0 0 1 -10 10h-6a10 10 0 0 1 -10 -10z" fill="#FF6D5A"/><path d="M36 20h3a5 5 0 0 1 0 10h-3" stroke="#FF6D5A" stroke-width="4" fill="none"/><path d="M18 4q-3 4 0 8M26 4q-3 4 0 8" stroke="#E7F4F1" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><em>Stealth</em></i><i style="left:60%"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17" fill="#fff"/><path d="M7 24a17 17 0 0 1 17 -17v17z" fill="#FF6D5A"/><path d="M41 24a17 17 0 0 1 -17 17v-17z" fill="#5FB8EE"/><circle cx="24" cy="24" r="5" fill="#FFC84A"/></svg><em>Sparkball</em></i><i style="left:80%"><svg viewBox="0 0 48 48"><rect x="12" y="6" width="24" height="36" rx="2" fill="#5FB8EE"/><rect x="16" y="10" width="4" height="4" fill="#E7F4F1"/><rect x="22" y="10" width="4" height="4" fill="#E7F4F1"/><rect x="28" y="10" width="4" height="4" fill="#E7F4F1"/><rect x="16" y="17" width="4" height="4" fill="#E7F4F1"/><rect x="22" y="17" width="4" height="4" fill="#E7F4F1"/><rect x="28" y="17" width="4" height="4" fill="#E7F4F1"/><rect x="16" y="24" width="4" height="4" fill="#E7F4F1"/><rect x="22" y="24" width="4" height="4" fill="#E7F4F1"/><rect x="28" y="24" width="4" height="4" fill="#E7F4F1"/><rect x="16" y="31" width="4" height="4" fill="#E7F4F1"/><rect x="22" y="31" width="4" height="4" fill="#E7F4F1"/><rect x="28" y="31" width="4" height="4" fill="#E7F4F1"/><rect x="8" y="40" width="32" height="4" rx="2" fill="#41608A"/></svg><em>Consulting</em></i><i style="left:100%"><svg viewBox="0 0 48 48"><path d="M6 40V12M42 40V12" stroke="#8A5A3B" stroke-width="4" stroke-linecap="round"/><circle cx="6" cy="12" r="7" fill="#5FA383"/><circle cx="42" cy="12" r="7" fill="#5FA383"/><path d="M8 22q16 14 32 0" stroke="#FF6D5A" stroke-width="5" fill="none" stroke-linecap="round"/></svg><em>Contact</em></i><b id="mtd" style="left:0%"><img src="assets/max.png" alt=""></b></span></div></div><script>window.FULL=1</script><div id="areafs"><div id="areasvg" aria-hidden="true"></div></div><div id="fin"><div id="finsvg" aria-hidden="true"></div><div class="msg"><h2>Contact<i>.</i></h2><div class="tl2"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn <span>↗</span></a><a class="res" href="#">Résumé <span>↗</span></a><button type="button" class="mail">Email <span>↗</span><span class="tip" role="status" aria-live="polite"></span></button><a class="sch" href="https://meet.chandler.fun" target="_blank" rel="noopener">Calendar <span>↗</span></a></div></div></div><div id="start"><div id="startsvg" aria-hidden="true"></div></div>
 </div></div>
 
 
@@ -608,7 +725,7 @@ const FINALES={
   s+=`<rect width="1600" height="900" fill="url(#hs)"/><circle cx="800" cy="420" r="190" fill="#FFE2A8" opacity=".5"/><circle cx="800" cy="420" r="128" fill="#FFD27A" opacity=".55"/><circle cx="800" cy="420" r="86" fill="#FFC84A"/>`;
   s+=FX.cloud(300,190,1.4,.85)+FX.cloud(820,120,1,.7,"drift d2")+FX.gull(560,250,1.3)+FX.gull(605,232,1);
   s+=FX.hills("hg");
-  s+=FX.hammockRig(0)+`<g class="sl">`+FX.sleeper(0)+FX.dogLie(780,808,.95,true)+`<text class="rise d3" x="880" y="742" font-family="Gabarito,sans-serif" font-weight="800" font-size="22" fill="#7A9297">z</text></g>`+FX.spark(965,798,17);
+  s+=FX.hammockRig(0)+`<g class="sl">`+FX.sleeper(0)+FX.dogLie(780,808,.95,true)+`<text class="rise d3" x="880" y="742" font-family="Gabarito,sans-serif" font-weight="800" font-size="22" fill="#7A9297">z</text></g>`+(window.CB?cBall(window.CB,968,796,19):FX.spark(965,798,17));
   s+=`<ellipse cx="1290" cy="818" rx="44" ry="12" fill="#3F7A61" opacity=".3"/><rect x="1252" y="762" width="76" height="52" fill="#8A5A3B"/><ellipse cx="1290" cy="762" rx="38" ry="12" fill="#C79A6A"/><ellipse cx="1290" cy="762" rx="24" ry="7" fill="#B0845A"/><path d="M1300 712h20l-4 46h-12z" fill="#FFF1C9" opacity=".95"/><rect x="1302" y="726" width="16" height="30" fill="#FFD27A"/><line x1="1314" y1="716" x2="1326" y2="690" stroke="#FF6D5A" stroke-width="3"/><circle cx="1312" cy="724" r="7" fill="#FFE47A"/>`;
   s+=FX.foreground();
   [[560,300],[980,250],[1080,420]].forEach(([x,y],k)=>s+=`<ellipse class="fall d${k}" cx="${x}" cy="${y}" rx="8" ry="4" fill="#76BA96"/>`);
@@ -635,6 +752,15 @@ const FINALES={
 };
 ENDS.hammock={name:"Unwind",when:"Last stop",kick:"LAST STOP",sign:"Last stop →",sky:["#FFD9A8","#FFF1DC"],far:()=>"",near:()=>"",fin:FINALES.hammock};
 ENDS.beach={name:"Unwind",when:"Last stop",kick:"LAST STOP",sign:"Last stop →",sky:["#8ED0F0","#E6F6FC"],far:()=>"",near:()=>"",fin:FINALES.beach};
+
+/* ---- Contact ball options (window.CB): 1 drawn game ball, 2 game ball image, 3 logo ball ---- */
+function cBall(v,x,y,r){const sh=`<ellipse cx="${x+2}" cy="${y+r-1}" rx="${r*1.05}" ry="${r*.28}" fill="#3F7A61" opacity=".35"/>`;
+ if(v==="2")return sh+`<image href="assets/sb-game.png" x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" transform="rotate(-18 ${x} ${y})"/>`;
+ if(v==="3")return sh+`<circle cx="${x}" cy="${y}" r="${r*.92}" fill="#fff"/><image href="assets/sb-logo.png" x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" transform="rotate(-12 ${x} ${y})"/>`;
+ const id="cbc";return sh+`<defs><clipPath id="${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath></defs><g clip-path="url(#${id})" transform="rotate(-14 ${x} ${y})">`
+  +`<rect x="${x-r}" y="${y-r}" width="${r}" height="${r}" fill="#F0503A"/><rect x="${x}" y="${y-r}" width="${r}" height="${r}" fill="#2E9BEA"/><rect x="${x-r}" y="${y}" width="${r}" height="${r}" fill="#2FBF4E"/><rect x="${x}" y="${y}" width="${r}" height="${r}" fill="#F4BE2E"/>`
+  +`<path d="M${x-r*.12} ${y-r*1.1}Q${x-r*.28} ${y} ${x-r*.06} ${y+r*1.1}M${x-r*1.1} ${y+r*.02}Q${x} ${y-r*.22} ${x+r*1.1} ${y-r*.1}" stroke="#fff" stroke-width="${r*.2}" fill="none"/>`
+  +`<circle cx="${x+r*.35}" cy="${y+r*.4}" r="${r*1.1}" fill="none" stroke="#0A2833" stroke-width="${r*.5}" opacity=".12"/><ellipse cx="${x-r*.45}" cy="${y-r*.5}" rx="${r*.22}" ry="${r*.14}" fill="#fff" opacity=".7"/></g>`}
 /* About openers v2: grounded house, real-dog Max, clear skies. One ground plan for all three:
    lawn from the horizon (~660), house base 790, sidewalk 832-866, walker on the sidewalk. */
 const GB={base:790,walk:832,gy:866};
@@ -751,8 +877,909 @@ ABOUTS.cx_stand=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<76
 ABOUTS.ag_title=()=>Object.assign(ABOUTS.porch(600,960,0,true,[1380,150]),{fx:innerWidth<760?740:800,txt:{x0:170,x1:900,y0:90,y1:430,mob:430,em:17}});
 ABOUTS.ag_post=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<760?570:800,pc:{k:.58,m:.045},fd:.02,txt:{x0:0,x1:0,y1:900,mob:430,em:18}});
 ABOUTS.ag_dlg=()=>{const d=200,P=ABOUTS.porch(520,230,0,true,[1360,330]);P.svg=`<g transform="translate(0 ${-d})">${P.svg}</g><rect y="${900-d-2}" width="1600" height="${d+2}" fill="#6DB28F"/>`;P.gy-=d;return Object.assign(P,{fx:innerWidth<760?660:800,txt:{full:1,x0:0,x1:0,y0:716,y1:884,mb:676,mob:676,em:16}})};
+ABOUTS.sc_post=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<760?570:800,pc:{k:.52,m:.045},fd:.02,txt:{x0:0,x1:0,y1:900,mob:430,em:18}});
+ABOUTS.sc_sign=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<760?570:800,txt:{hl:224,x0:820,x1:1340,y0:110,y1:676,mob:430,em:17}});
+ABOUTS.sc_sky=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<760?570:800,txt:{hl:150,x0:770,x1:1490,y0:165,y1:530,mob:430,em:17}});
+ABOUTS.sc_dark=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<760?570:800,txt:{hl:224,x0:760,x1:1260,y0:250,y1:700,mob:430,em:17}});
+/* Full-screen area scenes. Same 1600x900 canvas, ground plan and scale as the porch and hammock.
+   Sky fills the top so the chapter text can sit there; nothing rises above y ~440 (AFS.ty). */
+const PERSON=(c)=>WALK_SVG.split('<path d="M62 74')[0].replace(/class="lg" /g,"").replace('fill="#41608A"',`fill="${c}"`);
+Object.assign(FX,{
+ robot(x,g,s=1,extra=""){return `<g transform="translate(${x} ${g}) scale(${s})"><ellipse cx="0" cy="0" rx="34" ry="6" fill="#2F5E4A" opacity=".18"/><rect x="-16" y="-34" width="12" height="34" rx="6" fill="#41608A"/><rect x="4" y="-34" width="12" height="34" rx="6" fill="#41608A"/><rect x="-26" y="-92" width="52" height="62" rx="18" fill="#5FB8A0"/><rect x="-14" y="-78" width="28" height="18" rx="6" fill="#E7F4F1"/><circle cx="-6" cy="-69" r="2.6" fill="#0F3038"/><circle cx="6" cy="-69" r="2.6" fill="#0F3038"/>`
+   +`<rect x="-24" y="-140" width="48" height="40" rx="14" fill="#E7F4F1"/><rect x="-16" y="-130" width="32" height="18" rx="6" fill="#0F3038"/><circle cx="-7" cy="-121" r="3.2" fill="#5FB8EE"/><circle cx="7" cy="-121" r="3.2" fill="#5FB8EE"/><line x1="0" y1="-140" x2="0" y2="-156" stroke="#41608A" stroke-width="3"/><circle class="blink" cx="0" cy="-160" r="5" fill="#FF6D5A"/>${extra}</g>`},
+ lamp(x,b){return `<rect x="${x-3}" y="${b-150}" width="6" height="150" fill="#41608A"/><rect x="${x-10}" y="${b-8}" width="20" height="8" rx="2" fill="#41608A"/><path d="M${x-14} ${b-150}h28l-6 -22h-16z" fill="#41608A"/><circle cx="${x}" cy="${b-160}" r="7" fill="#FFE2A8"/>`},
+ bench(x,b,c="#C9573F"){return `<rect x="${x}" y="${b-40}" width="110" height="10" rx="3" fill="${c}"/><rect x="${x}" y="${b-64}" width="110" height="10" rx="3" fill="${c}"/><rect x="${x+10}" y="${b-30}" width="7" height="30" fill="#41608A"/><rect x="${x+93}" y="${b-30}" width="7" height="30" fill="#41608A"/><rect x="${x+14}" y="${b-64}" width="6" height="30" fill="#41608A"/><rect x="${x+90}" y="${b-64}" width="6" height="30" fill="#41608A"/>`},
+ street(far){let s=`<path d="M0 640C300 616 520 628 800 620S1300 606 1600 630V700H0Z" fill="${far||"#D3E6DC"}"/>`;
+  s+=`<rect x="0" y="652" width="1600" height="180" fill="#E9E1D2"/>`;for(let x=-30;x<1600;x+=120)s+=`<line x1="${x}" y1="700" x2="${x+40}" y2="${GB.walk}" stroke="#DDD3C0" stroke-width="2"/>`;
+  s+=`<rect x="0" y="${GB.walk}" width="1600" height="34" fill="#F1EBDF"/>`;for(let x=40;x<1600;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#DDD3C0" stroke-width="2"/>`;
+  return s+`<rect x="0" y="${GB.walk+34}" width="1600" height="6" fill="#CFC6B4"/><rect x="0" y="${GB.walk+40}" width="1600" height="40" fill="#9AA8B0"/><g opacity=".7">`+[0,1,2,3,4,5,6,7].map(k=>`<rect x="${k*220+40}" y="${GB.walk+58}" width="90" height="5" rx="2" fill="#F3F7F6"/>`).join("")+`</g>`},
+ crate(x,y,w,h,lab,c="#E8C48A"){return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="${c}"/><rect x="${x}" y="${y}" width="${w}" height="8" rx="3" fill="#000" opacity=".08"/><text x="${x+w/2}" y="${y+h/2+6}" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-weight="600" font-size="15" fill="#8A5A3B">${lab}</text>`},
+ bubble(x,y,txt,w){return `<g class="bob"><rect x="${x}" y="${y}" width="${w}" height="42" rx="14" fill="#fff"/><path d="M${x+26} ${y+40}l-6 16 22 -16z" fill="#fff"/><text x="${x+w/2}" y="${y+27}" text-anchor="middle" font-family="Albert Sans,sans-serif" font-weight="700" font-size="17" fill="#0F3038">${txt}</text></g>`},
+ win(x,y,cols,rows,w,h,gx,gy,c="#CFEAF6"){let s="";for(let r=0;r<rows;r++)for(let k=0;k<cols;k++)s+=`<rect x="${x+k*(w+gx)}" y="${y+r*(h+gy)}" width="${w}" height="${h}" rx="2" fill="${c}"/>`;return s}
+});
+/* Background scenes: low horizon, soft color, detail near the ground. Nothing above y ~560 but sky
+   and pale far silhouettes, so the chapter text always sits on calm sky. */
+Object.assign(FX,{
+ hz(y,c,amp=14){return `<path d="M0 ${y+amp}C260 ${y-amp} 520 ${y+amp*.6} 820 ${y-amp*.4}S1340 ${y+amp} 1600 ${y-amp*.6}V720H0Z" fill="${c}"/>`},
+ soft(x,y,s,o=.55){return `<g opacity="${o}">`+FX.cloud(x,y,s,1,"drift")+`</g>`},
+ planter(x,b,s=.55){return `<rect x="${x-30}" y="${b-8}" width="60" height="34" rx="6" fill="#D9CDB4"/>`+FX.ytree(x,b-8,s,["#7FAE96","#8DBBA2","#9CC7AE"])},
+ cart(x,b,c="#E7A595"){return `<rect x="${x}" y="${b-54}" width="104" height="62" rx="8" fill="${c}"/><rect x="${x}" y="${b-32}" width="104" height="10" fill="#FBF3E8"/><path d="M${x-14} ${b-54}l16 -30h100l16 30z" fill="#F2D29A"/><circle cx="${x+20}" cy="${b+14}" r="9" fill="#7D8F99"/><circle cx="${x+84}" cy="${b+14}" r="9" fill="#7D8F99"/>`},
+ mbench(x,b){return `<rect x="${x}" y="${b-34}" width="96" height="8" rx="3" fill="#C9B79A"/><rect x="${x}" y="${b-54}" width="96" height="8" rx="3" fill="#C9B79A"/><rect x="${x+10}" y="${b-26}" width="6" height="26" fill="#93A3AA"/><rect x="${x+80}" y="${b-26}" width="6" height="26" fill="#93A3AA"/>`},
+ mlamp(x,b){return `<rect x="${x-2.5}" y="${b-120}" width="5" height="120" fill="#93A3AA"/><circle cx="${x}" cy="${b-126}" r="7" fill="#F6E7C4"/>`}
+});
+const MT=["#8DBBA2","#9CC7AE","#AFD3BD"];
+const AREAS_FS=[
+ /* 0 Data & AI: a low, quiet archive building at the end of a lawn; a few crates by the door */
+ ()=>{const b=GB.base;let s=`<defs>${FX.sky("f0s","#D4EAF5","#E9F5FA","#F6FAF6")}${FX.lawnG("f0g","#B5D8C2","#9CCAAE")}</defs><rect width="1600" height="900" fill="url(#f0s)"/>`+FX.soft(260,560,.7)+FX.soft(1380,548,.6);
+  s+=FX.hz(590,"#DCEBE4",12);
+  s+=FX.ground("f0g",{far:"#D2E6DA",farT:"#BFDACB"});
+  /* archive */
+  const L=880,R=1420;s+=`<ellipse cx="${(L+R)/2}" cy="${b+6}" rx="${(R-L)/2+40}" ry="12" fill="#5E8F79" opacity=".12"/>`;
+  s+=`<rect x="${L}" y="${b-150}" width="${R-L}" height="150" fill="#F2ECE0"/><rect x="${L-12}" y="${b-162}" width="${R-L+24}" height="14" rx="3" fill="#DCD2C0"/>`;
+  {const fins=["#E4D3B8","#D5E2E6","#EAD5CB","#D9E4D6","#E8DDC4"];for(let k=0;k<14;k++){const x=L+24+k*((R-L-48)/14);s+=`<rect x="${x}" y="${b-130}" width="${(R-L-48)/14-8}" height="56" rx="2" fill="${fins[k%5]}"/>`}}
+  s+=`<rect x="${L+24}" y="${b-64}" width="${R-L-48}" height="6" fill="#E5DCCB"/><rect x="${(L+R)/2-30}" y="${b-56}" width="60" height="56" rx="3" fill="#B7C9D1"/><rect x="${(L+R)/2-2}" y="${b-56}" width="4" height="56" fill="#F2ECE0"/>`;
+  s+=FX.crate(R-170,b-34,40,32,"","#E6D3AE")+FX.crate(R-126,b-34,40,32,"","#EBDBBB")+FX.crate(R-148,b-64,40,30,"","#E1CBA2");
+  s+=FX.ytree(L-90,b+8,.62,MT)+FX.ytree(R+80,b+8,.55,MT)+FX.bush(L+40,b+10,.55,"#8DBBA2","#9CC7AE");
+  s+=FX.ytree(240,b+10,.58,MT)+FX.mbench(420,b+24)+FX.mlamp(640,b+30);
+  return {svg:s,ty:440,fx:900}},
+ /* 1 Stealth: a small neighbourhood park at golden hour; a cafe kiosk and a produce stand */
+ ()=>{const b=GB.base;let s=`<defs>${FX.sky("f1s","#FBE4D3","#FDF0E5","#FFF8F0")}${FX.lawnG("f1g","#C2DDB9","#A9CFA6")}</defs><rect width="1600" height="900" fill="url(#f1s)"/>`+FX.soft(300,556,.7,.6)+FX.soft(1300,546,.55,.5);
+  s+=`<circle cx="1180" cy="600" r="54" fill="#FCD9B0" opacity=".7"/>`+FX.hz(596,"#F1E2D2",12);
+  s+=FX.ground("f1g",{far:"#E6E3CF",farT:"#CFDDBF"});
+  /* kiosk */
+  const L=640,R=900;s+=`<ellipse cx="${(L+R)/2}" cy="${b+6}" rx="170" ry="11" fill="#7C8F6E" opacity=".12"/><rect x="${L}" y="${b-120}" width="${R-L}" height="120" rx="4" fill="#FBF3E8"/>`;
+  {let a="";const n=9,w=(R-L+20)/n;for(let k=0;k<n;k++){const x=L-10+k*w;a+=`<path d="M${x} ${b-140}h${w}v20a${w/2} ${w/2} 0 0 1 ${-w} 0z" fill="${k%2?"#FBF3E8":"#EFA796"}"/>`}s+=a}
+  s+=`<rect x="${L-10}" y="${b-150}" width="${R-L+20}" height="12" rx="3" fill="#C98F80"/><rect x="${L+24}" y="${b-104}" width="${R-L-48}" height="52" rx="4" fill="#F5DDB5"/><rect x="${L+12}" y="${b-50}" width="${R-L-24}" height="10" fill="#D7A491"/>`;
+  /* produce stand */
+  const px=1010;s+=`<rect x="${px}" y="${b-70}" width="170" height="70" rx="4" fill="#D9C3A0"/><rect x="${px-6}" y="${b-78}" width="182" height="10" rx="3" fill="#C9B08A"/>`;
+  [["#E9A27E",px+12],["#B9D08C",px+66],["#F0C27A",px+120]].forEach(([c,x])=>{s+=`<rect x="${x}" y="${b-66}" width="40" height="24" rx="3" fill="#C2A47A"/>`;for(let k=0;k<4;k++)s+=`<circle cx="${x+7+k*9}" cy="${b-70}" r="6" fill="${c}"/>`});
+  s+=`<rect x="${px+8}" y="${b-150}" width="5" height="76" fill="#B59E7C"/><rect x="${px+157}" y="${b-150}" width="5" height="76" fill="#B59E7C"/><path d="M${px-10} ${b-150}h190l-12 22h-166z" fill="#9CC7AE"/>`;
+  s+=FX.ytree(470,b+8,.6,MT)+FX.ytree(1340,b+8,.64,MT)+FX.mbench(1440,b+24)+FX.bush(560,b+12,.5,"#8DBBA2","#9CC7AE")+FX.mlamp(200,b+30);
+  return {svg:s,ty:420,fx:820}},
+ /* 2 Sparkball: a quiet pitch with the stadium low on the horizon */
+ ()=>{const b=GB.base;let s=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}</defs><rect width="1600" height="900" fill="url(#f2s)"/>`+FX.soft(220,540,.65)+FX.soft(1420,532,.6);
+  /* stadium, pale and low */
+  s+=`<path d="M210 664V610Q800 548 1390 610V664Z" fill="#CBDAE4"/><path d="M240 640Q800 584 1360 640V664H240Z" fill="#BCCDD9"/>`;
+  {let d="";for(let r=0;r<2;r++)for(let k=0;k<40;k++){const x=280+k*26+(r%2)*12,y=618+r*14-Math.sin((k/39)*Math.PI)*28;d+=`<circle cx="${x}" cy="${y}" r="4" fill="${["#F1B6A8","#F4D79C","#B9D9EE","#FFFFFF"][(k+r)%4]}"/>`}s+=`<g opacity=".7">${d}</g>`}
+  s+=`<path d="M190 610Q800 540 1410 610" stroke="#E4ECF1" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+  [[330,560],[1270,560]].forEach(([x,y])=>s+=`<rect x="${x-2.5}" y="${y}" width="5" height="${606-y}" fill="#B7C7D2"/><rect x="${x-18}" y="${y-14}" width="36" height="16" rx="3" fill="#E4ECF1"/>`);
+  /* pitch */
+  for(let k=0;k<6;k++)s+=`<rect x="0" y="${664+k*28}" width="1600" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
+  s+=`<g opacity=".75"><rect x="0" y="662" width="1600" height="4" fill="#F6F9F7"/><path d="M800 666V830" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="748" rx="110" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/></g>`;
+  [[170,1],[1430,-1]].forEach(([x,d])=>{s+=`<g opacity=".85"><rect x="${x-4}" y="680" width="7" height="110" fill="#fff"/><rect x="${x+d*66-3}" y="702" width="6" height="88" fill="#fff"/><path d="M${x} 680L${x+d*66} 702" stroke="#fff" stroke-width="6"/></g>`});
+  s+=FX.spark(800,742,14);
+  s+=`<rect x="0" y="${GB.walk-6}" width="1600" height="6" fill="#93BDA4"/><rect x="0" y="${GB.walk}" width="1600" height="34" fill="#EDE6D8"/>`;for(let x=40;x<1600;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#D9D0BF" stroke-width="2"/>`;
+  s+=`<rect x="0" y="${GB.walk+34}" width="1600" height="6" fill="#CFC6B4"/><rect x="0" y="${GB.walk+40}" width="1600" height="40" fill="#8DBBA2"/>`;
+  return {svg:s,ty:440,fx:800}},
+ /* 3 Consulting: the Dallas skyline far off, a calm plaza in front */
+ ()=>{const b=GB.base;let s=`<defs>${FX.sky("f3s","#D8E7F1","#ECF3F8","#F8FAFA")}</defs><rect width="1600" height="900" fill="url(#f3s)"/>`+FX.soft(300,520,.6,.5);
+  /* far skyline */
+  {const far=[[120,560,90],[220,530,70],[300,575,80],[400,520,60],[470,548,90],[1040,540,80],[1130,505,70],[1210,552,90],[1310,530,60],[1380,565,100],[1490,545,80]];far.forEach(([x,t,w])=>s+=`<rect x="${x}" y="${t}" width="${w}" height="${680-t}" fill="#D7E3EB"/>`);}
+  /* Reunion-style tower */
+  s+=`<rect x="1004" y="500" width="8" height="180" fill="#CBDAE4"/><circle cx="1008" cy="494" r="18" fill="#CBDAE4"/>`;
+  {const near=[[560,560,110],[680,585,90],[780,540,120],[910,575,100],[1520,590,90],[40,590,90]];near.forEach(([x,t,w])=>{s+=`<rect x="${x}" y="${t}" width="${w}" height="${680-t}" fill="#C6D6E1"/>`;for(let yy=t+16;yy<670;yy+=18)s+=`<rect x="${x+10}" y="${yy}" width="${w-20}" height="3" fill="#D8E4EC"/>`});}
+  s+=FX.street("#E3ECF0");
+  s+=`<rect x="0" y="652" width="1600" height="22" fill="#B7D2C2"/><rect x="0" y="672" width="1600" height="4" fill="#A3C4B1"/>`;
+  s+=FX.planter(300,b-2)+FX.planter(1320,b-2)+FX.mbench(470,b+24)+FX.mlamp(700,b+30)+FX.mlamp(1140,b+30)+FX.cart(880,b+16);
+  return {svg:s,ty:440,fx:800}}
+];
 
-const END=ENDS.contact;const START=ABOUTS.ag_title;const EX=START?.4:0;
+/* ---- Live Opti ground scenes under the dusk constellation (window.STG: 1 habits street, 2 memory garden, 3 spark market) ---- */
+const OG={skin:["#E9C3A6","#C98F6B","#8A5A3B","#F1D1B5"],cl:["#9FC6E0","#F4B9A9","#BFDDC7","#F2D29A","#C9B7DE","#EFA796"]};
+/* a small person: pose stand | sit | water | stretch | read | walk */
+function pp(x,b,o={}){const c=o.c||"#9FC6E0",k=o.k||OG.skin[0],s=o.s||1,f=o.f||1,ps=o.p||"stand";let g="";
+ const legs=ps==="sit"?`<rect x="-10" y="-34" width="24" height="7" rx="3" fill="#5E7180"/><rect x="8" y="-34" width="7" height="30" rx="3" fill="#5E7180"/><rect x="-6" y="-34" width="7" height="30" rx="3" fill="#5E7180" transform="translate(6 0)"/>`
+  :ps==="walk"?`<rect x="-9" y="-30" width="7" height="30" rx="3" fill="#5E7180" transform="rotate(14 -5 -30)"/><rect x="2" y="-30" width="7" height="30" rx="3" fill="#5E7180" transform="rotate(-14 5 -30)"/>`
+  :`<rect x="-9" y="-30" width="7" height="30" rx="3" fill="#5E7180"/><rect x="2" y="-30" width="7" height="30" rx="3" fill="#5E7180"/>`;
+ const by=ps==="sit"?-32:0;
+ g+=legs+`<g transform="translate(0 ${by})"><rect x="-13" y="-70" width="26" height="44" rx="11" fill="${c}"/><circle cx="0" cy="-82" r="11" fill="${k}"/><path d="M-11 -85a11 11 0 0 1 22 0q-4 -5 -11 -4q-7 -1 -11 4z" fill="${o.h||"#4A3A30"}"/>`;
+ if(ps==="water")g+=`<path d="M8 -58l18 6" stroke="${c}" stroke-width="7" stroke-linecap="round"/><g transform="translate(26 -50)"><rect x="-4" y="-8" width="22" height="18" rx="4" fill="#5FB8A0"/><path d="M18 -4l14 -8" stroke="#5FB8A0" stroke-width="4" stroke-linecap="round"/><path d="M-2 -8q8 -12 16 0" fill="none" stroke="#5FB8A0" stroke-width="3"/></g><g fill="#9DD3EE"><circle cx="64" cy="-52" r="2.4" class="drp"/><circle cx="70" cy="-40" r="2.4" class="drp d2"/><circle cx="62" cy="-30" r="2.4" class="drp d3"/></g>`;
+ else if(ps==="stretch")g+=`<path d="M-9 -64l-12 -26M9 -64l12 -26" stroke="${c}" stroke-width="7" stroke-linecap="round"/>`;
+ else if(ps==="read")g+=`<path d="M-8 -54l14 8M8 -54l6 8" stroke="${c}" stroke-width="7" stroke-linecap="round"/><rect x="2" y="-56" width="18" height="13" rx="2" fill="#FBF3E8" transform="rotate(-12 10 -50)"/>`;
+ else g+=`<path d="M-11 -62l-6 26M11 -62l6 26" stroke="${c}" stroke-width="7" stroke-linecap="round"/>`;
+ g+=`</g>`;
+ return `<ellipse cx="${x}" cy="${b+2}" rx="${18*s}" ry="${3.5*s}" fill="#2F4A44" opacity=".2"/><g transform="translate(${x} ${b}) scale(${s*f} ${s})">${g}</g>`}
+function dog(x,b,s=1,f=1){return `<g transform="translate(${x} ${b}) scale(${s*f} ${s})"><rect x="-22" y="-26" width="40" height="16" rx="8" fill="#E9A44C"/><rect x="-18" y="-12" width="6" height="12" rx="3" fill="#D58E34"/><rect x="8" y="-12" width="6" height="12" rx="3" fill="#D58E34"/><circle cx="20" cy="-30" r="10" fill="#E9A44C"/><path d="M16 -36q-6 2 -6 12" stroke="#D58E34" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-22 -22q-10 -6 -8 -14" stroke="#E9A44C" stroke-width="5" fill="none" stroke-linecap="round"/></g>`}
+function lamp2(x,b,h=120){return `<rect x="${x-2.5}" y="${b-h}" width="5" height="${h}" fill="#7C8F99"/><circle cx="${x}" cy="${b-h-6}" r="8" fill="#FFE2A8"/>`}
+function glow(x,y,r,o=.7){return `<circle cx="${x}" cy="${y}" r="${r}" fill="url(#f1glow)" opacity="${o}"/>`}
+function tag(x,y,txt,c="#FBF3E8",tc="#6B5340",fs=13){const w=txt.length*fs*.62+16;return `<rect x="${x-w/2}" y="${y}" width="${w}" height="${fs+10}" rx="4" fill="${c}"/><text x="${x}" y="${y+fs+3}" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-weight="600" font-size="${fs}" fill="${tc}">${txt}</text>`}
+
+function optiGround(k,b){let s="",gl="";
+ if(k==="1"){/* healthy habits on one street: rest, calm, food, movement, connection */
+  /* home, one lit window with the lights going low */
+  s+=`<rect x="150" y="${b-150}" width="230" height="150" fill="#E9DFD0"/><path d="M134 ${b-150}L265 ${b-236}L396 ${b-150}Z" fill="#8FA3B6"/><rect x="180" y="${b-120}" width="60" height="50" rx="4" fill="#FFD98A"/><rect x="290" y="${b-120}" width="60" height="50" rx="4" fill="#5E7180"/><rect x="246" y="${b-74}" width="40" height="74" rx="3" fill="#B7A48C"/>`;
+  s+=`<path d="M206 ${b-104}a10 10 0 1 0 10 12a8 8 0 1 1 -10 -12z" fill="#FFF3D0"/>`;gl+=glow(210,b-95,90,.55);
+  /* porch: two friends talking */
+  s+=`<rect x="380" y="${b-14}" width="140" height="14" fill="#C9B79A"/>`+pp(420,b-12,{p:"sit",c:OG.cl[1],k:OG.skin[1]})+pp(480,b-12,{p:"sit",c:OG.cl[2],k:OG.skin[3],f:-1});
+  /* raised garden beds and someone watering */
+  [[600,"#B9D08C"],[700,"#E9A27E"],[800,"#9CC7AE"]].forEach(([x,c])=>{s+=`<rect x="${x-40}" y="${b-18}" width="80" height="22" rx="3" fill="#A88B6A"/>`;for(let j=0;j<4;j++)s+=`<circle cx="${x-28+j*19}" cy="${b-24}" r="${8+(j%2)*3}" fill="${c}"/>`});
+  s+=pp(560,b+16,{p:"water",c:OG.cl[3],k:OG.skin[2]});
+  /* stretching on a mat */
+  s+=`<rect x="900" y="${b+18}" width="90" height="8" rx="3" fill="#5FB8A0" opacity=".8"/>`+pp(945,b+20,{p:"stretch",c:OG.cl[4],k:OG.skin[0]});
+  /* evening walk with a dog */
+  s+=pp(1100,b+22,{p:"walk",c:OG.cl[0],k:OG.skin[1]})+`<path d="M1112 ${b-30}Q1150 ${b-6} 1168 ${b-6}" stroke="#C9573F" stroke-width="2" fill="none"/>`+dog(1170,b+22,.9);
+  /* quiet bench and a book */
+  s+=FX.mbench(1330,b+24)+pp(1380,b+4,{p:"read",c:OG.cl[5],k:OG.skin[3],s:.95})+lamp2(1470,b+28,130);gl+=glow(1470,b-108,80,.6);
+  s+=FX.ytree(70,b+8,.55,MT)+FX.ytree(1560,b+8,.6,MT)+FX.ytree(1040,b-10,.45,MT);
+  return {s,gl}}
+ if(k==="2"){/* memory garden: every bed is something it remembers about you, and it keeps growing */
+  /* lawn sprinkler on the left */
+  s+=`<g transform="translate(220 ${b+20})"><rect x="-4" y="-14" width="8" height="14" fill="#7C8F99"/><g class="spr" fill="none" stroke="#9DD3EE" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"><path d="M0 -14Q-60 -90 -130 -4"/><path d="M0 -14Q-30 -100 -70 -6"/><path d="M0 -14Q40 -100 80 -6"/><path d="M0 -14Q70 -90 140 -4"/></g></g>`;
+  /* beds with growing plants and marker stakes */
+  const V=["COFFEE","WALKS","QUIET MORNINGS","DOG PARK","SUNDAY CALLS","COOKING"];
+  V.forEach((w,i)=>{const x=470+i*165,h=.5+i*.11,c=["#9CC7AE","#B9D08C","#8DBBA2","#C2DDB9","#A9CFA6","#9CC7AE"][i];
+   s+=`<rect x="${x-62}" y="${b-6}" width="124" height="22" rx="4" fill="#A88B6A"/><rect x="${x-62}" y="${b-6}" width="124" height="5" rx="2" fill="#8A6A4A"/>`;
+   for(let j=0;j<3;j++){const px=x-36+j*36,r=(12+j%2*4)*h*1.6;s+=`<path d="M${px} ${b-6}V${b-6-r*1.6}" stroke="#5E8F79" stroke-width="3"/><circle cx="${px}" cy="${b-6-r*1.7}" r="${r}" fill="${c}"/>`+(i>2&&j===1?`<circle cx="${px+r*.4}" cy="${b-6-r*1.9}" r="${r*.3}" fill="${["#F2A93B","#FF8A6E","#FFC84A"][i%3]}"/>`:"")}
+   s+=`<rect x="${x-2}" y="${b-4}" width="4" height="30" fill="#8A6A4A"/>`+tag(x,b+20,w,"#FBF3E8","#6B5340",12)});
+  s+=pp(1385,b+14,{p:"water",c:OG.cl[3],k:OG.skin[1],f:-1});
+  /* shed */
+  s+=`<rect x="1440" y="${b-120}" width="120" height="120" fill="#D9C3A0"/><path d="M1428 ${b-120}L1500 ${b-162}L1572 ${b-120}Z" fill="#B59E7C"/><rect x="1480" y="${b-62}" width="40" height="62" rx="3" fill="#A88B6A"/><rect x="1452" y="${b-104}" width="24" height="20" rx="2" fill="#FFD98A"/>`;gl+=glow(1464,b-94,60,.5);
+  s+=lamp2(380,b+28,120);gl+=glow(380,b-98,80,.6);
+  s+=FX.ytree(80,b+8,.55,MT)+FX.ytree(1610,b-6,.5,MT);
+  return {s,gl}}
+ /* 3: spark night market: a stall for each guided prompt */
+ const ST=[["The Bad-Night Plan","#8FA3B6"],["30-Minute Stretch","#5FB8A0"],["Your Perfect Dessert","#EFA796"],["The Quit List","#F2A93B"]];
+ let lights="";for(let x=120;x<1500;x+=46){const y=b-200+Math.sin((x-120)/1380*Math.PI)*34;lights+=`<circle cx="${x}" cy="${y}" r="4.5" fill="${["#FFE2A8","#FFC84A","#FFF3D0"][(x/46|0)%3]}"/>`;gl+=glow(x,y,16,.45)}
+ s+=`<path d="M100 ${b-206}Q800 ${b-138} 1520 ${b-206}" stroke="#7C8F99" stroke-width="2" fill="none"/>`+`<g class="tw">${lights}</g>`;
+ ST.forEach(([n,c],i)=>{const x=260+i*330,w=220;
+  s+=`<ellipse cx="${x}" cy="${b+6}" rx="${w/2+20}" ry="9" fill="#2F4A44" opacity=".12"/><rect x="${x-w/2}" y="${b-70}" width="${w}" height="70" rx="4" fill="#E9DFD0"/><rect x="${x-w/2+6}" y="${b-150}" width="5" height="80" fill="#A88B6A"/><rect x="${x+w/2-11}" y="${b-150}" width="5" height="80" fill="#A88B6A"/>`;
+  {const nn=7,ww=(w+20)/nn;for(let j=0;j<nn;j++){const xx=x-w/2-10+j*ww;s+=`<path d="M${xx} ${b-150}h${ww}v16a${ww/2} ${ww/2} 0 0 1 ${-ww} 0z" fill="${j%2?"#FBF3E8":c}"/>`}}
+  s+=`<rect x="${x-w/2-10}" y="${b-160}" width="${w+20}" height="12" rx="3" fill="${c}"/>`+tag(x,b-62,n,"#0F3038","#FFC84A",13);
+  for(let j=0;j<4;j++)s+=`<rect x="${x-80+j*42}" y="${b-28}" width="32" height="22" rx="3" fill="${["#F2D29A","#BFDDC7","#F4B9A9","#C9B7DE"][(i+j)%4]}"/>`});
+ s+=pp(430,b+24,{p:"stand",c:OG.cl[1],k:OG.skin[2]})+pp(470,b+22,{p:"stand",c:OG.cl[2],k:OG.skin[0],f:-1})+pp(760,b+26,{p:"walk",c:OG.cl[4],k:OG.skin[3]})+pp(1110,b+24,{p:"stand",c:OG.cl[0],k:OG.skin[1]})+pp(1400,b+24,{p:"walk",c:OG.cl[5],k:OG.skin[0],f:-1})+dog(1450,b+26,.8,-1);
+ return {s,gl}}
+
+/* ---- More Stealth grounds, no text (window.STG: 4 one house, 5 generations park, 6 backyard evening) ---- */
+function swing(x,b){return `<path d="M${x-60} ${b+10}L${x-40} ${b-120}H${x+40}L${x+60} ${b+10}" fill="none" stroke="#7C8F99" stroke-width="6" stroke-linejoin="round"/><path d="M${x-12} ${b-120}V${b-44}M${x+12} ${b-120}V${b-44}" stroke="#A9B6BD" stroke-width="2"/>`}
+function stroller(x,b){return `<path d="M${x-26} ${b-34}h44a6 6 0 0 0 6 -6v-4h-50z" fill="#8FA3B6"/><path d="M${x-26} ${b-38}a24 24 0 0 1 30 -22v22z" fill="#C9B7DE"/><path d="M${x+24} ${b-38}l12 -20" stroke="#5E7180" stroke-width="3"/><circle cx="${x-18}" cy="${b-8}" r="7" fill="#5E7180"/><circle cx="${x+14}" cy="${b-8}" r="7" fill="#5E7180"/>`}
+function table(x,b,w=200){return `<rect x="${x-w/2}" y="${b-46}" width="${w}" height="9" rx="3" fill="#C9B79A"/><rect x="${x-w/2+12}" y="${b-37}" width="6" height="37" fill="#A88B6A"/><rect x="${x+w/2-18}" y="${b-37}" width="6" height="37" fill="#A88B6A"/>`}
+function plate(x,y,c="#FBF3E8"){return `<ellipse cx="${x}" cy="${y}" rx="11" ry="3.5" fill="${c}"/><circle cx="${x}" cy="${y-3}" r="4" fill="#E9A27E"/>`}
+function optiGround2(k,b){let s="",gl="";
+ if(k==="4"){/* one house, opened up: a whole life under one roof, and around it */
+  const L=560,R=1040,F=b-110,T=b-220;
+  s+=`<ellipse cx="${(L+R)/2}" cy="${b+6}" rx="300" ry="12" fill="#2F4A44" opacity=".15"/>`;
+  s+=`<path d="M${L-24} ${T}L${(L+R)/2} ${T-70}L${R+24} ${T}Z" fill="#8FA3B6"/><rect x="${L}" y="${T}" width="${R-L}" height="${b-T}" fill="#D9CDB8"/>`;
+  /* rooms: bedroom, study up; kitchen, living down */
+  s+=`<rect x="${L+10}" y="${T+8}" width="${(R-L)/2-15}" height="${F-T-12}" fill="#4F6A78"/><rect x="${(L+R)/2+5}" y="${T+8}" width="${(R-L)/2-15}" height="${F-T-12}" fill="#F4E3C4"/>`;
+  s+=`<rect x="${L+10}" y="${F+4}" width="${(R-L)/2-15}" height="${b-F-8}" fill="#F7E7CC"/><rect x="${(L+R)/2+5}" y="${F+4}" width="${(R-L)/2-15}" height="${b-F-8}" fill="#F2DDC0"/><rect x="${L}" y="${F-4}" width="${R-L}" height="8" fill="#B7A48C"/>`;
+  /* bedroom: bed, someone asleep, moon */
+  s+=`<rect x="${L+40}" y="${F-36}" width="150" height="26" rx="6" fill="#C9B7DE"/><rect x="${L+40}" y="${F-46}" width="30" height="16" rx="5" fill="#FBF3E8"/><circle cx="${L+60}" cy="${F-48}" r="10" fill="${OG.skin[1]}"/><rect x="${L+36}" y="${F-14}" width="158" height="10" rx="3" fill="#8A6A4A"/><path d="M${L+190} ${T+30}a12 12 0 1 0 12 15a10 10 0 1 1 -12 -15z" fill="#FFF3D0"/>`;
+  /* study: someone reading by a lamp */
+  s+=`<rect x="${(L+R)/2+40}" y="${F-46}" width="70" height="40" rx="5" fill="#EFA796"/>`+pp((L+R)/2+80,F-6,{p:"read",c:OG.cl[0],k:OG.skin[0],s:.75})+`<rect x="${R-60}" y="${F-80}" width="4" height="74" fill="#7C8F99"/><path d="M${R-72} ${F-80}h28l-6 -14h-16z" fill="#F2D29A"/>`;gl+=glow(R-58,F-84,60,.55);
+  /* kitchen: cooking together */
+  s+=`<rect x="${L+20}" y="${b-50}" width="190" height="44" rx="3" fill="#C9B79A"/><rect x="${L+30}" y="${b-92}" width="60" height="26" rx="3" fill="#B9D08C"/><ellipse cx="${L+150}" cy="${b-56}" rx="22" ry="7" fill="#7C8F99"/>`+pp(L+120,b-6,{c:OG.cl[3],k:OG.skin[2],s:.8})+pp(L+190,b-6,{c:OG.cl[5],k:OG.skin[3],s:.8,f:-1});
+  /* living room: family on the couch, a kid on the floor */
+  s+=`<rect x="${(L+R)/2+30}" y="${b-44}" width="170" height="36" rx="10" fill="#5FB8A0"/><rect x="${(L+R)/2+30}" y="${b-64}" width="170" height="24" rx="8" fill="#4E9F8A"/>`+pp((L+R)/2+80,b-14,{p:"sit",c:OG.cl[4],k:OG.skin[1],s:.8})+pp((L+R)/2+150,b-14,{p:"sit",c:OG.cl[2],k:OG.skin[0],s:.8,f:-1})+pp(R-30,b-6,{c:OG.cl[1],k:OG.skin[3],s:.55});
+  gl+=glow((L+R)/2+120,b-60,120,.35)+glow(L+120,b-60,110,.3);
+  /* outside: watering, stretching, walking the dog */
+  [[300,"#B9D08C"],[390,"#E9A27E"]].forEach(([x,c])=>{s+=`<rect x="${x-36}" y="${b-14}" width="72" height="20" rx="3" fill="#A88B6A"/>`;for(let j=0;j<3;j++)s+=`<circle cx="${x-22+j*22}" cy="${b-20}" r="${9+(j%2)*3}" fill="${c}"/>`});
+  s+=pp(230,b+18,{p:"water",c:OG.cl[3],k:OG.skin[0]});
+  s+=`<rect x="1110" y="${b+20}" width="90" height="8" rx="3" fill="#5FB8A0" opacity=".8"/>`+pp(1155,b+22,{p:"stretch",c:OG.cl[4],k:OG.skin[2]});
+  s+=pp(1330,b+22,{p:"walk",c:OG.cl[0],k:OG.skin[1]})+`<path d="M1342 ${b-30}Q1380 ${b-6} 1398 ${b-6}" stroke="#C9573F" stroke-width="2" fill="none"/>`+dog(1400,b+22,.9);
+  s+=FX.ytree(90,b+8,.55,MT)+FX.ytree(1520,b+8,.6,MT)+lamp2(470,b+28,120);gl+=glow(470,b-98,70,.55);
+  return {s,gl}}
+ if(k==="7")return houseGround(b);
+ if(k==="5"){/* one park, every age: a kid on the swing, a new parent, friends with a ball, a couple, grandparents on the bench */
+  s+=swing(240,b+20)+`<rect x="226" y="${b-46}" width="28" height="6" rx="2" fill="#C9573F"/>`+pp(240,b-40,{p:"sit",c:OG.cl[1],k:OG.skin[0],s:.55});
+  s+=pp(150,b+22,{c:OG.cl[2],k:OG.skin[2]});
+  s+=pp(420,b+22,{p:"walk",c:OG.cl[4],k:OG.skin[1]})+stroller(470,b+24);
+  s+=pp(640,b+22,{c:OG.cl[0],k:OG.skin[3]})+`<circle cx="700" cy="${b+6}" r="9" fill="#FFC84A"/>`+pp(770,b+22,{c:OG.cl[5],k:OG.skin[2],f:-1});
+  s+=`<rect x="860" y="${b+18}" width="90" height="8" rx="3" fill="#5FB8A0" opacity=".8"/>`+pp(905,b+20,{p:"stretch",c:OG.cl[3],k:OG.skin[0]});
+  s+=pp(1050,b+22,{p:"walk",c:OG.cl[1],k:OG.skin[0]})+pp(1085,b+22,{p:"walk",c:OG.cl[2],k:OG.skin[1]})+dog(1130,b+22,.85);
+  s+=FX.mbench(1280,b+24)+pp(1310,b+4,{p:"sit",c:"#B7A48C",k:OG.skin[3],s:.95,h:"#D9D4CC"})+pp(1352,b+4,{p:"sit",c:"#A9B6BD",k:OG.skin[1],s:.95,f:-1,h:"#E6E2DA"});
+  s+=lamp2(1450,b+28,130);gl+=glow(1450,b-108,80,.6);
+  s+=FX.ytree(560,b-6,.5,MT)+FX.ytree(1000,b-10,.45,MT)+FX.ytree(1560,b+8,.6,MT);
+  return {s,gl}}
+ /* 6: a backyard evening: dinner with friends, someone at the grill, a nap in the hammock, kids and the dog */
+ let lights="";for(let x=300;x<1300;x+=40){const y=b-176+Math.sin((x-300)/1000*Math.PI)*30;lights+=`<circle cx="${x}" cy="${y}" r="4" fill="#FFE2A8"/>`;gl+=glow(x,y,14,.45)}
+ s+=`<rect x="296" y="${b-180}" width="5" height="${200}" fill="#A88B6A"/><rect x="1300" y="${b-180}" width="5" height="${200}" fill="#A88B6A"/><path d="M300 ${b-178}Q800 ${b-118} 1302 ${b-178}" stroke="#7C8F99" stroke-width="2" fill="none"/><g class="tw">${lights}</g>`;
+ /* fence */
+ for(let x=0;x<1600;x+=26)s+=`<rect x="${x}" y="${b-70}" width="20" height="70" rx="3" fill="#C9B79A" opacity=".55"/>`;
+ s+=`<rect x="0" y="${b-54}" width="1600" height="6" fill="#B7A48C" opacity=".55"/>`;
+ /* grill */
+ s+=`<path d="M396 ${b-52}h56a28 28 0 0 1 -56 0z" fill="#41608A"/><path d="M404 ${b-28}l-8 28M444 ${b-28}l8 28" stroke="#41608A" stroke-width="4"/><path d="M410 ${b-62}q4 -12 0 -22M424 ${b-64}q4 -12 0 -22M438 ${b-62}q4 -12 0 -22" stroke="#E7F4F1" stroke-width="3" fill="none" opacity=".45" stroke-linecap="round"/>`+pp(370,b+20,{c:OG.cl[3],k:OG.skin[2]});
+ /* dinner table */
+ s+=table(760,b+16,280);[660,720,800,860].forEach(x=>s+=plate(x,b-32));
+ s+=pp(650,b+16,{p:"sit",c:OG.cl[1],k:OG.skin[0]})+pp(720,b+16,{p:"sit",c:OG.cl[4],k:OG.skin[3]})+pp(800,b+16,{p:"sit",c:OG.cl[0],k:OG.skin[1],f:-1})+pp(870,b+16,{p:"sit",c:OG.cl[2],k:OG.skin[2],f:-1});
+ /* hammock */
+ s+=`<rect x="1040" y="${b-120}" width="8" height="140" fill="#8A5A3B"/><rect x="1250" y="${b-120}" width="8" height="140" fill="#8A5A3B"/><path d="M1048 ${b-100}Q1150 ${b-20} 1250 ${b-100}" stroke="#EFA796" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="1110" cy="${b-62}" r="10" fill="${OG.skin[1]}"/><path d="M1118 ${b-58}Q1160 ${b-40} 1210 ${b-70}" stroke="#9FC6E0" stroke-width="13" fill="none" stroke-linecap="round"/>`;
+ /* kids and the dog */
+ s+=pp(1380,b+22,{p:"stretch",c:OG.cl[5],k:OG.skin[0],s:.6})+`<circle cx="1440" cy="${b+4}" r="8" fill="#FFC84A"/>`+dog(1500,b+22,.85,-1);
+ [[180,"#B9D08C"],[1580,"#E9A27E"]].forEach(([x,c])=>{s+=`<rect x="${x-40}" y="${b-14}" width="80" height="20" rx="3" fill="#A88B6A"/>`;for(let j=0;j<3;j++)s+=`<circle cx="${x-24+j*24}" cy="${b-20}" r="${9+(j%2)*3}" fill="${c}"/>`});
+ s+=FX.ytree(60,b+8,.55,MT);
+ return {s,gl}}
+
+/* ---- people with faces (sitting), a cat, racks ---- */
+function gp(x,b,o={}){const c=o.c||"#9FC6E0",k=o.k||OG.skin[0],h=o.h||"#4A3A30",f=o.f||1,s=o.s||.85;
+ const eyes=o.sl?`<path d="M2 -59h5M9 -59h5" stroke="#0A2833" stroke-width="2" stroke-linecap="round"/>`:`<circle cx="5" cy="-59" r="1.9" fill="#0A2833"/><circle cx="11" cy="-59" r="1.9" fill="#0A2833"/>`;
+ const arm=o.up?`<path d="M-8 -38l-12 -22M8 -38l12 -22" stroke="${c}" stroke-width="7" stroke-linecap="round"/>`:o.arm||`<path d="M9 -36q10 8 14 16" stroke="${c}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+ return `<g transform="translate(${x} ${b}) scale(${s*f} ${s})"><rect x="-10" y="-8" width="32" height="9" rx="4" fill="#5E7180"/><rect x="14" y="-8" width="8" height="38" rx="4" fill="#5E7180"/><rect x="-14" y="-48" width="28" height="46" rx="12" fill="${c}"/>${arm}${o.fem?`<path d="M-15 -66q-3 26 3 34h11q3 -16 1 -34z" fill="${h}"/>`:""}<circle cx="0" cy="-62" r="14" fill="${k}"/><path d="M-14 -64a14 14 0 0 1 28 0q-6 -6 -14 -5q-8 -1 -14 5z" fill="${h}"/>${eyes}<path d="M5 -53q3.5 3 7 0" stroke="#0A2833" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="13" cy="-55" r="2.8" fill="#FF8A72" opacity=".5"/></g>`}
+function kitty(x,y,s=1,c="#F2A93B"){return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M18 -4q16 -2 14 -16" stroke="${c}" stroke-width="5" fill="none" stroke-linecap="round"/><ellipse cx="0" cy="-8" rx="20" ry="10" fill="${c}"/><circle cx="-16" cy="-14" r="9" fill="${c}"/><path d="M-23 -19l2 -10 6 6zM-15 -21l5 -8 3 8z" fill="${c}"/><path d="M-21 -14h4M-14 -14h4" stroke="#0A2833" stroke-width="1.6" stroke-linecap="round"/></g>`}
+function rack(x,y,w,h,n){let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#2E4655"/>`;const u=(h-8)/n;
+ for(let i=0;i<n;i++){const yy=y+4+i*u;s+=`<rect x="${x+4}" y="${yy}" width="${w-8}" height="${u-3}" rx="1.5" fill="#3B5A6C"/>`+[0,1].map(j=>`<circle class="${(i+j)%3?"":"blink"}" cx="${x+w-10-j*7}" cy="${yy+(u-3)/2}" r="2" fill="${["#5FB8A0","#FFC84A","#5FB8EE"][(i+j)%3]}"/>`).join("")}
+ return s}
+
+/* ---- Stealth house: wider, trampoline on the left, room sets (window.HR) ---- */
+function stPreset(){return {a:{k:.84,c:1280,f:window.STL==="4"?.54:.46},b:{k:.74,c:1240,f:.46},c:{k:.64,c:1200,f:.47}}[window.SLY]||{k:1,c:1200,f:.46}}
+/* Stealth reset layouts (window.SLR): one 1200px container, 8px spacing, text measure under ~65 characters.
+   A: two equal columns, house under the text, trampoline under the constellation.
+   B: house centered on the page axis, text and constellation either side of it.
+   C: text over the house, a larger constellation filling the right sky down to the trampoline. */
+function stCols(){const W=innerWidth,gut=Math.max(24,Math.min(96,W*.05)),cw=Math.min(1200,W-2*gut),cl=(W-cw)/2,g=W>=1400?64:48,v=window.SLR;
+ if(v==="B"){const tw=Math.min(640,cw*.54),vw=Math.min(520,cw-tw-g),x0=(W-(tw+g+vw))/2;return{tl:x0,tw,vl:x0+tw+g,vw,hc:W/2,tr:null}}
+ if(v==="C"){const tw=Math.min(640,cw*.52),vl=cl+tw+g,vw=Math.min(760,W-gut-vl);return{tl:cl,tw,vl,vw,hc:cl+tw/2,tr:vl+vw/2}}
+ const tw=Math.min(660,cw*.55),vl=cl+tw+g,vw=cw-tw-g;return{tl:cl,tw,vl,vw,hc:cl+tw/2,tr:vl+vw/2}}
+function stGrid(){const W=innerWidth,P=stPreset(),gut=Math.max(24,Math.min(96,W*.05)),cw=Math.min(P.c,W-2*gut),cl=(W-cw)/2;return {cl,cw,tw:cw*P.f-40,vc:cl+cw*(P.f+(1-P.f)/2),vw:cw*(1-P.f)}}
+function houseGround(b){let s="",gl="";const hr=window.HR||"0";
+ const L=hr==="5"?560:480,R=hr==="5"?1040:1120,F=b-110,T=b-220,M=(L+R)/2,W=(R-L)/2-15;
+ s+=`<ellipse cx="${M}" cy="${b+6}" rx="${(R-L)/2+50}" ry="12" fill="#2F4A44" opacity=".15"/>`;
+ s+=`<path d="M${L-26} ${T}L${M} ${T-76}L${R+26} ${T}Z" fill="${hr==="4"?"#6F8696":"#8FA3B6"}"/><rect x="${R-150}" y="${T-66}" width="28" height="44" fill="${hr==="4"?"#61798A":"#7C8F99"}"/><rect x="${L}" y="${T}" width="${R-L}" height="${b-T}" fill="${hr==="4"?"#8D9C9F":"#D9CDB8"}"/>`;
+ const wall=hr==="5"?["#3F5C6C","#F1E6D2","#E6EEE8","#F6E2C4"]:hr==="4"?["#566F7B","#5E7783","#5A7480","#C9B996"]:hr==="2"?["#33506A","#EADFF0","#E3F0EC","#FBE3C8"]:hr==="3"?["#41608A","#F3E8D2","#E8F1E4","#FFE6D2"]:["#3F5C6C","#F1E6D2","#E6EEE8","#F6E2C4"];
+ s+=`<rect x="${L+10}" y="${T+8}" width="${W}" height="${F-T-12}" fill="${wall[0]}"/><rect x="${M+5}" y="${T+8}" width="${W}" height="${F-T-12}" fill="${wall[1]}"/>`;
+ s+=`<rect x="${L+10}" y="${F+4}" width="${W}" height="${b-F-8}" fill="${wall[2]}"/><rect x="${M+5}" y="${F+4}" width="${W}" height="${b-F-8}" fill="${wall[3]}"/><rect x="${L}" y="${F-4}" width="${R-L}" height="8" fill="#B7A48C"/>`;
+ const bx=L+10,ox=M+5,kx=L+10,lx=M+5;
+ const bed=(c1,c2)=>`<rect x="${bx+24}" y="${F-56}" width="13" height="52" rx="4" fill="#7A5E4E"/><rect x="${bx+30}" y="${F-30}" width="180" height="22" rx="6" fill="${c1}"/><rect x="${bx+40}" y="${F-40}" width="40" height="14" rx="6" fill="#FBF3E8"/><rect x="${bx+84}" y="${F-34}" width="126" height="26" rx="6" fill="${c2}"/><rect x="${bx+30}" y="${F-10}" width="180" height="6" fill="#7A5E4E"/>`;
+ const moonWin=`<rect x="${bx+222}" y="${T+18}" width="64" height="46" rx="4" fill="#2A4556"/><circle cx="${bx+254}" cy="${T+41}" r="12" fill="#FFE9B0"/><circle cx="${bx+260}" cy="${T+37}" r="11" fill="#2A4556"/>`;
+ const desk=`<rect x="${ox+70}" y="${F-48}" width="170" height="8" rx="2" fill="#A88B6A"/><rect x="${ox+80}" y="${F-40}" width="7" height="36" fill="#8A6A55"/><rect x="${ox+224}" y="${F-40}" width="7" height="36" fill="#8A6A55"/>`;
+ const fridge=(mag)=>`<rect x="${kx+240}" y="${F+12}" width="50" height="${b-F-18}" rx="6" fill="#FBFDFC"/><path d="M${kx+240} ${F+46}h50" stroke="#D3DCD8" stroke-width="2"/><rect x="${kx+280}" y="${F+24}" width="3" height="14" rx="1" fill="#A9B6BD"/><rect x="${kx+280}" y="${F+56}" width="3" height="18" rx="1" fill="#A9B6BD"/>`+(mag?`<circle cx="${kx+254}" cy="${F+26}" r="4" fill="#FF6D5A"/><rect x="${kx+258}" y="${F+56}" width="12" height="14" rx="1" fill="#FFE2A8" transform="rotate(-8 ${kx+264} ${F+63})"/><circle cx="${kx+262}" cy="${F+34}" r="3.5" fill="#5FB8EE"/>`:"");
+ const counter=`<rect x="${kx+20}" y="${b-50}" width="190" height="46" rx="2" fill="#9DBBAE"/><rect x="${kx+16}" y="${b-54}" width="198" height="7" rx="2" fill="#E7DCCB"/>`;
+ const couch=(c1,c2)=>[`<rect x="${lx+50}" y="${b-74}" width="200" height="30" rx="10" fill="${c2}"/><rect x="${lx+50}" y="${b-48}" width="200" height="36" rx="10" fill="${c1}"/>`,`<rect x="${lx+40}" y="${b-58}" width="18" height="46" rx="8" fill="${c2}"/><rect x="${lx+242}" y="${b-58}" width="18" height="46" rx="8" fill="${c2}"/>`];
+ const lamp=`<rect x="${lx+278}" y="${F+34}" width="4" height="${b-F-40}" fill="#7C8F99"/><path d="M${lx+267} ${F+34}h26l-6 -16h-14z" fill="#FFE2A8"/>`;
+ if(hr==="5"){/* original-size house, lit rooms, small shapes with room to breathe */
+  const cx=(x)=>x+W/2;
+  {const c=cx(bx);s+=`<rect x="${c-70}" y="${F-38}" width="9" height="34" rx="3" fill="#7A5E4E"/><rect x="${c-66}" y="${F-22}" width="110" height="15" rx="4" fill="#C9B7DE"/><rect x="${c-60}" y="${F-29}" width="26" height="10" rx="4" fill="#FBF3E8"/><rect x="${c-30}" y="${F-25}" width="74" height="18" rx="4" fill="#A99BC4"/><rect x="${c-66}" y="${F-8}" width="110" height="4" fill="#7A5E4E"/>`}
+  {const c=cx(ox);s+=`<rect x="${c-50}" y="${F-36}" width="100" height="6" rx="2" fill="#A88B6A"/><rect x="${c-44}" y="${F-30}" width="5" height="26" fill="#8A6A55"/><rect x="${c+39}" y="${F-30}" width="5" height="26" fill="#8A6A55"/><rect x="${c-18}" y="${F-66}" width="44" height="28" rx="3" fill="#2E4655"/><rect x="${c-15}" y="${F-63}" width="38" height="22" rx="2" fill="#CDEBF5"/><rect x="${c+2}" y="${F-38}" width="6" height="3" fill="#2E4655"/><rect x="${c-74}" y="${F-26}" width="24" height="6" rx="2" fill="#5FB8A0"/><rect x="${c-74}" y="${F-46}" width="6" height="24" rx="2" fill="#4E9F8A"/><rect x="${c-63}" y="${F-20}" width="3" height="16" fill="#7C8F99"/>`;gl+=glow(c+4,F-52,40,.35)}
+  {const c=cx(kx);s+=`<rect x="${c-70}" y="${b-36}" width="90" height="32" rx="2" fill="#9DBBAE"/><rect x="${c-73}" y="${b-40}" width="96" height="5" rx="2" fill="#E7DCCB"/><path d="M${c-40} ${b-56}h26v8a6 6 0 0 1 -6 6h-14a6 6 0 0 1 -6 -6z" fill="#41608A"/><path d="M${c-33} ${b-62}q3 -6 0 -11M${c-22} ${b-62}q3 -6 0 -11" stroke="#FFF" stroke-width="2" fill="none" opacity=".75"/><rect x="${c+40}" y="${b-70}" width="34" height="66" rx="5" fill="#FBFDFC"/><path d="M${c+40} ${b-46}h34" stroke="#D3DCD8" stroke-width="2"/><rect x="${c+67}" y="${b-64}" width="2.5" height="10" rx="1" fill="#A9B6BD"/><rect x="${c+67}" y="${b-40}" width="2.5" height="12" rx="1" fill="#A9B6BD"/>`}
+  {const c=cx(lx);s+=`<rect x="${c-66}" y="${b-50}" width="132" height="22" rx="8" fill="#4E9F8A"/><rect x="${c-66}" y="${b-32}" width="132" height="26" rx="8" fill="#5FB8A0"/>`+gp(c-24,b-28,{c:OG.cl[4],k:OG.skin[1],s:.62})+gp(c+24,b-28,{c:OG.cl[1],k:OG.skin[0],f:-1,s:.62,fem:true,h:"#7A4A2E"})+`<rect x="${c-74}" y="${b-40}" width="13" height="34" rx="6" fill="#4E9F8A"/><rect x="${c+61}" y="${b-40}" width="13" height="34" rx="6" fill="#4E9F8A"/>`;gl+=glow(c,b-40,80,.28)}}
+ if(hr==="4"){/* background-quiet: one silhouette per room, muted, nothing moving */
+  const f1="#3F5764",f2="#486270";
+  s+=`<rect x="${bx+40}" y="${F-52}" width="14" height="48" rx="5" fill="${f1}"/><rect x="${bx+46}" y="${F-30}" width="200" height="26" rx="7" fill="${f2}"/><rect x="${bx+60}" y="${F-40}" width="46" height="14" rx="6" fill="#7E95A1"/>`;
+  s+=`<rect x="${ox+60}" y="${F-46}" width="190" height="9" rx="3" fill="${f1}"/><rect x="${ox+74}" y="${F-37}" width="8" height="33" fill="${f1}"/><rect x="${ox+228}" y="${F-37}" width="8" height="33" fill="${f1}"/><rect x="${ox+124}" y="${F-92}" width="72" height="42" rx="4" fill="${f1}"/><rect x="${ox+129}" y="${F-87}" width="62" height="32" rx="2" fill="#93AEBA"/><rect x="${ox+155}" y="${F-50}" width="10" height="4" fill="${f1}"/>`;
+  s+=`<rect x="${kx+24}" y="${b-50}" width="180" height="46" rx="3" fill="${f2}"/><rect x="${kx+20}" y="${b-55}" width="188" height="7" rx="2" fill="#7E95A1"/><path d="M${kx+90} ${b-74}h36v11a8 8 0 0 1 -8 8h-20a8 8 0 0 1 -8 -8z" fill="${f1}"/><rect x="${kx+236}" y="${F+14}" width="50" height="${b-F-20}" rx="6" fill="#7E95A1"/><path d="M${kx+236} ${F+46}h50" stroke="${f2}" stroke-width="2"/>`;
+  s+=`<rect x="${lx+50}" y="${b-74}" width="200" height="30" rx="10" fill="#B59F7A"/><rect x="${lx+50}" y="${b-48}" width="200" height="36" rx="10" fill="#A58F6B"/>`+gp(lx+115,b-40,{c:"#8C7FA6",k:OG.skin[1],h:"#3E3229"})+gp(lx+185,b-40,{c:"#7F9A8C",k:OG.skin[0],f:-1,h:"#5A4636"})+`<rect x="${lx+40}" y="${b-58}" width="18" height="46" rx="8" fill="#B59F7A"/><rect x="${lx+242}" y="${b-58}" width="18" height="46" rx="8" fill="#B59F7A"/>`;
+  gl+=glow(lx+150,b-50,110,.22);}
+ if(hr==="0"){
+  s+=moonWin+bed("#C9B7DE","#A99BC4");
+  s+=desk+`<rect x="${ox+128}" y="${F-96}" width="72" height="44" rx="4" fill="#2E4655"/><rect x="${ox+133}" y="${F-91}" width="62" height="34" rx="2" fill="#CDEBF5"/><rect x="${ox+40}" y="${F-34}" width="34" height="8" rx="3" fill="#5FB8A0"/><rect x="${ox+40}" y="${F-62}" width="8" height="34" rx="3" fill="#4E9F8A"/><rect x="${ox+55}" y="${F-26}" width="4" height="22" fill="#7C8F99"/>`;gl+=glow(ox+164,F-74,60,.4);
+  s+=counter+`<path d="M${kx+82} ${b-76}h40v12a9 9 0 0 1 -9 9h-22a9 9 0 0 1 -9 -9z" fill="#41608A"/><path d="M${kx+94} ${b-84}q4 -9 0 -16M${kx+110} ${b-84}q4 -9 0 -16" stroke="#FFF" stroke-width="2.5" fill="none" opacity=".75"/>`+fridge(false);
+  const [cb,cf]=couch("#5FB8A0","#4E9F8A");s+=cb+gp(lx+110,b-40,{c:OG.cl[4],k:OG.skin[1]})+gp(lx+190,b-40,{c:OG.cl[3],k:OG.skin[0],f:-1})+cf+lamp;}
+ if(hr==="1"){/* lazy Sunday: the dog has the bed, coffee and sticky notes, toast mid-pop, popcorn under one blanket */
+  s+=moonWin+bed("#C9B7DE","#A99BC4")+FX.dogLie(bx+140,F-30,.42,true)+`<text class="rise" x="${bx+190}" y="${F-56}" font-family="Gabarito,sans-serif" font-weight="800" font-size="16" fill="#CFE0F0">z</text>`;
+  s+=desk+`<path d="M${ox+120} ${F-50}l8 -30h66l-8 30z" fill="#2E4655"/><path d="M${ox+126} ${F-54}l6 -22h58l-6 22z" fill="#CDEBF5"/>`+["#FFE47A","#FFB6A8","#B9E3C6"].map((c,j)=>`<rect x="${ox+200+j*12}" y="${F-92+j*4}" width="14" height="14" fill="${c}" transform="rotate(${j*8-8} ${ox+207+j*12} ${F-85})"/>`).join("")+`<rect x="${ox+212}" y="${F-64}" width="14" height="16" rx="3" fill="#FF6D5A"/><path d="M${ox+226} ${F-60}q6 3 0 8" stroke="#FF6D5A" stroke-width="2.5" fill="none"/><path class="rise" d="M${ox+217} ${F-70}q3 -6 0 -11" stroke="#9FB0BA" stroke-width="2" fill="none"/>`+`<g transform="rotate(-25 ${ox+50} ${F-30})"><rect x="${ox+34}" y="${F-34}" width="34" height="8" rx="3" fill="#5FB8A0"/><rect x="${ox+34}" y="${F-62}" width="8" height="34" rx="3" fill="#4E9F8A"/></g><rect x="${ox+50}" y="${F-26}" width="4" height="22" fill="#7C8F99"/>`;gl+=glow(ox+160,F-66,50,.35);
+  s+=counter+`<rect x="${kx+70}" y="${b-78}" width="56" height="24" rx="7" fill="#C9D3D8"/><path d="M${kx+82} ${b-78}h12M${kx+102} ${b-78}h12" stroke="#7C8F99" stroke-width="3"/><g class="hop"><rect x="${kx+80}" y="${b-104}" width="16" height="18" rx="5" fill="#E9B070"/><rect x="${kx+100}" y="${b-112}" width="16" height="18" rx="5" fill="#E9B070"/></g>`+fridge(true);
+  const [cb,cf]=couch("#EFA796","#D98E7E");s+=`<rect x="${lx+80}" y="${F+18}" width="150" height="10" rx="4" fill="#41608A" opacity=".0"/>`+cb+gp(lx+120,b-40,{c:OG.cl[0],k:OG.skin[2]})+gp(lx+180,b-40,{c:OG.cl[2],k:OG.skin[3],f:-1,h:"#C98A4A"})+cf+`<path d="M${lx+80} ${b-46}h140v18q-70 10 -140 0z" fill="#F2D29A"/><path d="M${lx+136} ${b-58}h28l-4 14h-20z" fill="#FFF8EC"/><circle cx="${lx+142}" cy="${b-60}" r="4" fill="#FFF8EC"/><circle cx="${lx+152}" cy="${b-62}" r="4" fill="#FFF8EC"/><circle cx="${lx+160}" cy="${b-59}" r="3.5" fill="#FFF8EC"/>`+lamp;gl+=glow(lx+150,b-50,100,.3);}
+ if(hr==="2"){/* late night: an alarm clock wobbling, a smiling monitor, a whistling kettle with a face, a board game with a winner */
+  s+=moonWin+bed("#9FC6E0","#7FA9C8")+`<rect x="${bx+218}" y="${F-30}" width="30" height="26" rx="2" fill="#8A6A55"/><g class="wob"><circle cx="${bx+233}" cy="${F-42}" r="12" fill="#FF6D5A"/><circle cx="${bx+233}" cy="${F-42}" r="8" fill="#FFF8EC"/><path d="M${bx+233} ${F-48}v6h4" stroke="#0A2833" stroke-width="1.8" fill="none"/><circle cx="${bx+224}" cy="${F-53}" r="4" fill="#FF6D5A"/><circle cx="${bx+242}" cy="${F-53}" r="4" fill="#FF6D5A"/></g>`;
+  s+=desk+`<rect x="${ox+128}" y="${F-96}" width="72" height="44" rx="4" fill="#2E4655"/><rect x="${ox+133}" y="${F-91}" width="62" height="34" rx="2" fill="#CDEBF5"/><circle cx="${ox+154}" cy="${F-78}" r="2.5" fill="#0A2833"/><circle cx="${ox+174}" cy="${F-78}" r="2.5" fill="#0A2833"/><path d="M${ox+156} ${F-70}q8 7 16 0" stroke="#0A2833" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M${ox+212} ${F-48}h18l-3 -16h-12z" fill="#C9573F"/><path d="M${ox+221} ${F-64}q-2 -16 -14 -18q10 8 14 18q4 -14 16 -16q-12 6 -16 16" fill="#5FA383"/>`;gl+=glow(ox+164,F-74,60,.4);
+  s+=counter+`<g class="wob"><path d="M${kx+84} ${b-56}q-2 -28 22 -28q24 0 22 28z" fill="#5FB8EE"/><path d="M${kx+128} ${b-70}l14 -8" stroke="#5FB8EE" stroke-width="5" stroke-linecap="round"/><circle cx="${kx+99}" cy="${b-70}" r="2" fill="#0A2833"/><circle cx="${kx+113}" cy="${b-70}" r="2" fill="#0A2833"/><ellipse cx="${kx+106}" cy="${b-62}" rx="4" ry="3.5" fill="#0A2833"/></g><g class="rise"><circle cx="${kx+148}" cy="${b-88}" r="6" fill="#FFF"/><circle cx="${kx+158}" cy="${b-96}" r="4" fill="#FFF"/></g><rect x="${kx+160}" y="${b-74}" width="26" height="20" rx="5" fill="#F2D29A"/><rect x="${kx+162}" y="${b-82}" width="22" height="6" rx="3" fill="#C9A06A" transform="rotate(-14 ${kx+162} ${b-79})"/>`+fridge(true);
+  s+=`<ellipse cx="${lx+150}" cy="${b-8}" rx="110" ry="7" fill="#E9A27E" opacity=".55"/><rect x="${lx+100}" y="${b-30}" width="100" height="8" rx="3" fill="#A88B6A"/><rect x="${lx+112}" y="${b-22}" width="6" height="18" fill="#8A6A55"/><rect x="${lx+182}" y="${b-22}" width="6" height="18" fill="#8A6A55"/><rect x="${lx+118}" y="${b-36}" width="60" height="6" fill="#FFF8EC"/><circle cx="${lx+132}" cy="${b-40}" r="3.5" fill="#FF6D5A"/><circle cx="${lx+160}" cy="${b-40}" r="3.5" fill="#5FB8EE"/><rect x="${lx+144}" y="${b-44}" width="7" height="7" rx="1.5" fill="#FFF" stroke="#0A2833" stroke-width="1"/>`+gp(lx+70,b-10,{c:OG.cl[4],k:OG.skin[1],up:true})+gp(lx+232,b-10,{c:OG.cl[0],k:OG.skin[0],f:-1})+lamp;gl+=glow(lx+150,b-50,100,.3);}
+ if(hr==="3"){/* pets run the house: cat on the pillow, the dog under the desk, a pancake mid-flip, one asleep on the other's shoulder */
+  s+=moonWin+bed("#C9B7DE","#A99BC4")+kitty(bx+70,F-38,.8,"#A9B6BD");
+  s+=desk+`<rect x="${ox+128}" y="${F-96}" width="72" height="44" rx="4" fill="#2E4655"/><rect x="${ox+133}" y="${F-91}" width="62" height="34" rx="2" fill="#CDEBF5"/><ellipse cx="${ox+160}" cy="${F-10}" rx="44" ry="9" fill="#5FB8A0"/>`+FX.dogLie(ox+170,F-6,.36,true)+`<rect x="${ox+40}" y="${F-34}" width="34" height="8" rx="3" fill="#5FB8A0"/><rect x="${ox+40}" y="${F-62}" width="8" height="34" rx="3" fill="#4E9F8A"/><rect x="${ox+55}" y="${F-26}" width="4" height="22" fill="#7C8F99"/>`;gl+=glow(ox+164,F-74,60,.4);
+  s+=counter+`<path d="M${kx+76} ${b-60}h40" stroke="#41608A" stroke-width="7" stroke-linecap="round"/><path d="M${kx+116} ${b-60}l26 -6" stroke="#41608A" stroke-width="5" stroke-linecap="round"/><g class="flip"><ellipse cx="${kx+96}" cy="${b-96}" rx="16" ry="5" fill="#E9B070"/><rect x="${kx+90}" y="${b-102}" width="10" height="4" rx="2" fill="#FFE47A"/></g>`+fridge(true);
+  const [cb,cf]=couch("#5FB8A0","#4E9F8A");s+=cb+gp(lx+120,b-40,{c:OG.cl[1],k:OG.skin[1]})+`<g transform="rotate(-14 ${lx+180} ${b-40})">`+gp(lx+176,b-40,{c:OG.cl[3],k:OG.skin[0],f:-1,sl:true})+`</g>`+cf+`<text class="rise" x="${lx+178}" y="${b-112}" font-family="Gabarito,sans-serif" font-weight="800" font-size="16" fill="#B7A48C">z</text>`+lamp;gl+=glow(lx+150,b-50,100,.3);}
+ if(hr==="5"&&window.SLY&&!houseGround.inner){
+  const P=stPreset(),G=stGrid(),W=innerWidth,H0=innerHeight,vis=900*W/H0,vx=vis<1600?Math.max(0,Math.min(1600-vis,900-vis/2)):0,sc=Math.max(W/1600,H0/900),k=P.k;
+  const vcS=vx+G.vc/sc,tcS=vx+(G.cl+G.tw/2)/sc;
+  let hc=W<760?800:window.SWP?Math.max(400,Math.min(1100,tcS)):Math.max(430,Math.min(1250,vcS));
+  houseGround.tx=window.SWP&&W>=760?800+(Math.min(1480,vcS)-hc)/k:null;
+  if(window.SLR&&W>=760){const C=stCols();hc=Math.max(400,Math.min(1200,vx+C.hc/sc));houseGround.tx=C.tr==null?null:800+(Math.min(1480,vx+C.tr/sc)-hc)/k}houseGround.inner=1;const H=houseGround(b);houseGround.inner=0;houseGround.tx=null;
+  const T=`translate(${hc.toFixed(1)} ${b}) scale(${k}) translate(-800 ${-b})`;
+  return {s:`<circle id="hxm" cx="${hc.toFixed(1)}" cy="${(b-296*k).toFixed(1)}" r="1" opacity="0"/><g transform="${T}">${H.s}</g>`,gl:`<g transform="${T}">${H.gl}</g>`}}
+ if(hr==="5"&&window.STY&&!houseGround.inner){houseGround.inner=1;const y=window.STY,dx="16789".includes(y)?260:y==="3"?-300:0,H=houseGround(b);houseGround.inner=0;
+  let c="";const C=(x,yy,w,o)=>`<svg x="${x}" y="${yy}" width="${w}" height="${w*330/520}" viewBox="0 0 520 330" overflow="visible" opacity="${o}">${CONST(520,330,7,{n:420,blob:.1})}</svg>`;
+  if("456789".includes(y))c="";else if(y==="2")c=C(160,30,1280,.28);else if(y==="1")c=C(890,215,400,1);else c=C(290,225,360,1);
+  c+=`<circle id="hxm" cx="${800+dx}" cy="${b-296}" r="1" opacity="0"/>`;
+  return {s:c+`<g transform="translate(${dx} 0)">${H.s}</g>`,gl:`<g transform="translate(${dx} 0)">${H.gl}</g>`}}
+ if(hr==="5"){/* a composed front yard: lawn plot, stone path to the sidewalk, low picket fence with a gate gap, trampoline behind the fence, a tree and a lamp */
+  const fy=b+30,gx0=M-34,gx1=M+34;
+  s+=`<path d="M${L-150} ${b+4}Q${M} ${b-10} ${R+150} ${b+4}L${R+190} ${fy}H${L-190}Z" fill="#7FB59A" opacity=".35"/>`;
+  s+=`<path d="M${M-22} ${b}H${M+22}L${M+32} ${fy+8}H${M-32}Z" fill="#D9CFBC"/>`+[[b+8,14],[b+18,18],[b+28,22]].map(([y,w])=>`<ellipse cx="${M}" cy="${y}" rx="${w}" ry="3.2" fill="#C9BFAA"/>`).join("");
+  const tl=houseGround.tx==null&&!!window.STY&&"16789".includes(window.STY),tx=houseGround.tx!=null?houseGround.tx:tl?L-150:R+150,ty=b-10,rx=78,ry=14;
+  s+=`<ellipse cx="${tx}" cy="${ty+18}" rx="${rx+6}" ry="7" fill="#2F4A44" opacity=".18"/>`;
+  [-58,-20,20,58].forEach(d=>{const x=tx+d;s+=`<path d="M${x} ${ty+4}V${ty+16}q0 5 ${d>0?7:-7} 5" stroke="#2E4655" stroke-width="4.5" fill="none" stroke-linecap="round"/>`});
+  s+=`<ellipse cx="${tx}" cy="${ty}" rx="${rx}" ry="${ry}" fill="#2E4655"/><ellipse cx="${tx}" cy="${ty-2}" rx="${rx}" ry="${ry}" fill="#5FB8EE"/><ellipse cx="${tx}" cy="${ty-2}" rx="${rx-9}" ry="${ry-4.5}" fill="#22394A"/>`;
+  for(let a=0;a<360;a+=20){const r1=a*Math.PI/180;s+=`<path d="M${tx+Math.cos(r1)*(rx-9)} ${ty-2+Math.sin(r1)*(ry-4.5)}L${tx+Math.cos(r1)*(rx-3)} ${ty-2+Math.sin(r1)*(ry-1.5)}" stroke="#A9B6BD" stroke-width="1.5" opacity=".7"/>`}
+  s+=`<ellipse class="bns" cx="${tx}" cy="${ty-2}" rx="13" ry="3" fill="#0A2833" opacity=".35"/><g class="bnc">`+pp(tx,ty-14,{p:"stretch",c:OG.cl[1],k:OG.skin[2],s:.6})+`</g><circle id="txm" cx="${tx}" cy="${ty-80}" r="1" opacity="0"/>`;
+  s=s.replace("<!--tree-->","");s+=FX.ytree(tl?R+150:L-150,b+6,.55,MT);
+  const fence=(x0,x1)=>{let f=`<rect x="${x0}" y="${fy-22}" width="${x1-x0}" height="4" rx="2" fill="#E6DED0"/><rect x="${x0}" y="${fy-10}" width="${x1-x0}" height="4" rx="2" fill="#E6DED0"/>`;for(let x=x0;x<=x1-7;x+=16)f+=`<path d="M${x} ${fy}V${fy-26}l3.5 -5 3.5 5V${fy}Z" fill="#F1EBDF"/>`;return f};
+  const fR=Math.max(R+230,tx+110);s+=fence(L-230,gx0)+fence(gx1,fR);
+  s+=`<rect x="${gx0-6}" y="${fy-34}" width="8" height="34" rx="2" fill="#E6DED0"/><rect x="${gx1-2}" y="${fy-34}" width="8" height="34" rx="2" fill="#E6DED0"/>`;
+  s+=FX.bush?FX.bush(L-246,fy+2,.45,"#8DBBA2","#9CC7AE")+FX.bush(fR+16,fy+2,.45,"#8DBBA2","#9CC7AE"):"";
+  {const lx2=Math.max(R+290,tx+170);s+=lamp2(lx2,b+34,130);gl+=glow(lx2,b-102,70,.55)}
+  return {s,gl}}
+ /* outside: a trampoline on the left, planters on the right */
+ const tx=hr==="5"?462:372,ty=b-2,rx=80,ry=15;
+ s+=`<ellipse cx="${tx}" cy="${b+22}" rx="${rx+8}" ry="8" fill="#2F4A44" opacity=".18"/>`;
+ [-62,-22,22,62].forEach(d=>{const x=tx+d;s+=`<path d="M${x} ${ty+6}V${b+14}q0 6 ${d>0?8:-8} 6" stroke="#2E4655" stroke-width="5" fill="none" stroke-linecap="round"/>`});
+ s+=`<ellipse cx="${tx}" cy="${ty}" rx="${rx}" ry="${ry}" fill="#2E4655"/><ellipse cx="${tx}" cy="${ty-2}" rx="${rx}" ry="${ry}" fill="#5FB8EE"/><ellipse cx="${tx}" cy="${ty-2}" rx="${rx-10}" ry="${ry-5}" fill="#22394A"/>`;
+ for(let a=0;a<360;a+=20){const r1=a*Math.PI/180;s+=`<path d="M${tx+Math.cos(r1)*(rx-10)} ${ty-2+Math.sin(r1)*(ry-5)}L${tx+Math.cos(r1)*(rx-3)} ${ty-2+Math.sin(r1)*(ry-1.5)}" stroke="#A9B6BD" stroke-width="1.5" opacity=".7"/>`}
+ if(hr!=="4")s+=`<ellipse class="bns" cx="${tx}" cy="${ty-2}" rx="14" ry="3" fill="#0A2833" opacity=".35"/><g class="bnc">`+pp(tx,ty-16,{p:"stretch",c:OG.cl[1],k:OG.skin[2],s:.62})+`</g>`;
+ if(hr!=="4"&&hr!=="5")[[1230,"#B9D08C"],[1320,"#E9A27E"]].forEach(([x,c])=>{s+=`<rect x="${x-36}" y="${b-14}" width="72" height="20" rx="3" fill="#A88B6A"/>`;for(let j=0;j<3;j++)s+=`<circle cx="${x-22+j*22}" cy="${b-20}" r="${9+(j%2)*3}" fill="${c}"/>`});
+ s+=FX.ytree(110,b+8,.5,MT)+FX.ytree(1520,b+8,.6,MT)+lamp2(1420,b+28,120);gl+=glow(1420,b-98,70,.55);
+ return {s,gl}}
+
+/* ---- Data & AI as a data center (window.DAV: 1 literal, 2 greenhouse, 3 cutaway) ---- */
+function dcScene(v){const b=GB.base;let s=`<defs>${FX.sky("f0s","#D4EAF5","#E9F5FA","#F6FAF6")}${FX.lawnG("f0g","#B5D8C2","#9CCAAE")}</defs><rect width="1600" height="900" fill="url(#f0s)"/>`+FX.soft(260,560,.7)+FX.soft(1380,548,.6);
+ s+=FX.hz(590,"#DCEBE4",12)+FX.ground("f0g",{far:"#D2E6DA",farT:"#BFDACB"});
+ if(v==="1"){const L=780,R=1440;
+  s+=`<ellipse cx="${(L+R)/2}" cy="${b+6}" rx="${(R-L)/2+40}" ry="12" fill="#5E8F79" opacity=".14"/>`;
+  [880,1000,1120,1240,1340].forEach((x,i)=>s+=`<rect x="${x}" y="${b-206}" width="70" height="30" rx="4" fill="#C9D3D8"/><g transform="translate(${x+22} ${b-191})"><circle r="11" fill="#A9B6BD"/><g class="spin"><path d="M0 -9L3 0L0 9L-3 0Z" fill="#7C8F99"/><path d="M-9 0L0 3L9 0L0 -3Z" fill="#7C8F99"/></g></g><circle cx="${x+52}" cy="${b-191}" r="5" fill="#A9B6BD"/>`);
+  s+=`<rect x="${L}" y="${b-180}" width="${R-L}" height="180" fill="#EEF2F3"/><rect x="${L-12}" y="${b-186}" width="${R-L+24}" height="12" rx="3" fill="#C9D3D8"/>`;
+  s+=`<rect x="${L+30}" y="${b-150}" width="${R-L-60}" height="96" rx="4" fill="#CFE4EE"/>`;for(let k=0;k<11;k++)s+=rack(L+44+k*52,b-142,40,80,6);
+  s+=`<path d="M${L+30} ${b-150}l60 96M${L+250} ${b-150}l60 96M${L+470} ${b-150}l60 96" stroke="#FFF" stroke-width="10" opacity=".25"/>`;
+  s+=`<rect x="${(L+R)/2-34}" y="${b-50}" width="68" height="50" rx="3" fill="#B7C9D1"/><rect x="${(L+R)/2-2}" y="${b-50}" width="4" height="50" fill="#EEF2F3"/>`;
+  s+=FX.robot(640,b+20,.62)+`<rect x="672" y="${b-48}" width="64" height="56" rx="4" fill="#2E4655"/>`+rack(676,b-44,56,46,3)+`<circle cx="684" cy="${b+12}" r="7" fill="#7C8F99"/><circle cx="724" cy="${b+12}" r="7" fill="#7C8F99"/>`;
+  s+=FX.ytree(240,b+10,.58,MT)+FX.ytree(R+70,b+8,.55,MT)+FX.mlamp(470,b+30);
+  return {svg:s,ty:440,fx:900}}
+ if(v==="2"){const L=760,R=1420,top=b-210;
+  s+=`<ellipse cx="${(L+R)/2}" cy="${b+6}" rx="${(R-L)/2+40}" ry="12" fill="#5E8F79" opacity=".14"/>`;
+  s+=`<path d="M${L} ${b}V${top+60}Q${(L+R)/2} ${top-40} ${R} ${top+60}V${b}Z" fill="#DDF0EC" opacity=".9"/>`;
+  for(let k=1;k<8;k++){const x=L+k*(R-L)/8;s+=`<path d="M${x} ${b}V${top+60-Math.sin(k/8*Math.PI)*70}" stroke="#FFF" stroke-width="5"/>`}
+  s+=`<path d="M${L} ${top+60}Q${(L+R)/2} ${top-40} ${R} ${top+60}" stroke="#FFF" stroke-width="8" fill="none"/><path d="M${L} ${b-110}H${R}" stroke="#FFF" stroke-width="4" opacity=".8"/>`;
+  [L+60,L+200,L+340,L+480].forEach((x,i)=>{s+=`<rect x="${x-6}" y="${b-12}" width="${112}" height="12" rx="3" fill="#B08A64"/>`;for(let j=0;j<2;j++){s+=rack(x+j*52,b-92,44,80,5);s+=[0,1,2].map(q=>`<circle cx="${x+j*52+8+q*14}" cy="${b-96}" r="${9+(q%2)*3}" fill="${["#7FB59A","#5FA383","#8FC9A8"][(q+j+i)%3]}"/>`).join("")}});
+  s+=`<rect x="${R-80}" y="${b-70}" width="40" height="70" rx="3" fill="#B7C9D1"/>`;
+  s+=FX.robot(680,b+20,.6,`<g transform="translate(26 -70)"><rect x="0" y="-8" width="26" height="20" rx="4" fill="#FF6D5A"/><path d="M26 -4l14 -8" stroke="#FF6D5A" stroke-width="4" stroke-linecap="round"/></g><g fill="#9DD3EE"><circle cx="72" cy="-80" r="3" class="drp"/><circle cx="78" cy="-66" r="3" class="drp d2"/></g>`);
+  s+=FX.ytree(240,b+10,.58,MT)+FX.ytree(R+70,b+8,.55,MT)+FX.mlamp(470,b+30);
+  return {svg:s,ty:440,fx:900}}
+ /* 3: cutaway: two aisles of racks, a robot napping against a warm rack, a cat asleep on top, cables draped like garlands */
+ const L=760,R=1440,T=b-200;
+ s+=`<ellipse cx="${(L+R)/2}" cy="${b+6}" rx="${(R-L)/2+40}" ry="12" fill="#5E8F79" opacity=".14"/>`;
+ s+=`<rect x="${L-14}" y="${T-14}" width="${R-L+28}" height="16" rx="4" fill="#B7C9D1"/><rect x="${L}" y="${T}" width="${R-L}" height="${b-T}" fill="#D9E2E6"/><rect x="${L+12}" y="${T+10}" width="${R-L-24}" height="${b-T-14}" fill="#F3F6F7"/>`;
+ s+=`<rect x="${L+12}" y="${b-16}" width="${R-L-24}" height="12" fill="#C9D3D8"/>`;for(let x=L+20;x<R-20;x+=40)s+=`<rect x="${x}" y="${b-14}" width="30" height="8" rx="1" fill="#B7C3C9"/>`;
+ const xs=[L+40,L+112,L+184,L+256,L+420,L+492,L+564];xs.forEach(x=>s+=rack(x,T+46,60,b-T-64,8));
+ for(let i=0;i<xs.length-1;i++){if(i===3)continue;const a=xs[i]+30,c=xs[i+1]+30;s+=`<path d="M${a} ${T+38}Q${(a+c)/2} ${T+62} ${c} ${T+38}" stroke="${["#FF6D5A","#5FB8EE","#FFC84A","#5FB8A0"][i%4]}" stroke-width="3" fill="none"/>`}
+ s+=`<rect x="${L+12}" y="${T+28}" width="${R-L-24}" height="8" fill="#C9D3D8"/>`;
+ s+=kitty(xs[1]+30,T+46,.75);
+ s+=`<g transform="rotate(-10 ${L+370} ${b-16})">`+FX.robot(L+370,b-16,.55)+`</g><text class="rise" x="${L+384}" y="${b-110}" font-family="Gabarito,sans-serif" font-weight="800" font-size="18" fill="#7A9297">z</text>`;
+ s+=`<g transform="translate(${R-60} ${T+90})"><circle r="22" fill="#C9D3D8"/><g class="spin"><path d="M0 -18L5 0L0 18L-5 0Z" fill="#7C8F99"/><path d="M-18 0L0 5L18 0L0 -5Z" fill="#7C8F99"/></g></g>`;
+ s+=FX.ytree(240,b+10,.58,MT)+FX.ytree(R+70,b+8,.55,MT)+FX.mlamp(470,b+30)+FX.mbench(560,b+24);
+ return {svg:s,ty:440,fx:900}}
+if(window.DAV)AREAS_FS[0]=()=>dcScene(window.DAV);
+
+/* ---- Stealth variants (window.STV: a dusk constellation, b movie night, c lanterns) ---- */
+const YEAR={parts:[[1562,"#B98CD1"],[1099,"#5FB8A0"],[3806,"#FF6D5A"],[2700,"#5FB8EE"],[4754,"#F2A93B"],[151,"#9DBFC7"]],
+ obs:[[2,95],[3,9],[5,5],[0,4],[3,8],[3,10],[0,4],[3,53],[4,15],[4,7],[4,31],[5,21],[4,60],[2,8],[0,17],[3,2],[0,6],[3,6],[4,6]],
+ months:[259,1015,923,150,211,659,377,378,2144,1941,1624,2713,1678],ml:"NDJFMAMJJASON"};
+/* The year as a constellation: one cloud per part of life, specks sized to its messages, a planet per obsession. */
+function CONST(W,H,seed=7,o={}){let z=seed>>>0;const R=()=>{z=(z+0x6D2B79F5)>>>0;let t=z;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296};
+ const G=()=>{let u=0;for(let k=0;k<4;k++)u+=R();return (u-2)/1.15};
+ const at=[[.17,.36],[.33,.74],[.42,.3],[.63,.7],[.73,.32],[.9,.58]],tot=14072,n=o.n||420,sc=Math.min(W,H);
+ let blob="",dots="",pl="",ln="";const P=[];
+ YEAR.parts.forEach(([c,col],g)=>{const cx=at[g][0]*W,cy=at[g][1]*H,r=sc*(.07+.2*Math.sqrt(c/tot));
+  blob+=`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(r*1.25).toFixed(1)}" fill="${col}" opacity="${o.blob||.09}"/>`;
+  const k=Math.max(8,Math.round(n*c/tot));for(let j=0;j<k;j++){const x=cx+G()*r*.62,y=cy+G()*r*.62;dots+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(.7+R()*1.3)*sc/420}" fill="${col}" opacity="${(.45+R()*.5).toFixed(2)}"/>`}
+  YEAR.obs.forEach(([og,cv],i)=>{if(og!==g)return;const a=R()*6.283,d=r*(.15+R()*.45),x=cx+Math.cos(a)*d,y=cy+Math.sin(a)*d,pr=sc/420*(2.2+Math.sqrt(cv)*.75);P.push([x,y]);
+   pl+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(pr*2.6).toFixed(1)}" fill="${col}" opacity=".18"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${pr.toFixed(1)}" fill="${col}"/><circle cx="${(x-pr*.3).toFixed(1)}" cy="${(y-pr*.3).toFixed(1)}" r="${(pr*.35).toFixed(1)}" fill="#fff" opacity=".7"/>`})});
+ [[0,7],[7,12],[12,10],[10,11],[14,0],[3,13],[8,12],[5,7],[1,2]].forEach(([a,b])=>{if(P[a]&&P[b])ln+=`<line x1="${P[a][0].toFixed(1)}" y1="${P[a][1].toFixed(1)}" x2="${P[b][0].toFixed(1)}" y2="${P[b][1].toFixed(1)}" stroke="${o.line||"#E7F4F1"}" stroke-width="${sc/420*.8}" opacity=".28"/>`});
+ return blob+ln+`<g class="tw">${dots}</g>`+pl}
+
+function stealthScene(v){const b=GB.base;let s="";
+ const night=v==="a",dusk=v==="b",eve=v==="c";
+ const sky=night?FX.sky("f1s","#0A2833","#1E4A56","#E9A47F"):dusk?FX.sky("f1s","#F6D9CF","#FBE3D2","#FDEBD8"):eve?FX.sky("f1s","#FBE0D2","#FDEDE2","#FFF6EC"):FX.sky("f1s","#FBE4D3","#FDF0E5","#FFF8F0");
+ s+=`<defs>${sky}${FX.lawnG("f1g",night?"#9DBFA4":"#C2DDB9",night?"#7FA88C":"#A9CFA6")}<radialGradient id="f1glow"><stop offset="0" stop-color="#FFE2A8" stop-opacity=".9"/><stop offset="1" stop-color="#FFE2A8" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="900" fill="url(#f1s)"/>`;
+ if(night){let st="";let z=3;const R=()=>(z=(z*16807)%2147483647)/2147483647;for(let k=0;k<70;k++)st+=`<circle cx="${(R()*1600).toFixed(0)}" cy="${(40+R()*480).toFixed(0)}" r="${(.8+R()*1.4).toFixed(1)}" fill="#E7F4F1" opacity="${(.25+R()*.45).toFixed(2)}"/>`;s+=`<g class="tw">${st}</g>`;
+  s+=`<circle cx="1260" cy="612" r="58" fill="#F6C48E" opacity=".55"/>`+FX.hz(596,"#B99A9A",12)}
+ else{s+=FX.soft(300,556,.7,.6)+FX.soft(1300,546,.55,.5);s+=`<circle cx="1180" cy="600" r="54" fill="#FCD9B0" opacity=".7"/>`+FX.hz(596,dusk?"#EBD3CB":"#F1E2D2",12)}
+ s+=FX.ground("f1g",{far:night?"#B9B9A6":"#E6E3CF",farT:night?"#A4B79E":"#CFDDBF"});
+ let LAN="";
+ if(eve){const x0=70,x1=1530,y0=520,sag=70,N=13,mx=Math.max(...YEAR.months);let L="";
+  L+=`<rect x="${x0-3}" y="${y0-4}" width="6" height="${b+24-y0}" fill="#B59E7C"/><rect x="${x1-3}" y="${y0-4}" width="6" height="${b+24-y0}" fill="#B59E7C"/>`;
+  L+=`<path d="M${x0} ${y0}Q800 ${y0+sag*2} ${x1} ${y0}" fill="none" stroke="#A88B6A" stroke-width="2"/>`;
+  YEAR.months.forEach((c,i)=>{const t=(i+1)/(N+1),x=x0+(x1-x0)*t,y=(1-t)*(1-t)*y0+2*t*(1-t)*(y0+sag*2)+t*t*y0,r=9+19*Math.sqrt(c/mx),col=["#F2A93B","#FF8A6E","#FFC84A"][i%3],h=r*1.25;
+   L+=`<line x1="${x}" y1="${y}" x2="${x}" y2="${y+10}" stroke="#A88B6A" stroke-width="1.5"/><circle cx="${x}" cy="${y+10+h}" r="${r*2.4}" fill="url(#f1glow)" opacity=".55"/><rect x="${x-r*.45}" y="${y+8}" width="${r*.9}" height="5" rx="2" fill="#8A6A4A"/><ellipse class="lan" style="animation-delay:${(-i*.37).toFixed(2)}s" cx="${x}" cy="${y+12+h}" rx="${r}" ry="${h}" fill="${col}"/><ellipse cx="${x-r*.3}" cy="${y+12+h*.7}" rx="${r*.28}" ry="${h*.42}" fill="#fff" opacity=".35"/><rect x="${x-r*.45}" y="${y+10+h*2}" width="${r*.9}" height="5" rx="2" fill="#8A6A4A"/><text x="${x}" y="${y+h*2+36}" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="15" font-weight="600" fill="#8A6A4A" opacity=".75">${YEAR.ml[i]}</text>`});
+  LAN=L}
+ if(dusk){/* outdoor screen on the lawn, showing the year */
+  const L=860,T=548,Wd=440,Hd=236;s+=`<ellipse cx="${L+Wd/2}" cy="${b+10}" rx="${Wd/2+30}" ry="12" fill="#7C8F6E" opacity=".14"/>`;
+  s+=`<rect x="${L+28}" y="${T+Hd}" width="10" height="${b+8-T-Hd}" fill="#93A3AA"/><rect x="${L+Wd-38}" y="${T+Hd}" width="10" height="${b+8-T-Hd}" fill="#93A3AA"/>`;
+  s+=`<a href="#" aria-label="Explore the year in conversations"><g class="scr"><rect x="${L-10}" y="${T-10}" width="${Wd+20}" height="${Hd+20}" rx="10" fill="#E7DED0"/><rect x="${L}" y="${T}" width="${Wd}" height="${Hd}" rx="4" fill="#0A2833"/><svg x="${L}" y="${T}" width="${Wd}" height="${Hd}" viewBox="0 0 ${Wd} ${Hd}">${CONST(Wd,Hd,11,{n:260,blob:.12})}</svg><text x="${L+16}" y="${T+Hd-14}" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="600" fill="#E7F4F1" opacity=".75" letter-spacing="1">A YEAR IN CONVERSATIONS</text></g></a>`;
+  /* projector cart and blankets */
+  s+=`<path d="M560 ${b-40}L${L} ${T+20}V${T+Hd-20}Z" fill="#FFF3D6" opacity=".22"/><rect x="520" y="${b-48}" width="56" height="30" rx="6" fill="#41608A"/><circle cx="572" cy="${b-34}" r="8" fill="#FFE2A8"/><rect x="530" y="${b-18}" width="8" height="34" fill="#93A3AA"/><rect x="560" y="${b-18}" width="8" height="34" fill="#93A3AA"/>`;
+  s+=`<path d="M640 ${b+30}l170 -6 20 26 -176 6z" fill="#EFA796" opacity=".85"/><path d="M1340 ${b+34}l150 -4 16 24 -156 4z" fill="#9CC7AE" opacity=".9"/>`;
+  s+=`<g fill="#7D8F99" opacity=".8"><circle cx="700" cy="${b-6}" r="13"/><path d="M684 ${b+24}q16 -34 32 0z"/><circle cx="752" cy="${b-2}" r="12"/><path d="M737 ${b+26}q15 -32 30 0z"/><circle cx="1410" cy="${b-2}" r="12"/><path d="M1395 ${b+28}q15 -32 30 0z"/></g>`;
+  s+=FX.ytree(380,b+8,.6,MT)+FX.ytree(1520,b+8,.6,MT)+FX.bush(1300,b+12,.5,"#8DBBA2","#9CC7AE")+FX.mlamp(200,b+30);
+  return {svg:s,ty:420,fx:1080}}
+ if(night&&window.STG){const G=("4567".includes(window.STG)?optiGround2:optiGround)(window.STG,b);s+=G.s+`<rect x="0" y="560" width="1600" height="340" fill="#123A46" opacity=".14"/>`+G.gl;return {svg:s,ty:window.STY&&"789".includes(window.STY)?470:420,fx:window.STY&&"16789".includes(window.STY)?900:window.STY==="3"?680:820}}
+ /* kiosk */
+ const L=640,R=900;s+=`<ellipse cx="${(L+R)/2}" cy="${b+6}" rx="170" ry="11" fill="#7C8F6E" opacity=".12"/><rect x="${L}" y="${b-120}" width="${R-L}" height="120" rx="4" fill="#FBF3E8"/>`;
+ {let a="";const n=9,w=(R-L+20)/n;for(let k=0;k<n;k++){const x=L-10+k*w;a+=`<path d="M${x} ${b-140}h${w}v20a${w/2} ${w/2} 0 0 1 ${-w} 0z" fill="${k%2?"#FBF3E8":"#EFA796"}"/>`}s+=a}
+ s+=`<rect x="${L-10}" y="${b-150}" width="${R-L+20}" height="12" rx="3" fill="#C98F80"/><rect x="${L+24}" y="${b-104}" width="${R-L-48}" height="52" rx="4" fill="${night?"#FFD98A":"#F5DDB5"}"/><rect x="${L+12}" y="${b-50}" width="${R-L-24}" height="10" fill="#D7A491"/>`;
+ const px=1010;s+=`<rect x="${px}" y="${b-70}" width="170" height="70" rx="4" fill="#D9C3A0"/><rect x="${px-6}" y="${b-78}" width="182" height="10" rx="3" fill="#C9B08A"/>`;
+ [["#E9A27E",px+12],["#B9D08C",px+66],["#F0C27A",px+120]].forEach(([c,x])=>{s+=`<rect x="${x}" y="${b-66}" width="40" height="24" rx="3" fill="#C2A47A"/>`;for(let k=0;k<4;k++)s+=`<circle cx="${x+7+k*9}" cy="${b-70}" r="6" fill="${c}"/>`});
+ s+=`<rect x="${px+8}" y="${b-150}" width="5" height="76" fill="#B59E7C"/><rect x="${px+157}" y="${b-150}" width="5" height="76" fill="#B59E7C"/><path d="M${px-10} ${b-150}h190l-12 22h-166z" fill="#9CC7AE"/>`;
+ s+=FX.ytree(470,b+8,.6,MT)+FX.ytree(1340,b+8,.64,MT)+FX.mbench(1440,b+24)+FX.bush(560,b+12,.5,"#8DBBA2","#9CC7AE")+FX.mlamp(200,b+30)+LAN;
+ if(night)s+=`<rect x="0" y="560" width="1600" height="340" fill="#123A46" opacity=".16"/><circle cx="200" cy="${b-96}" r="46" fill="url(#f1glow)"/><circle cx="${(L+R)/2}" cy="${b-78}" r="120" fill="url(#f1glow)" opacity=".5"/>`;
+ return {svg:s,ty:420,fx:820}}
+AREAS_FS[1]=()=>stealthScene(window.STV);
+
+/* Pane changes per variant */
+document.addEventListener("DOMContentLoaded",()=>{const v=window.STV;if(!v)return;document.documentElement.dataset.stv=v;const p=document.getElementById("c1");if(!p)return;
+ if(v==="a"){const r=p.querySelector(".r"),l=p.querySelector(".l");const vw=p.querySelector(".vows");if(vw)vw.remove();
+  if(window.STY)document.documentElement.dataset.sty=window.STY;
+  if(window.STY==="8"){const k=l.querySelector(".kick");if(k)k.textContent="Founder · 2026"}
+  if(window.STL){const ld=l.querySelector(".lead");document.documentElement.dataset.stl=window.STL;
+   const A="Spent a year pouring nearly every thought, feeling, and question into AI",B="one that meets you with empathy and intention for living rather than doing.";
+   if(ld&&window.STL==="4"){ld.innerHTML=`<span class="row"><b>Process</b><span>Gave up on privacy and spent a year pouring nearly every thought, feeling, and question I had into AI.</span></span><span class="row"><b>Conclusion</b><span>Our lives and personal context are the next training set for models, will it be voluntary or involuntary?</span></span><span class="row"><b>Now</b><span>Building a personable AI that meets you with empathy and intention for living rather than doing.</span></span>`}
+   else if(ld)ld.innerHTML=window.STL==="1"?`${A} <span class="ar">→</span> now building ${B}`:window.STL==="2"?`<span class="ln1">${A}.</span><span class="ln2">Now building ${B}</span>`:`<span class="row"><b>Then</b><span>${A}.</span></span><span class="row"><b>Now</b><span>Building ${B}</span></span>`}
+  if(window.STY==="7"||window.STY==="9"){const k=l.querySelector(".kick");if(k)k.textContent="Founder · Stealth · 2026";const h=l.querySelector("h2");if(h)h.remove()}
+  if(window.STY&&"123".includes(window.STY)){r.remove();l.insertAdjacentHTML("beforeend",`<a class="cl" href="#" onclick="event.preventDefault()" aria-label="A year in conversations, coming soon"><b>A year in conversations</b>14,981 messages · 66 topics · Coming soon ↗</a>`)}else r.innerHTML=`<a class="cst" href="#" onclick="event.preventDefault()" aria-label="A year in conversations, coming soon"><svg viewBox="0 0 520 330" role="img" aria-hidden="true">${CONST(520,330,7,{n:420,blob:.1})}</svg><span><b>A year in conversations</b><em>816,952 words · 345 of 365 days · <i>Coming soon ↗</i></em></span></a>`}
+});
+
+/* Stealth layout 8: anchor the text to the logo's left edge and center the constellation over the house, clear of the roof */
+function stAlign(){if(window.STY!=="8"||window.SLY||innerWidth<760)return;const p=document.getElementById("c1"),m=document.getElementById("hxm"),lg=document.querySelector("#nav .logo");if(!p||!m||!lg||!p.classList.contains("on"))return;
+ const w=p.querySelector(".wrap"),l=p.querySelector(".l"),r=p.querySelector(".r");if(!w||!l||!r)return;
+ const wr=w.getBoundingClientRect(),mr=m.getBoundingClientRect(),gx=lg.getBoundingClientRect().left;
+ const top=Math.round(Math.min(40,Math.max(6,innerHeight*.025))),avail=mr.top-wr.top-28-top,cw=Math.max(240,Math.min(540,(avail-62)*520/330));
+ r.style.width=cw+"px";r.style.left=(mr.left-wr.left-cw/2)+"px";r.style.top=top+"px";
+ const lx=wr.left+Math.max(0,(wr.width-1200)/2);l.style.left=(lx-wr.left)+"px";l.style.top=top+"px";l.style.maxWidth=Math.max(280,Math.min(560,mr.left-cw/2-lx-64))+"px"}
+addEventListener("resize",()=>requestAnimationFrame(stAlign));
+document.addEventListener("DOMContentLoaded",()=>{const a=document.getElementById("areasvg");if(a)new MutationObserver(()=>requestAnimationFrame(stAlign)).observe(a,{childList:true,subtree:true});setInterval(stAlign,500)});
+
+/* Stealth grid layout (window.SLY): one centered container, text column left, visual column right; the house sits under the visual column */
+function stGridAlign(){if(!window.SLY||innerWidth<760)return;const p=document.getElementById("c1"),m=document.getElementById("hxm");if(!p||!m||!p.classList.contains("on"))return;
+ const w=p.querySelector(".wrap"),l=p.querySelector(".l"),r=p.querySelector(".r");if(!w||!l||!r)return;
+ const G=stGrid(),wr=w.getBoundingClientRect(),mr=m.getBoundingClientRect();
+ const bandT=wr.top+Math.max(8,innerHeight*.02),bandB=mr.top-(window.SLR?Math.max(40,innerHeight*.055):Math.max(24,innerHeight*.035)),bandH=bandB-bandT;
+ if(window.SLR){const C=stCols(),t=document.getElementById("txm");
+  l.style.left=(C.tl-wr.left)+"px";l.style.width=l.style.maxWidth=C.tw+"px";
+  l.style.fontSize="";for(let s=1;l.offsetHeight>bandH&&s>.72;){s-=.04;l.style.fontSize=s+"em"}
+  const sp=r.querySelector(".cst span"),capH=(sp?sp.offsetHeight:52)+16;
+  const rB=window.SLR==="C"&&t?t.getBoundingClientRect().top-Math.max(16,innerHeight*.02):bandB-Math.max(16,innerHeight*.025);
+  const rw=Math.max(260,Math.min(C.vw,(rB-bandT-capH)*520/330));r.style.width=rw+"px";r.style.left=(C.vl+(C.vw-rw)/2-wr.left)+"px";
+  const hl=l.offsetHeight,hr=r.offsetHeight;
+  if(window.SLR==="C"){const y=bandT-wr.top+Math.max(0,Math.min(40,(bandH-hl)/2));r.style.top=y+"px";l.style.top=y+"px";return}
+  const rowH=Math.max(hl,hr),y0=bandT-wr.top+Math.max(0,(bandH-rowH)/2);l.style.top=(y0+(rowH-hl)/2)+"px";r.style.top=(y0+(rowH-hr)/2)+"px";return}
+ const cw=Math.max(240,Math.min(G.vw*.82,560,(bandH-56)*520/330)),cx=window.SWP?G.vc:mr.left;r.style.width=cw+"px";r.style.left=(cx-wr.left-cw/2)+"px";
+ l.style.left=(G.cl-wr.left)+"px";l.style.maxWidth=Math.max(280,Math.min(G.tw,cx-cw/2-G.cl-48))+"px";
+ l.style.fontSize="";for(let s=1;l.offsetHeight>bandH&&s>.72;){s-=.04;l.style.fontSize=s+"em"}
+ const hl=l.offsetHeight,hr=r.offsetHeight,rowH=Math.max(hl,hr),y0=bandT-wr.top+Math.max(0,(bandH-rowH)/2);
+ l.style.top=(y0+(rowH-hl)/2)+"px";r.style.top=(y0+(rowH-hr)/2)+"px"}
+addEventListener("resize",()=>requestAnimationFrame(stGridAlign));
+document.addEventListener("DOMContentLoaded",()=>{if(!window.SLY)return;document.documentElement.dataset.sly=window.SLY;if(window.SLR)document.documentElement.dataset.slr=window.SLR;const a=document.getElementById("areasvg");if(a)new MutationObserver(()=>requestAnimationFrame(stGridAlign)).observe(a,{childList:true,subtree:true});setInterval(stGridAlign,500)});
+
+/* ---- Sparkball variants (window.SBV: a matchday jumbotron, b game-day plaza, c night match) ---- */
+function sbPitch(night){let s="";for(let k=0;k<6;k++)s+=`<rect x="0" y="${664+k*28}" width="1600" height="28" fill="${night?(k%2?"#2F6B57":"#357460"):(k%2?"#AFD6BC":"#B9DCC4")}"/>`;
+ const lc=night?"#E7F4F1":"#F6F9F7";s+=`<g opacity="${night?.85:.75}"><rect x="0" y="662" width="1600" height="4" fill="${lc}"/><path d="M800 666V830" stroke="${lc}" stroke-width="4"/><ellipse cx="800" cy="748" rx="110" ry="30" fill="none" stroke="${lc}" stroke-width="4"/></g>`;
+ [[170,1],[1430,-1]].forEach(([x,d])=>{s+=`<g opacity=".85"><rect x="${x-4}" y="680" width="7" height="110" fill="#fff"/><rect x="${x+d*66-3}" y="702" width="6" height="88" fill="#fff"/><path d="M${x} 680L${x+d*66} 702" stroke="#fff" stroke-width="6"/></g>`});
+ if(night)s+=`<circle cx="800" cy="742" r="48" fill="#FFC84A" opacity=".18"/>`;
+ return s+FX.spark(800,742,14)}
+function sbWalk(c){let s=`<rect x="0" y="${GB.walk-6}" width="1600" height="6" fill="${c||"#93BDA4"}"/><rect x="0" y="${GB.walk}" width="1600" height="34" fill="#EDE6D8"/>`;for(let x=40;x<1600;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#D9D0BF" stroke-width="2"/>`;
+ return s+`<rect x="0" y="${GB.walk+34}" width="1600" height="6" fill="#CFC6B4"/><rect x="0" y="${GB.walk+40}" width="1600" height="40" fill="#8DBBA2"/>`}
+function fan(x,b,c,s=1,flip=1){return `<g transform="translate(${x} ${b}) scale(${s*flip} ${s})"><rect x="-9" y="-30" width="7" height="30" rx="3" fill="#7D8F99"/><rect x="2" y="-30" width="7" height="30" rx="3" fill="#7D8F99"/><rect x="-13" y="-70" width="26" height="44" rx="11" fill="${c}"/><circle cx="0" cy="-82" r="11" fill="#E9C3A6"/><path d="M-11 -84a11 11 0 0 1 22 0z" fill="${c}"/></g>`}
+function sparkScene(v){const b=GB.base;let s="";
+ if("efgh".includes(v)){const IMG=(x="")=>`<image href="assets/sparkball-stadium.webp" x="0" y="-2.4" width="1600" height="902.4" preserveAspectRatio="xMidYMax slice" ${x}/>`;
+  s+=`<defs><linearGradient id="f2scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A2833" stop-opacity=".85"/><stop offset=".4" stop-color="#0A2833" stop-opacity=".55"/><stop offset=".7" stop-color="#0A2833" stop-opacity=".15"/><stop offset="1" stop-color="#0A2833" stop-opacity="0"/></linearGradient>
+   <filter id="f2bl" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="9"/></filter>
+   <linearGradient id="f2bm" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#fff"/><stop offset=".68" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="f2mk"><rect width="1600" height="900" fill="url(#f2bm)"/></mask>
+   <filter id="f2duo" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues=".04 .55"/><feFuncG type="table" tableValues=".16 .78"/><feFuncB type="table" tableValues=".2 .84"/></feComponentTransfer></filter>
+   <filter id="f2ds"><feColorMatrix type="saturate" values=".55"/></filter></defs>`;
+  if(v==="e"||v==="h")s+=IMG('filter="url(#f2ds)"')+`<rect width="1600" height="900" fill="#0A2833" opacity=".5"/><rect width="1600" height="900" fill="url(#f2scr)"/>`;
+  if(v==="f")s+=IMG()+`<g mask="url(#f2mk)">${IMG('filter="url(#f2bl)"')}<rect width="1600" height="900" fill="#0A2833" opacity=".55"/></g>`;
+  if(v==="g")s+=`<g opacity=".9">${IMG('filter="url(#f2duo)"')}</g><rect width="1600" height="900" fill="url(#f2scr)" opacity=".7"/>`;
+  if(v==="h"&&innerWidth>=760){/* the gameplay clip as a flat 16:9 panel laid over the jumbotron, square to the viewer */
+   const W=372,H=209,X=823-W/2,Y=234;
+   s+=`<rect x="${X-12}" y="${Y-12}" width="${W+24}" height="${H+24}" rx="16" fill="#0F3038" opacity=".55" transform="translate(0 10)"/><rect x="${X-10}" y="${Y-10}" width="${W+20}" height="${H+20}" rx="14" fill="#0F3038"/><rect x="${X-10}" y="${Y-10}" width="${W+20}" height="${H+20}" rx="14" fill="none" stroke="#9DD3EE" stroke-opacity=".35" stroke-width="2"/><foreignObject x="${X}" y="${Y}" width="${W}" height="${H}"><video xmlns="http://www.w3.org/1999/xhtml" src="assets/sparkball-clip.mp4" autoplay="" muted="" loop="" playsinline="" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:6px"></video></foreignObject>`}
+  s+=`<rect x="0" y="${GB.walk-14}" width="1600" height="14" fill="#0A2833" opacity=".18"/>`;
+  return {svg:s+sbWalk("#5E9A55"),ty:440,fx:800}}
+ if(v==="d"){/* the real Sparkball stadium art, with only the sidewalk drawn over it */
+  s+=`<defs><linearGradient id="f2scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A2833" stop-opacity=".78"/><stop offset=".32" stop-color="#0A2833" stop-opacity=".45"/><stop offset=".55" stop-color="#0A2833" stop-opacity="0"/></linearGradient></defs>`;
+  s+=`<image href="assets/sparkball-stadium.webp" x="0" y="-2.4" width="1600" height="902.4" preserveAspectRatio="xMidYMax slice"/><rect width="1600" height="900" fill="url(#f2scr)"/>`;
+  s+=`<rect x="0" y="${GB.walk-14}" width="1600" height="14" fill="#0A2833" opacity=".18"/>`;
+  return {svg:s+sbWalk("#5E9A55"),ty:440,fx:800}}
+ if(v==="b"||"ijk".includes(v)){/* game day: outside the arena, fans heading in; no pitch, no goals */
+  s+=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}</defs><rect width="1600" height="900" fill="url(#f2s)"/>`+FX.soft(220,520,.65)+FX.soft(1440,512,.6);
+  s+=`<path d="M160 700V600Q800 540 1440 600V700Z" fill="#DCE7EE"/><path d="M160 604Q800 544 1440 604" stroke="#C3D3DE" stroke-width="10" fill="none"/>`;
+  for(let k=0;k<9;k++){const x=250+k*140;s+=`<path d="M${x} 700V${660}a36 36 0 0 1 72 0V700Z" fill="#B9CCD8"/>`}
+  [[300,"#FF6D5A"],[620,"#F2A93B"],[980,"#5FB8A0"],[1300,"#5FB8EE"]].forEach(([x,c])=>s+=`<rect x="${x-2}" y="520" width="4" height="84" fill="#B7C7D2"/><path d="M${x+2} 524h44l-10 12 10 12h-44z" fill="${c}" opacity=".75" class="flag"/>`);
+  s+=`<rect x="0" y="700" width="1600" height="${GB.walk-700}" fill="#E9E3D6"/>`;for(let k=0;k<8;k++)s+=`<rect x="${k*210+60}" y="${716+(k%2)*40}" width="120" height="6" rx="3" fill="#DDD5C4"/>`;
+  if(v==="b")s+=`<rect x="1080" y="${b-96}" width="120" height="96" rx="6" fill="#F4EDE0"/><path d="M1068 ${b-96}h144l-12 -22h-120z" fill="#EFA796"/><rect x="1100" y="${b-76}" width="80" height="34" rx="4" fill="#CFE3EA"/><text x="1140" y="${b-14}" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-weight="600" font-size="14" fill="#8A6A4A">TICKETS</text>`;
+  const F=[[420,"#9FC6E0",.9,1],[470,"#F4B9A9",.85,1],[640,"#BFDDC7",.9,-1],[880,"#F2D29A",.95,1],[925,"#C9B7DE",.85,1],[1290,"#9FC6E0",.9,-1],[1350,"#F4B9A9",.95,1],[1480,"#BFDDC7",.88,1]];
+  F.forEach(([x,c,sc,f])=>s+=`<ellipse cx="${x}" cy="${b+18}" rx="${20*sc}" ry="4" fill="#5E7A6E" opacity=".15"/>`+fan(x,b+16,c,sc,f));
+  s+=FX.ytree(200,b+8,.6,MT)+FX.mlamp(760,b+30)+FX.mlamp(1560,b+30);
+  return {svg:s+sbWalk("#D8CFBE"),ty:"ijk".includes(v)?560:440,fx:820}}
+ if(v==="c"){/* night match under the floodlights; goals, no people */
+  s+=`<defs>${FX.sky("f2s","#0A2833","#16404C","#2B5A62")}<radialGradient id="f2fl"><stop offset="0" stop-color="#FFF3D0" stop-opacity=".85"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="900" fill="url(#f2s)"/>`;
+  {let st="",z=9;const R=()=>(z=(z*16807)%2147483647)/2147483647;for(let k=0;k<60;k++)st+=`<circle cx="${(R()*1600).toFixed(0)}" cy="${(40+R()*440).toFixed(0)}" r="${(.8+R()*1.2).toFixed(1)}" fill="#E7F4F1" opacity="${(.2+R()*.4).toFixed(2)}"/>`;s+=`<g class="tw">${st}</g>`}
+  s+=`<path d="M210 664V610Q800 548 1390 610V664Z" fill="#1F4A55"/><path d="M240 640Q800 584 1360 640V664H240Z" fill="#245562"/>`;
+  {let d="";for(let r=0;r<2;r++)for(let k=0;k<40;k++){const x=280+k*26+(r%2)*12,y=618+r*14-Math.sin((k/39)*Math.PI)*28;d+=`<circle cx="${x}" cy="${y}" r="3.5" fill="${["#F1B6A8","#F4D79C","#B9D9EE","#FFFFFF"][(k+r)%4]}"/>`}s+=`<g opacity=".35">${d}</g>`}
+  [[250,1],[1350,-1]].forEach(([x,d])=>{s+=`<path d="M${x-30} 520L${x+d*520} 680H${x-d*80}Z" fill="#FFF3D0" opacity=".06"/><rect x="${x-3}" y="520" width="6" height="${664-520}" fill="#3E6470"/><rect x="${x-26}" y="504" width="52" height="22" rx="4" fill="#3E6470"/><g fill="#FFF6DA">`+[0,1,2,3].map(k=>`<circle cx="${x-18+k*12}" cy="515" r="4.5"/>`).join("")+`</g><circle cx="${x}" cy="515" r="60" fill="url(#f2fl)"/>`});
+  s+=sbPitch(true);
+  return {svg:s+sbWalk("#2A5F4E"),ty:440,fx:800}}
+ /* a: matchday from the pitch; goals, no people */
+ s+=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}</defs><rect width="1600" height="900" fill="url(#f2s)"/>`+FX.soft(220,540,.65)+FX.soft(1420,532,.6);
+ s+=`<path d="M210 664V610Q800 548 1390 610V664Z" fill="#CBDAE4"/><path d="M240 640Q800 584 1360 640V664H240Z" fill="#BCCDD9"/>`;
+ {let d="";for(let r=0;r<2;r++)for(let k=0;k<40;k++){const x=280+k*26+(r%2)*12,y=618+r*14-Math.sin((k/39)*Math.PI)*28;d+=`<circle cx="${x}" cy="${y}" r="4" fill="${["#F1B6A8","#F4D79C","#B9D9EE","#FFFFFF"][(k+r)%4]}"/>`}s+=`<g opacity=".55">${d}</g>`}
+ s+=`<path d="M190 610Q800 540 1410 610" stroke="#E4ECF1" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+ return {svg:s+sbPitch(false)+sbWalk(),ty:440,fx:800}}
+if(window.SBV)AREAS_FS[2]=()=>sparkScene(window.SBV);
+
+document.addEventListener("DOMContentLoaded",()=>{const v=window.SBV;if(!v)return;document.documentElement.dataset.sbv="defgh".includes(v)?"d":v;if(v==="h")document.documentElement.dataset.sbl="1";const p=document.getElementById("c2");if(!p)return;
+ const cta=p.querySelector(".cta"),vid=p.querySelector(".vid"),nums=p.querySelector(".nums"),href=cta?cta.getAttribute("href"):"#";
+ if(v==="a"){/* jumbotron + ticket stub */
+  const j=document.createElement("div");j.className="jumbo";vid.before(j);j.innerHTML=`<div class="jt"><span>OPTI GAMES</span><span class="lv"><i></i>LIVE</span></div>`;j.appendChild(vid);j.insertAdjacentHTML("beforeend",'<div class="jl"></div><div class="jl r"></div>');
+  nums.classList.add("sbd");
+  cta.className="tix";cta.target="_blank";cta.rel="noopener";cta.innerHTML=`<small>Admit one</small><b>▶ Watch the trailer</b>`}
+ if(v==="b"){/* tilted poster with a play button; stats as pennants */
+  vid.classList.add("poster");const a=document.createElement("a");a.className="play";a.href=href;a.target="_blank";a.rel="noopener";a.innerHTML=`<i>▶</i><span>Watch the trailer</span>`;vid.appendChild(a);cta.remove();nums.classList.add("pen")}
+ if("cdefgh".includes(v)){/* broadcast replay frame, LED stats, glowing button */
+  vid.classList.add("bc");vid.insertAdjacentHTML("beforeend",'<span class="rp"><i></i>Replay</span>');nums.classList.add("led");cta.classList.add("glow");cta.target="_blank";cta.rel="noopener";cta.innerHTML="▶ Watch the trailer"}
+});
+
+/* ---- Sparkball free layouts (window.SBV: i centerpiece, j editorial, k broadcast) ---- */
+document.addEventListener("DOMContentLoaded",()=>{const v=window.SBV;if(!v||!"ijk".includes(v))return;const p=document.getElementById("c2");if(!p)return;
+ document.documentElement.dataset.sbx=v;
+ const kick=p.querySelector(".kick").innerHTML,lead=p.querySelector(".lead").innerHTML,cta=p.querySelector(".cta"),href=cta?cta.getAttribute("href"):"#",
+  vid=p.querySelector(".vid video"),src=vid.getAttribute("src"),poster=vid.getAttribute("poster")||"",
+  N=[...p.querySelectorAll(".nums>div")].map(d=>[d.querySelector("b").textContent,d.lastChild.textContent.trim()]);
+ const VID=`<video src="${src}" poster="${poster}" autoplay muted loop playsinline aria-label="Sparkball gameplay"></video>`;
+ const TR=c=>`<a class="trl ${c||""}" href="${href}" target="_blank" rel="noopener"><i>▶</i>Watch the trailer</a>`;
+ const W=p.querySelector(".wrap");let h="";
+ if(v==="i"){/* centerpiece: title up top, the clip in the middle, the line on one side and the numbers on the other */
+  h=`<div class="sx-i"><div class="hd"><div class="kick">${kick}</div><h2>Sparkball<i>.</i></h2></div>
+   <div class="row"><p class="lead">${lead}</p><div class="clip">${VID}${TR()}</div>
+   <ul class="sxs">${N.map(([b,t])=>`<li><b>${b}</b><span>${t}</span></li>`).join("")}</ul></div></div>`}
+ if(v==="j"){/* editorial: a big clip on the left, the title crashing into its corner */
+  h=`<div class="sx-j"><div class="clip">${VID}${TR("cap")}</div>
+   <div class="tx"><div class="kick">${kick}</div><h2>Sparkball<i>.</i></h2><p class="lead">${lead}</p>
+   <div class="sxs">${N.map(([b,t])=>`<span><b>${b}</b>${t}</span>`).join("")}</div></div></div>`}
+ if(v==="k"){/* broadcast: the clip is the screen, the text is the graphics package */
+  h=`<div class="sx-k"><div class="clip">${VID}<div class="shade"></div>
+   <div class="bug">${N.map(([b,t])=>`<span><b>${b}</b>${t}</span>`).join("")}</div>${TR("top")}
+   <div class="l3"><div class="kick">${kick}</div><h2>Sparkball<i>.</i></h2><p class="lead">${lead}</p></div></div></div>`}
+ W.innerHTML=`<div class="num">03</div>`+h;
+});
+
+/* ---- Sparkball on the big screen (window.SBV: l centered, m screen right, n broadcast on the screen) ---- */
+const SBS={l:{x:430,y:176,w:740,h:416},m:{x:820,y:196,w:640,h:360},n:{x:380,y:150,w:840,h:472}};
+function arenaScene(v){const b=GB.base,S=SBS[v],ph=innerWidth<760;let s=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}
+ <linearGradient id="f2led" x1="0" x2="1"><stop offset="0" stop-color="#5FB8A0"/><stop offset=".5" stop-color="#F2A93B"/><stop offset="1" stop-color="#FF6D5A"/></linearGradient>
+ <pattern id="f2scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".22"/></pattern>
+ <clipPath id="f2band"><path d="M140 640Q800 585 1460 640V662Q800 607 140 662Z"/></clipPath></defs><rect width="1600" height="900" fill="url(#f2s)"/>`+FX.soft(200,300,.7)+FX.soft(1450,250,.6);
+ /* a modern arena: smooth bowl, glass band, LED ribbon, roof canopy */
+ s+=`<path d="M110 712V626Q800 560 1490 626V712Z" fill="#DCE7EE"/><path d="M140 640Q800 585 1460 640V662Q800 607 140 662Z" fill="#BFD9E8"/>`;
+ s+=`<g clip-path="url(#f2band)" stroke="#E9F3F8" stroke-width="3" opacity=".8">`+Array.from({length:26},(_,k)=>`<line x1="${170+k*52}" y1="560" x2="${170+k*52}" y2="680"/>`).join("")+`</g>`;
+ s+=`<path d="M100 624Q800 556 1500 624" stroke="#C3D3DE" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M150 676Q800 622 1450 676" stroke="url(#f2led)" stroke-width="6" fill="none" opacity=".85"/>`;
+ [[260,"#5FB8A0"],[420,"#F2A93B"],[1180,"#FF6D5A"],[1340,"#5FB8EE"]].forEach(([x,c])=>s+=`<rect x="${x-14}" y="${678}" width="28" height="30" rx="2" fill="${c}" opacity=".75"/>`);
+ s+=`<rect x="0" y="712" width="1600" height="${GB.walk-712}" fill="#E9E3D6"/>`;for(let k=0;k<8;k++)s+=`<rect x="${k*210+60}" y="${726+(k%2)*36}" width="120" height="6" rx="3" fill="#DDD5C4"/>`;
+ /* the big screen, with the gameplay dimmed so it reads as background */
+ if(!ph){s+=`<rect x="${S.x+S.w*.3-7}" y="${S.y+S.h}" width="14" height="${640-S.y-S.h+20}" fill="#7C8F99"/><rect x="${S.x+S.w*.7-7}" y="${S.y+S.h}" width="14" height="${640-S.y-S.h+20}" fill="#7C8F99"/>`;
+  s+=`<rect x="${S.x-16}" y="${S.y-16}" width="${S.w+32}" height="${S.h+42}" rx="18" fill="#0F3038"/><rect x="${S.x-16}" y="${S.y+S.h+10}" width="${S.w+32}" height="16" fill="#0A2833"/>`+Array.from({length:Math.floor(S.w/14)},(_,k)=>`<circle cx="${S.x+7+k*14}" cy="${S.y+S.h+18}" r="2.6" fill="${["#F2A93B","#5FB8A0","#FF6D5A"][k%3]}" class="ledd" style="animation-delay:${(-k*.06).toFixed(2)}s"/>`).join("");
+  s+=`<foreignObject x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}"><video xmlns="http://www.w3.org/1999/xhtml" class="bgv" src="assets/sparkball-field.mp4" autoplay="" muted="" loop="" playsinline=""></video></foreignObject>`;
+  s+=`<rect x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}" fill="#0A2833" opacity="${v==="m"?.3:.42}"/><rect x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}" fill="url(#f2scan)"/>`;
+  if(v==="n")s+=`<foreignObject x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}"><div xmlns="http://www.w3.org/1999/xhtml" class="bcast" id="bcast"></div></foreignObject>`}
+ /* the stand, without its sign */
+ s+=`<rect x="1080" y="${b-96}" width="120" height="96" rx="6" fill="#F4EDE0"/><path d="M1068 ${b-96}h144l-12 -22h-120z" fill="#EFA796"/><rect x="1100" y="${b-76}" width="80" height="34" rx="4" fill="#CFE3EA"/>`;
+ /* a crowd gathered in front of the screen, a few cheering */
+ const cx=S.x+S.w/2,F=[];for(let k=0;k<15;k++){const x=cx-330+k*47+((k*37)%19)-9,row=k%3;F.push([x,b+14+row*9,OG.cl[k%6],OG.skin[k%4],.8+row*.05,k%5===1||k%7===3?"stretch":"stand"])}
+ F.sort((a,c)=>a[1]-c[1]).forEach(([x,y,c,k,sc,p])=>s+=pp(x,y,{c,k,s:sc,p}));
+ s+=FX.ytree(140,b+8,.6,MT)+FX.ytree(1540,b+8,.55,MT)+lamp2(330,b+28,130)+lamp2(1290,b+28,130);
+ return {svg:s+sbWalk("#D8CFBE"),ty:v==="m"?520:610,fx:v==="m"?1000:800}}
+if(window.SBV&&"lmn".includes(window.SBV))AREAS_FS[2]=()=>arenaScene(window.SBV);
+
+document.addEventListener("DOMContentLoaded",()=>{const v0=window.SBV,v=v0&&(v0==="r2"||"opqrtuwxyzAB".includes(v0))?"l":v0;if(!v||!"lmn".includes(v))return;const p=document.getElementById("c2");if(!p)return;
+ document.documentElement.dataset.sby=v;
+ const kick=p.querySelector(".kick").innerHTML,lead=p.querySelector(".lead").innerHTML,href=TRAILER,
+  N=[...p.querySelectorAll(".nums>div")].map(d=>[d.querySelector("b").textContent,d.lastChild.textContent.trim()]);
+ const BTN=`<a class="tbtn" href="${href}" target="_blank" rel="noopener"><i>▶</i>Watch the trailer</a>`;
+ const ST=`<div class="sys">${N.map(([b,t])=>`<span><b>${b}</b>${t}</span>`).join("")}</div>`;
+ const PH=`<div class="sy-ph"><div class="kick">${kick}</div><h2>Sparkball<i>.</i></h2><p class="lead">${lead}</p><div class="clip"><video src="assets/sparkball-field2.mp4" autoplay muted loop playsinline></video>${BTN}</div>${ST}</div>`;
+ const W=p.querySelector(".wrap");let h="";
+ if(v==="l")h=`<div class="sy-l"><div class="kick">${kick}</div><h2>Sparkball<i>.</i></h2><p class="lead">${lead}</p>${BTN}${ST}</div>`;
+ if(v==="m")h=`<div class="sy-m"><div class="kick">${kick}</div><h2>Sparkball<i>.</i></h2><p class="lead">${lead}</p>${ST}${BTN}</div>`;
+ W.innerHTML=h+PH;
+ if(v==="n"){const fill=()=>{const d=document.getElementById("bcast");if(!d||d.dataset.on)return;d.dataset.on=1;
+   d.innerHTML=`<div class="bug">${N.map(([b,t])=>`<span><b>${b}</b>${t}</span>`).join("")}</div>${BTN}<div class="l3"><div class="kick">${kick}</div><h2>Sparkball<i>.</i></h2><p>${lead}</p></div>`};
+  new MutationObserver(fill).observe(document.getElementById("areasvg"),{childList:true,subtree:false});fill()}
+ /* window.SBT: the text lives inside the screen (SVG units), so it scales with the screen at every size */
+ if(window.SBT){document.documentElement.dataset.sbt=window.SBT;
+  const ST2=`<div class="sys">${N.map(([b,t])=>`<span><b>${b}</b>${t}</span>`).join("")}</div>`;
+  const fill=()=>{const d=document.getElementById("sct");if(!d||d.dataset.on)return;d.dataset.on=1;
+   d.innerHTML=`<div class="top"><div class="k">${kick}</div><h2>Sparkball<i>.</i></h2><p>${lead}</p>${BTN}</div>${ST2}`};
+  new MutationObserver(fill).observe(document.getElementById("areasvg"),{childList:true,subtree:false});fill()}
+});
+
+/* ---- Trailer popup. The YouTube player loads only on hosts that allow other sites' frames (his own domain, local preview);
+   the Claude artifact viewer blocks them, so there the popup shows the gameplay clip with a Watch on YouTube button. ---- */
+const TRAILER="https://youtu.be/05t1M1l-aS8",TRID="05t1M1l-aS8";
+let trLast=null;
+function trailerOpen(){let m=document.getElementById("trm");
+ if(!m){m=document.createElement("div");m.id="trm";m.setAttribute("role","dialog");m.setAttribute("aria-modal","true");m.setAttribute("aria-label","Sparkball trailer");document.body.appendChild(m)}
+ const embed=/(^|\.)chandler\.fun$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
+ m.innerHTML=`<div class="bx"><button class="x" type="button" aria-label="Close trailer">×</button><div class="fr">${embed
+  ?`<iframe src="https://www.youtube-nocookie.com/embed/${TRID}?autoplay=1&rel=0" title="Sparkball trailer" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
+  :`<video src="assets/sparkball-field2.mp4" autoplay muted loop playsinline></video><a class="yt" href="${TRAILER}" target="_blank" rel="noopener"><i>▶</i>Watch on YouTube</a>`}</div>${embed?`<a class="op" href="${TRAILER}" target="_blank" rel="noopener">Open on YouTube ↗</a>`:""}</div>`;
+ m.classList.add("on");document.documentElement.classList.add("trm-on");
+ const close=()=>{m.classList.remove("on");m.innerHTML="";document.documentElement.classList.remove("trm-on");document.removeEventListener("keydown",key,true);trLast&&trLast.focus()};
+ const key=e=>{if(e.key==="Escape"){e.preventDefault();close()}else if(e.key!=="Tab"&&e.key!=="Enter"&&e.key!==" ")e.stopImmediatePropagation()};
+ document.addEventListener("keydown",key,true);
+ m.onclick=e=>{if(e.target===m||e.target.closest(".x"))close()};
+ m.querySelector(".x").focus()}
+document.addEventListener("click",e=>{const a=e.target.closest(".tbtn");if(!a)return;e.preventDefault();trLast=a;trailerOpen()},true);
+/* while the popup is open, the page's scroll-by-stop doesn't move underneath it */
+["wheel","touchmove"].forEach(t=>addEventListener(t,e=>{if(document.documentElement.classList.contains("trm-on")){e.stopImmediatePropagation();if(!e.target.closest||!e.target.closest("#trm .fr"))e.preventDefault()}},{capture:true,passive:false}));
+
+/* ---- Sparkball stadium scenes for the title-on-screen layout (window.SBV: o scoreboard on the roof, p inside the stadium, q evening outside) ---- */
+const SBQ={x:465,y:140,w:670,h:377};
+function scr(S,dim=.55){const P=window.SBS==="thin"?4:window.SBS==="none"?0:10;return (P?`<rect x="${S.x-P}" y="${S.y-P}" width="${S.w+2*P}" height="${S.h+2*P}" rx="${P+6}" fill="#0F3038"/>`:"")+
+ `<foreignObject x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}"><video xmlns="http://www.w3.org/1999/xhtml" class="bgv q${window.SBD?" "+window.SBD:""}" src="assets/sparkball-field2.mp4" autoplay="" muted="" loop="" playsinline=""></video></foreignObject>`+
+ (window.SBD==="d1"?`<rect x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}" rx="8" fill="#0A2833" opacity=".74"/>`
+ :window.SBD==="d2"?`<rect x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}" rx="8" fill="#0A3442" opacity=".62"/>`
+ :window.SBD==="d4"?""
+ :window.SBD==="d5"?`<rect x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}" rx="8" fill="#0A2833" opacity=".85" style="mix-blend-mode:multiply"/>`
+ :window.SBD==="d6"?`<defs><radialGradient id="f2vk" cx=".5" cy=".46" r=".7"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity=".15"/></radialGradient></defs><rect x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}" rx="8" fill="url(#f2vk)" style="mix-blend-mode:multiply"/>`
+ :window.SBD==="d3"?`<defs><radialGradient id="f2vg" cx=".5" cy=".46" r=".62"><stop offset="0" stop-color="#0A2833" stop-opacity=".88"/><stop offset=".7" stop-color="#0A2833" stop-opacity=".66"/><stop offset="1" stop-color="#0A2833" stop-opacity=".4"/></radialGradient></defs><rect x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}" rx="8" fill="url(#f2vg)"/>`
+ :`<rect x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}" rx="8" fill="#0A2833" opacity="${dim}"/>`)+
+ (window.SBT?`<foreignObject x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}"><div xmlns="http://www.w3.org/1999/xhtml" class="sct t${window.SBT}" id="sct"></div></foreignObject>`:"")}
+function flood(x,y,h,lit){return `<rect x="${x-5}" y="${y}" width="10" height="${h}" fill="#93A3AA"/><rect x="${x-30}" y="${y-30}" width="60" height="34" rx="4" fill="#7C8F99"/>`+
+ [0,1,2].map(r=>[0,1,2,3].map(c=>`<circle cx="${x-21+c*14}" cy="${y-21+r*10}" r="3.8" fill="${lit?"#FFF6DA":"#E9F1F4"}"/>`).join("")).join("")+(lit?`<circle cx="${x}" cy="${y-14}" r="70" fill="url(#f2fl)"/>`:"")}
+function stands(y0,y1,L,R,dark){/* tiered seating as solid curved bands */
+ const C=dark?["#3E6470","#46707C","#3A5E69","#4D7884"]:["#C9D7E0","#D6E2E9","#C0CFD9","#DCE6EC"];let s="";const n=4,hh=(y1-y0)/n;
+ for(let k=0;k<n;k++){const a=y0+k*hh,b=a+hh;s+=`<path d="M${L} ${b+20}Q800 ${b-26} ${R} ${b+20}V${b+24}Q800 ${b-22} ${L} ${b+24}Z" fill="${dark?"#2E5662":"#B3C4CF"}"/><path d="M${L} ${a+20}Q800 ${a-26} ${R} ${a+20}V${b+20}Q800 ${b-26} ${L} ${b+20}Z" fill="${C[k]}"/>`}
+ return s}
+function stadiumScene(v){const b=GB.base,ph=innerWidth<760,S=SBQ;let s="";
+ if(v==="q")s+=`<defs>${FX.sky("f2s","#F7D9C6","#FBE6D6","#FDF2E6")}<radialGradient id="f2fl"><stop offset="0" stop-color="#FFF3D0" stop-opacity=".8"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/></radialGradient></defs>`;
+ else s+=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}<radialGradient id="f2fl"><stop offset="0" stop-color="#FFF3D0" stop-opacity=".8"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/></radialGradient></defs>`;
+ s+=`<rect width="1600" height="900" fill="url(#f2s)"/>`;
+ if(v==="o"){/* outside: the stadium bowl, floodlights at the ends, the screen on the roof */
+  s+=FX.soft(180,300,.6)+FX.soft(1440,260,.55);
+  s+=flood(230,400,300,false)+flood(1370,400,300,false);
+  s+=`<path d="M170 712V600Q800 520 1430 600V712Z" fill="#E3ECF1"/><path d="M170 604Q800 524 1430 604" stroke="#C3D3DE" stroke-width="16" fill="none" stroke-linecap="round"/>`;
+  s+=`<path d="M200 640Q800 572 1400 640V664Q800 596 200 664Z" fill="#F2A93B" opacity=".55"/>`;
+  [380,560,1040,1220].forEach(x=>s+=`<path d="M${x-34} 712V${686}a34 34 0 0 1 68 0V712Z" fill="#C3D3DE"/>`);
+  if(!ph)s+=`<rect x="${S.x+S.w*.25-8}" y="${S.y+S.h}" width="16" height="${560-S.y-S.h}" fill="#93A3AA"/><rect x="${S.x+S.w*.75-8}" y="${S.y+S.h}" width="16" height="${560-S.y-S.h}" fill="#93A3AA"/>`+scr(S);
+  s+=`<rect x="0" y="712" width="1600" height="${GB.walk-712}" fill="#E9E3D6"/>`;
+  s+=pp(470,b+20,{p:"walk",c:OG.cl[0],k:OG.skin[1]})+pp(505,b+22,{p:"walk",c:OG.cl[1],k:OG.skin[0]})+pp(1150,b+22,{p:"walk",c:OG.cl[2],k:OG.skin[2],f:-1});
+  s+=FX.ytree(90,b+8,.55,MT)+FX.ytree(1560,b+8,.55,MT);
+  return {svg:s+sbWalk("#D8CFBE"),ty:600,fx:800}}
+ if(v==="p"){/* inside: stands wrap the pitch, the screen hangs from the roof; no people */
+  s+=`<path d="M0 470Q800 400 1600 470V520H0Z" fill="#C3D3DE"/>`;
+  s+=flood(160,430,0,false).replace(/<rect x="155"[^>]*>/,"")+flood(1440,430,0,false).replace(/<rect x="1435"[^>]*>/,"");
+  s+=stands(505,665,-40,1640,false);
+  if(!ph)s+=`<line x1="${S.x+S.w*.2}" y1="${S.y}" x2="${S.x+S.w*.2}" y2="420" stroke="#7C8F99" stroke-width="3"/><line x1="${S.x+S.w*.8}" y1="${S.y}" x2="${S.x+S.w*.8}" y2="420" stroke="#7C8F99" stroke-width="3"/>`;
+  s+=`<path d="M0 420Q800 360 1600 420" stroke="#B3C4CF" stroke-width="18" fill="none"/>`;
+  if(!ph)s+=scr(S);
+  for(let k=0;k<5;k++)s+=`<rect x="0" y="${686+k*28}" width="1600" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
+  s+=`<rect x="0" y="684" width="1600" height="4" fill="#F6F9F7"/><path d="M800 688V${GB.walk-6}" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="760" rx="120" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/>`;
+  [[170,1],[1430,-1]].forEach(([x,d])=>s+=`<rect x="${x-4}" y="700" width="7" height="100" fill="#fff"/><rect x="${x+d*60-3}" y="718" width="6" height="82" fill="#fff"/><path d="M${x} 700L${x+d*60} 718" stroke="#fff" stroke-width="6"/>`);
+  return {svg:s+sbWalk(),ty:600,fx:800}}
+ /* q: early evening outside; the floodlights are on and the screen is set into the facade */
+ s+=flood(200,380,320,true)+flood(1400,380,320,true);
+ s+=`<path d="M140 712V580Q800 470 1460 580V712Z" fill="#E6DCD3"/><path d="M140 584Q800 474 1460 584" stroke="#CDBFB3" stroke-width="16" fill="none" stroke-linecap="round"/>`;
+ s+=`<path d="M170 640Q800 545 1430 640V660Q800 565 170 660Z" fill="#FFE2A8" opacity=".75"/>`;
+ [330,520,1080,1270].forEach(x=>s+=`<path d="M${x-36} 712V${684}a36 36 0 0 1 72 0V712Z" fill="#D5C7BA"/><path d="M${x-26} 712V${688}a26 26 0 0 1 52 0V712Z" fill="#FFE9BF" opacity=".8"/>`);
+ if(!ph)s+=`<rect x="${S.x-26}" y="${S.y-26}" width="${S.w+52}" height="${S.h+52}" rx="24" fill="#E6DCD3"/>`+scr(S,.5);
+ s+=`<rect x="0" y="712" width="1600" height="${GB.walk-712}" fill="#EDE3D6"/>`;
+ s+=pp(600,b+22,{p:"walk",c:OG.cl[4],k:OG.skin[0],f:-1})+pp(980,b+22,{p:"walk",c:OG.cl[5],k:OG.skin[2]})+pp(1015,b+20,{p:"walk",c:OG.cl[0],k:OG.skin[3]});
+ s+=lamp2(400,b+28,130)+lamp2(1200,b+28,130);
+ return {svg:s+sbWalk("#D8CFBE"),ty:600,fx:800}}
+if(window.SBV&&"opq".includes(window.SBV))AREAS_FS[2]=()=>stadiumScene(window.SBV);
+
+/* ---- r: inside the stadium, built out (sections, aisles, suites, boards, tunnel); window.SBI picks the Sparkball icon ---- */
+function band(a1,b1,a2,b2,x0,x1){const Y=(a,b,x)=>{const t=x/1600;return a+2*t*(1-t)*(b-a)};return `M${x0} ${Y(a1,b1,x0).toFixed(1)}L${x1} ${Y(a1,b1,x1).toFixed(1)}L${x1} ${Y(a2,b2,x1).toFixed(1)}L${x0} ${Y(a2,b2,x0).toFixed(1)}Z`}
+function tier(a1,b1,a2,b2,cols,w,off){let s="";for(let x=-off,k=0;x<1600;x+=w,k++){const x0=Math.max(0,x+5),x1=Math.min(1600,x+w-5);if(x1<=x0)continue;
+  s+=`<path d="${band(a1,b1,a2,b2,x0,x1)}" fill="${cols[k%cols.length]}"/><path d="${band(a1,b1,a1+6,b1+6,x0,x1)}" fill="#fff" opacity=".35"/>`}return s}
+function stadiumInside(){const ph=innerWidth<760,S=SBQ,I="assets/sb-"+(window.SBI||"logo")+".png";let s=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}<radialGradient id="f2fl"><stop offset="0" stop-color="#FFF3D0" stop-opacity=".9"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="900" fill="url(#f2s)"/>`;
+ /* roof canopy with light rigs */
+ s+=`<path d="M0 300Q800 230 1600 300V350Q800 280 0 350Z" fill="#B7C9D4"/><path d="M0 350Q800 280 1600 350V362Q800 292 0 362Z" fill="#8FA6B4"/>`;
+ [130,330,1270,1470].forEach(x=>{const t=x/1600,y=350+2*t*(1-t)*(280-350)+8;s+=`<rect x="${x-34}" y="${y}" width="68" height="14" rx="3" fill="#6E8794"/>`+[0,1,2,3].map(k=>`<circle cx="${x-24+k*16}" cy="${y+7}" r="4" fill="#FFF6DA"/>`).join("")+`<circle cx="${x}" cy="${y+8}" r="46" fill="url(#f2fl)" opacity=".7"/>`});
+ /* back wall behind the upper tier */
+ s+=`<path d="${band(362,292,450,382,0,1600)}" fill="#D9E4EA"/>`;
+ /* upper tier */
+ s+=`<path d="${band(436,368,524,456,0,1600)}" fill="#EEF3F6"/>`+tier(440,372,522,454,["#A9D2EE","#8FC9B8","#A9D2EE","#F4D29A"],150,40);
+ /* suites ring */
+ s+=`<path d="${band(522,454,556,488,0,1600)}" fill="#F7F4EE"/>`;for(let x=20;x<1600;x+=60){const t=(x+20)/1600,y=530+2*t*(1-t)*(462-530);s+=`<rect x="${x}" y="${y}" width="40" height="16" rx="2" fill="#41608A" opacity=".55"/><rect x="${x+3}" y="${y+3}" width="34" height="5" rx="1" fill="#FFE2A8" opacity=".7"/>`}
+ /* lower tier */
+ s+=tier(558,490,668,644,["#F2B3A6","#A9D2EE","#8FC9B8","#A9D2EE"],170,90);
+ /* tunnel */
+ s+=`<path d="M760 668V626a40 40 0 0 1 80 0V668Z" fill="#2E4A55"/><path d="M748 668V624a52 52 0 0 1 104 0V668" fill="none" stroke="#F7F4EE" stroke-width="8"/>`;
+ /* pitch-side boards */
+ s+=`<rect x="0" y="660" width="1600" height="26" fill="#0F3038"/>`;[["#5FB8A0",0],["#F2A93B",260],["#FF6D5A",520],["#5FB8EE",1060],["#F2A93B",1320]].forEach(([c,x])=>s+=`<rect x="${x+8}" y="664" width="${260-16}" height="18" rx="2" fill="${c}" opacity=".85"/>`);
+ s+=`<rect x="790" y="664" width="${1060-790-8}" height="18" rx="2" fill="#E7F4F1" opacity=".9"/>`;
+ /* the hanging screen */
+ if(!ph)s+=`<line x1="${S.x+S.w*.2}" y1="${S.y}" x2="${S.x+S.w*.2}" y2="270" stroke="#6E8794" stroke-width="3"/><line x1="${S.x+S.w*.8}" y1="${S.y}" x2="${S.x+S.w*.8}" y2="270" stroke="#6E8794" stroke-width="3"/>`+scr(S);
+ /* pitch with the icon painted on centerfield */
+ for(let k=0;k<5;k++)s+=`<rect x="0" y="${686+k*28}" width="1600" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
+ s+=`<g opacity=".55"><image href="${I}" x="-62" y="-62" width="124" height="124" transform="translate(800 760) scale(1 .3)"/></g>`;
+ s+=`<rect x="0" y="686" width="1600" height="4" fill="#F6F9F7"/><path d="M800 690V${GB.walk-6}" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="760" rx="120" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/>`;
+ [[170,1],[1430,-1]].forEach(([x,d])=>s+=`<rect x="${x-4}" y="702" width="7" height="100" fill="#fff"/><rect x="${x+d*60-3}" y="720" width="6" height="82" fill="#fff"/><path d="M${x} 702L${x+d*60} 720" stroke="#fff" stroke-width="6"/>`);
+ return {svg:s+sbWalk(),ty:600,fx:800}}
+if(window.SBV==="r")AREAS_FS[2]=()=>stadiumInside();
+document.addEventListener("DOMContentLoaded",()=>{if(!window.SBI)return;const i=document.querySelectorAll(".mapt i")[3];if(!i)return;const sv=i.querySelector("svg");if(sv)sv.innerHTML=`<image href="assets/sb-${window.SBI}.png" x="1" y="1" width="46" height="46"/>`});
+
+/* ---- r2: a stadium that makes sense: one far stand (upper tier, suites, lower tier) under a roof, the screen standing on the roof,
+   corner stands angling toward us, floodlights on the roof ends, a players' tunnel, pitch boards ---- */
+function rows(x,y,w,h,c,step=9){let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`;for(let yy=y+step;yy<y+h;yy+=step*2)s+=`<rect x="${x}" y="${yy}" width="${w}" height="${step}" fill="#0A2833" opacity=".05"/>`;return s}
+function stadiumInside2(){const ph=innerWidth<760,S=SBQ,I="assets/sb-"+(window.SBI||"logo")+".png";
+ const R0=522,U0=544,U1=598,M1=616,L1=662;/* roof top, upper tier, suites, lower tier */
+ let s=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}<radialGradient id="f2fl"><stop offset="0" stop-color="#FFF3D0" stop-opacity=".9"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="900" fill="url(#f2s)"/>`+FX.soft(170,300,.6)+FX.soft(1440,250,.55);
+ /* floodlight masts on the roof ends */
+ [150,1450].forEach(x=>{s+=`<rect x="${x-5}" y="400" width="10" height="${R0-400}" fill="#93A3AA"/><rect x="${x-34}" y="372" width="68" height="34" rx="4" fill="#7C8F99"/>`+[0,1,2].map(r=>[0,1,2,3].map(c=>`<circle cx="${x-24+c*16}" cy="${380+r*9}" r="3.6" fill="#FFF6DA"/>`).join("")).join("")});
+ /* far stand */
+ s+=`<rect x="0" y="${R0}" width="1600" height="${U0-R0}" fill="#9FB4C2"/><rect x="0" y="${R0}" width="1600" height="5" fill="#C3D3DE"/><rect x="0" y="${U0-6}" width="1600" height="6" fill="#7E95A3"/>`;
+ s+=rows(0,U0,1600,U1-U0,"#A9D2EE");
+ s+=`<rect x="0" y="${U1}" width="1600" height="${M1-U1}" fill="#F3EFE7"/>`;for(let x=30;x<1600;x+=70)s+=`<rect x="${x}" y="${U1+4}" width="46" height="${M1-U1-8}" rx="2" fill="#41608A" opacity=".5"/>`;
+ s+=rows(0,M1,1600,L1-M1,"#8FC9B8");
+ for(let x=100;x<1600;x+=200)s+=`<rect x="${x-4}" y="${U0}" width="8" height="${U1-U0}" fill="#EEF3F6"/><rect x="${x-4}" y="${M1}" width="8" height="${L1-M1}" fill="#EEF3F6"/>`;
+ /* players' tunnel */
+ s+=`<rect x="1000" y="${M1+6}" width="70" height="${L1-M1-6}" fill="#2E4A55"/><rect x="994" y="${M1}" width="82" height="8" rx="2" fill="#F3EFE7"/>`;
+ /* corner stands angling toward us */
+ [[0,1],[1600,-1]].forEach(([x,d])=>{const e=x+d*170;
+  s+=`<path d="M${x} ${R0-60}L${e} ${R0}V${U0}L${x} ${U0-40}Z" fill="#8AA2B1"/>`;
+  s+=`<path d="M${x} ${U0-40}L${e} ${U0}V${U1}L${x} ${U1+10}Z" fill="#9CC6E2"/><path d="M${x} ${U1+10}L${e} ${U1}V${M1}L${x} ${M1+24}Z" fill="#E9E4DA"/><path d="M${x} ${M1+24}L${e} ${M1}V${L1}L${x} ${L1+40}Z" fill="#82BCAB"/>`;
+  s+=`<path d="M${e} ${R0}V${L1}" stroke="#EEF3F6" stroke-width="6"/>`});
+ /* pitch boards */
+ s+=`<rect x="0" y="${L1}" width="1600" height="24" fill="#0F3038"/>`;[["#5FB8A0",0],["#F2A93B",260],["#FF6D5A",520],["#E7F4F1",790],["#5FB8EE",1060],["#F2A93B",1320]].forEach(([c,x],i)=>s+=`<rect x="${x+8}" y="${L1+4}" width="${(i===3?270:260)-16}" height="16" rx="2" fill="${c}" opacity=".85"/>`);
+ /* the screen stands on the far stand's roof */
+ if(!ph)s+=`<rect x="${S.x+S.w/2-150}" y="${S.y+S.h}" width="300" height="${R0-S.y-S.h}" fill="#41608A"/><rect x="${S.x+S.w*.3-8}" y="${S.y+S.h}" width="16" height="${R0-S.y-S.h}" fill="#5E7180"/><rect x="${S.x+S.w*.7-8}" y="${S.y+S.h}" width="16" height="${R0-S.y-S.h}" fill="#5E7180"/>`+scr(S);
+ /* pitch with the icon painted on centerfield */
+ for(let k=0;k<5;k++)s+=`<rect x="0" y="${686+k*28}" width="1600" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
+ s+=`<g opacity=".55"><image href="${I}" x="-62" y="-62" width="124" height="124" transform="translate(800 760) scale(1 .3)"/></g>`;
+ s+=`<rect x="0" y="686" width="1600" height="4" fill="#F6F9F7"/><path d="M800 690V${GB.walk-6}" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="760" rx="120" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/>`;
+ [[170,1],[1430,-1]].forEach(([x,d])=>s+=`<rect x="${x-4}" y="702" width="7" height="100" fill="#fff"/><rect x="${x+d*60-3}" y="720" width="6" height="82" fill="#fff"/><path d="M${x} 702L${x+d*60} 720" stroke="#fff" stroke-width="6"/>`);
+ return {svg:s+sbWalk(),ty:600,fx:800}}
+if(window.SBV==="r2")AREAS_FS[2]=()=>stadiumInside2();
+
+/* ---- The Sparkball stadium, from the key art (window.SBV: t day, u golden hour, w night match) ----
+   Floating islands and palms over the rim, white rims sweeping down to the dome, the big screen in the dome,
+   banner walls, the crowd, the glowing blue arch, orange chevron boards and the pitch. */
+function sbIsland(x,y,s,P){return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-14 44V150" stroke="${P.streak}" stroke-width="5" opacity=".55" stroke-linecap="round"/><path d="M10 40V120" stroke="${P.streak}" stroke-width="3" opacity=".4" stroke-linecap="round"/>`+
+ `<path d="M-70 0Q-40 10 0 6T70 0L40 40Q0 70 -36 42Z" fill="${P.rock}"/><path d="M-70 0Q-40 10 0 6T70 0L52 22Q0 30 -56 20Z" fill="${P.rock2}"/><path d="M-74 2Q-40 -18 0 -14T74 2Q30 12 0 10T-74 2Z" fill="${P.grass}"/>`+
+ `<path d="M18 -10Q22 -40 14 -62" stroke="${P.trunk}" stroke-width="5" fill="none"/>`+[[-30,-4],[-8,-22],[16,-26],[34,-8]].map(([dx,dy])=>`<path d="M14 -62q${dx/2} ${dy/2-10} ${dx} ${dy}q${-dx/2} ${-dy/2-4} ${-dx} ${-dy}z" fill="${P.leaf}"/>`).join("")+`</g>`}
+function sbPalm(x,b,h,P){return `<path d="M${x} ${b}Q${x+6} ${b-h/2} ${x-4} ${b-h}" stroke="${P.trunk}" stroke-width="6" fill="none"/>`+[[-34,8],[-20,-16],[4,-24],[26,-14],[36,10]].map(([dx,dy])=>`<path d="M${x-4} ${b-h}q${dx/2} ${dy/2-14} ${dx} ${dy}q${-dx/2} ${-dy/2-5} ${-dx} ${-dy}z" fill="${P.leaf}"/>`).join("")}
+function sparkStadium(v){const ph=innerWidth<760,S=SBQ,b=GB.base,I="assets/sb-"+(window.SBI||"logo")+".png";
+ const P=v==="w"?{sky:["#0A2833","#14404D","#245562"],rock:"#3B3A4A",rock2:"#4A4658",grass:"#2F6B57",leaf:"#2F6B57",trunk:"#5A4A44",streak:"#9DD3EE",rim:"#C9D6DE",rimS:"#8EA3B0",wallL:["#FF6D5A","#B98CD1"],wallR:["#B98CD1","#5FB8EE"],crowd:["#5FB8A0","#FF8FB1","#E7F4F1"],arch:"#4FD1FF",board:"#E36A2E",chev:"#FFC84A",pitch:["#2F7A55","#358560"],dome:"#B7C6CF"}
+  :v==="u"?{sky:["#F7B58C","#FBD2B0","#FDEBD6"],rock:"#B77C5A",rock2:"#CF9670",grass:"#8CC48A",leaf:"#6FA86E",trunk:"#8A5A3B",streak:"#FFFFFF",rim:"#FBF6F0",rimS:"#E3D3C6",wallL:["#FF8A6E","#F2A93B"],wallR:["#E58FB8","#B98CD1"],crowd:["#5FB8A0","#FF8FB1","#FFFFFF"],arch:"#5FC8F2",board:"#EE7A35",chev:"#FFD45E",pitch:["#7CC47A","#88CD85"],dome:"#F1E6DC"}
+  :{sky:["#5FB6EC","#9DD3F4","#DDF0FA"],rock:"#A87652",rock2:"#C18E66",grass:"#7CC47A",leaf:"#4FA35E",trunk:"#8A5A3B",streak:"#FFFFFF",rim:"#FFFFFF",rimS:"#D5DEE4",wallL:["#FF8A6E","#5FB8EE"],wallR:["#E58FB8","#B98CD1"],crowd:["#3FB39A","#FF8FB1","#FFFFFF"],arch:"#46C3F5",board:"#EE7A35",chev:"#FFD45E",pitch:["#62B85F","#6FC46B"],dome:"#E8EEF2"};
+ let s=`<defs>${FX.sky("f2s",...P.sky)}
+  <pattern id="f2cr" width="12" height="11" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.6" fill="${P.crowd[0]}"/><circle cx="9" cy="3" r="2.6" fill="${P.crowd[2]}"/><circle cx="6" cy="8.5" r="2.6" fill="${P.crowd[1]}"/></pattern>
+  <linearGradient id="f2wl" x1="0" x2="1"><stop offset="0" stop-color="${P.wallL[0]}"/><stop offset="1" stop-color="${P.wallL[1]}"/></linearGradient>
+  <linearGradient id="f2wr" x1="0" x2="1"><stop offset="0" stop-color="${P.wallR[0]}"/><stop offset="1" stop-color="${P.wallR[1]}"/></linearGradient>
+  <radialGradient id="f2ag"><stop offset=".6" stop-color="${P.arch}" stop-opacity=".0"/><stop offset=".8" stop-color="${P.arch}" stop-opacity=".35"/><stop offset="1" stop-color="${P.arch}" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1600" height="900" fill="url(#f2s)"/>`;
+ if(v==="w"){let st="",z=5;const R=()=>(z=(z*16807)%2147483647)/2147483647;for(let k=0;k<70;k++)st+=`<circle cx="${(R()*1600).toFixed(0)}" cy="${(30+R()*380).toFixed(0)}" r="${(.8+R()*1.3).toFixed(1)}" fill="#E7F4F1" opacity="${(.25+R()*.45).toFixed(2)}"/>`;s+=`<g class="tw">${st}</g>`}
+ else s+=FX.soft(240,90,.8,.7)+FX.soft(1380,70,.7,.6);
+ /* floating islands, kept to the edges */
+ s+=sbIsland(140,170,.9,P)+sbIsland(1460,120,1.1,P)+sbIsland(1290,330,.55,P)+sbIsland(300,350,.5,P);
+ /* palms along the top rim */
+ [40,95,160,230,1370,1440,1505,1565].forEach((x,i)=>s+=sbPalm(x,420+(i<4?i*14:(7-i)*14),70+((i*13)%3)*12,P));
+ /* upper stands and the white rims sweeping down to the dome */
+ s+=`<path d="M0 430Q300 460 520 560H0Z" fill="url(#f2cr)" opacity="${v==="w"?.55:.8}"/><path d="M1600 430Q1300 460 1080 560H1600Z" fill="url(#f2cr)" opacity="${v==="w"?.55:.8}"/>`;
+ s+=`<path d="M0 470Q260 498 470 600L520 560Q300 452 0 430Z" fill="url(#f2wl)" opacity="${v==="w"?.95:.9}"/><path d="M1600 470Q1340 498 1130 600L1080 560Q1300 452 1600 430Z" fill="url(#f2wr)" opacity="${v==="w"?.95:.9}"/>`;
+ s+=`<path d="M0 416Q300 440 530 556" stroke="${P.rim}" stroke-width="22" fill="none" stroke-linecap="round"/><path d="M1600 416Q1300 440 1070 556" stroke="${P.rim}" stroke-width="22" fill="none" stroke-linecap="round"/>`;
+ s+=`<path d="M0 478Q270 506 480 606" stroke="${P.rim}" stroke-width="14" fill="none"/><path d="M1600 478Q1330 506 1120 606" stroke="${P.rim}" stroke-width="14" fill="none"/>`;
+ /* the dome around the screen, and its banner */
+ s+=`<path d="M${S.x-70} 600V${S.y+120}Q800 ${S.y-120} ${S.x+S.w+70} ${S.y+120}V600Z" fill="${P.dome}"/><path d="M${S.x-70} ${S.y+120}Q800 ${S.y-120} ${S.x+S.w+70} ${S.y+120}" stroke="${P.rimS}" stroke-width="16" fill="none"/>`;
+ s+=`<rect x="${S.x-40}" y="${S.y+S.h+18}" width="${S.w+80}" height="44" rx="8" fill="${v==="w"?"#1B6FA8":"#2E8BD0"}"/><image href="${I}" x="${S.x-26}" y="${S.y+S.h+22}" width="36" height="36"/><image href="${I}" x="${S.x+S.w-10}" y="${S.y+S.h+22}" width="36" height="36"/>`;
+ if(!ph)s+=scr(S,.55);
+ /* lower stands */
+ s+=`<rect x="0" y="600" width="1600" height="84" fill="url(#f2cr)" opacity="${v==="w"?.6:.85}"/><rect x="0" y="596" width="1600" height="8" fill="${P.rim}"/>`;
+ for(let x=120;x<1600;x+=240)s+=`<rect x="${x-5}" y="604" width="10" height="80" fill="${P.rim}" opacity=".9"/>`;
+ /* the blue arch, then the orange chevron boards either side */
+ s+=`<circle cx="800" cy="700" r="190" fill="url(#f2ag)"/><path d="M640 700A160 160 0 0 1 960 700Z" fill="${P.arch}" opacity="${v==="w"?.35:.28}"/><path d="M640 700A160 160 0 0 1 960 700" stroke="${P.arch}" stroke-width="16" fill="none"/><path d="M660 700A140 140 0 0 1 940 700" stroke="#FFFFFF" stroke-width="4" fill="none" opacity=".7"/>`;
+ [[0,630],[970,630]].forEach(([x,w])=>{s+=`<rect x="${x}" y="664" width="${w}" height="30" fill="${P.board}"/>`;for(let k=x+30;k<x+w-20;k+=70)s+=`<path d="M${k} 670l14 9 -14 9h10l14 -9 -14 -9z" fill="${P.chev}"/>`});
+ /* pitch with the logo ball on centerfield */
+ for(let k=0;k<5;k++)s+=`<rect x="0" y="${694+k*28}" width="1600" height="28" fill="${P.pitch[k%2]}"/>`;
+ s+=`<g opacity=".6"><image href="${I}" x="-62" y="-62" width="124" height="124" transform="translate(800 768) scale(1 .3)"/></g>`;
+ s+=`<rect x="0" y="694" width="1600" height="4" fill="#F6F9F7" opacity=".9"/><ellipse cx="800" cy="768" rx="120" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4" opacity=".9"/>`;
+ return {svg:s+sbWalk(v==="w"?"#2A5F4E":"#4E9A55"),ty:600,fx:800}}
+if(window.SBV&&"tuw".includes(window.SBV))AREAS_FS[2]=()=>sparkStadium(window.SBV);
+
+/* ---- Game-day plaza in the Opti style, built around the screen (window.SBV: x panel facade, y banded facade, z main gate) ----
+   A modern stadium in the background (no arches), the screen standing on its roof, the plaza with fans walking in,
+   the stand (no sign), a food cart, trees and lamps. */
+function plazaStadium(v){const ph=innerWidth<760,S=SBQ,b=GB.base,I="assets/sb-"+(window.SBI||"logo")+".png";
+ let s=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}<linearGradient id="f2gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE5F2"/><stop offset="1" stop-color="#B7D3E4"/></linearGradient></defs><rect width="1600" height="900" fill="url(#f2s)"/>`+FX.soft(200,280,.7)+FX.soft(1430,240,.6);
+ const T=548,B=712;/* stadium roofline and base */
+ /* floodlight masts behind the roof */
+ [220,1380].forEach(x=>s+=flood(x,410,T-400,false));
+ if(v==="x"){/* a clean oval: light panels, a gold band, glass doors */
+  s+=`<path d="M150 ${B}V${T+20}Q800 ${T-34} 1450 ${T+20}V${B}Z" fill="#E6EDF1"/>`;
+  for(let x=170;x<1440;x+=64)s+=`<rect x="${x}" y="${T+20}" width="32" height="${B-T-20}" fill="#DCE5EA"/>`;
+  s+=`<path d="M140 ${T+22}Q800 ${T-32} 1460 ${T+22}" stroke="#C3D3DE" stroke-width="18" fill="none" stroke-linecap="round"/><rect x="150" y="${T+66}" width="1300" height="12" fill="#F2A93B" opacity=".7"/>`;
+  [360,600,1000,1240].forEach(x=>s+=`<rect x="${x-44}" y="${B-62}" width="88" height="62" fill="url(#f2gl)"/><rect x="${x-52}" y="${B-70}" width="104" height="10" rx="2" fill="#41608A"/><rect x="${x-1.5}" y="${B-62}" width="3" height="62" fill="#E6EDF1"/>`)}
+ if(v==="y"){/* banded: glass, white and a brand-colored ribbon under a cantilevered roof */
+  s+=`<path d="M140 ${T+6}L1460 ${T+6}L1500 ${T-14}H100Z" fill="#9FB4C2"/>`;
+  s+=`<rect x="160" y="${T+6}" width="1280" height="${B-T-6}" fill="#EEF3F6"/><rect x="160" y="${T+22}" width="1280" height="44" fill="url(#f2gl)"/>`;
+  for(let x=160;x<1440;x+=80)s+=`<rect x="${x}" y="${T+22}" width="3" height="44" fill="#EEF3F6"/>`;
+  s+=`<rect x="160" y="${T+78}" width="1280" height="14" fill="#5FB8A0" opacity=".75"/><rect x="160" y="${T+92}" width="1280" height="6" fill="#F2A93B" opacity=".75"/>`;
+  [300,520,1080,1300].forEach(x=>s+=`<rect x="${x-40}" y="${B-58}" width="80" height="58" fill="url(#f2gl)"/><rect x="${x-1.5}" y="${B-58}" width="3" height="58" fill="#EEF3F6"/>`)}
+ if(v==="z"){/* the main gate: a big framed entrance under the screen, banners either side */
+  s+=`<path d="M150 ${B}V${T+20}Q800 ${T-34} 1450 ${T+20}V${B}Z" fill="#E6EDF1"/><path d="M140 ${T+22}Q800 ${T-32} 1460 ${T+22}" stroke="#C3D3DE" stroke-width="18" fill="none" stroke-linecap="round"/>`;
+  s+=`<rect x="660" y="${T+40}" width="280" height="${B-T-40}" fill="#41608A"/><rect x="680" y="${T+60}" width="240" height="${B-T-60}" fill="url(#f2gl)"/><rect x="798" y="${T+60}" width="4" height="${B-T-60}" fill="#41608A"/><rect x="646" y="${T+30}" width="308" height="16" rx="3" fill="#F2A93B"/>`;
+  [[300,"#5FB8A0"],[460,"#FF6D5A"],[1140,"#5FB8EE"],[1300,"#F2A93B"]].forEach(([x,c])=>s+=`<rect x="${x-22}" y="${T+40}" width="44" height="96" rx="3" fill="${c}" opacity=".8"/><image href="${I}" x="${x-14}" y="${T+56}" width="28" height="28"/>`)}
+ /* the screen stands on the roof */
+ if(!ph)s+=`<rect x="${S.x+S.w*.28-8}" y="${S.y+S.h}" width="16" height="${T-S.y-S.h+10}" fill="#7C8F99"/><rect x="${S.x+S.w*.72-8}" y="${S.y+S.h}" width="16" height="${T-S.y-S.h+10}" fill="#7C8F99"/>`+scr(S);
+ /* plaza */
+ s+=`<rect x="0" y="${B}" width="1600" height="${GB.walk-B}" fill="#E9E3D6"/>`;for(let k=0;k<8;k++)s+=`<rect x="${k*210+60}" y="${B+16+(k%2)*36}" width="120" height="6" rx="3" fill="#DDD5C4"/>`;
+ /* the stand (no sign) and a food cart */
+ s+=`<rect x="1180" y="${b-96}" width="120" height="96" rx="6" fill="#F4EDE0"/><path d="M1168 ${b-96}h144l-12 -22h-120z" fill="#EFA796"/><rect x="1200" y="${b-76}" width="80" height="34" rx="4" fill="#CFE3EA"/>`;
+ s+=FX.cart(380,b+4,"#E7A595");
+ /* fans heading in */
+ [[560,OG.cl[0],0,1],[600,OG.cl[1],1,1],[760,OG.cl[2],2,-1],[930,OG.cl[3],3,1],[965,OG.cl[4],0,1],[1100,OG.cl[5],1,-1],[1390,OG.cl[0],2,1]].forEach(([x,c,k,f])=>s+=pp(x,b+20,{p:"walk",c,k:OG.skin[k],f,s:.9}));
+ s+=FX.ytree(110,b+8,.58,MT)+FX.ytree(1530,b+8,.55,MT)+lamp2(260,b+28,130)+lamp2(1460,b+28,130);
+ return {svg:s+sbWalk("#D8CFBE"),ty:600,fx:800}}
+if(window.SBV&&"xyz".includes(window.SBV))AREAS_FS[2]=()=>plazaStadium(window.SBV);
+
+/* ---- Back to basics: the original pale stadium on the horizon (window.SBV: A with a field, B with people out front) ---- */
+/* window.SBS: a smaller screen with a thin border ("thin") or none ("none"), same center */
+if(window.SBS){Object.assign(SBQ,{x:500,y:159,w:600,h:338});document.documentElement.dataset.sbs=window.SBS}
+function basicStadium(v){const ph=innerWidth<760,S=SBQ,b=GB.base,I="assets/sb-"+(window.SBI||"logo")+".png",C=window.SBC,K=C==="1"?["#7FC0E8","#A9D6F2","#DDEFF8"]:C==="2"?["#D2EBF8","#E8F5FC","#F5FAF8"]:C==="3"?["#93CBEC","#BCE0F4","#E6F3F9"]:["#D2EBF8","#E8F5FC","#F5FAF8"],P=C==="2"?["#6E8794","#5B7482","#8FA6B4","#5B7482",.95]:C==="3"?["#93A9B7","#8099A8","#B3C4CF","#7C93A1",.85]:["#CBDAE4","#BCCDD9","#E4ECF1","#B7C7D2",.7];
+ let s=`<defs>${FX.sky("f2s",K[0],K[1],K[2])}</defs><rect width="1600" height="900" fill="url(#f2s)"/>`+FX.soft(220,300,.65)+FX.soft(1420,260,.6);
+ /* the screen stands on the stadium's rim */
+ if(!ph)s+=`<rect x="${S.x+S.w*.3-7}" y="${S.y+S.h}" width="14" height="${590-S.y-S.h}" fill="${P[3]}"/><rect x="${S.x+S.w*.7-7}" y="${S.y+S.h}" width="14" height="${590-S.y-S.h}" fill="${P[3]}"/>`;
+ /* stadium, pale and low, as at the start */
+ s+=`<path d="M210 664V610Q800 548 1390 610V664Z" fill="${P[0]}"/><path d="M240 640Q800 584 1360 640V664H240Z" fill="${P[1]}"/>`;
+ {let d="";for(let r=0;r<2;r++)for(let k=0;k<40;k++){const x=280+k*26+(r%2)*12,y=618+r*14-Math.sin((k/39)*Math.PI)*28;d+=`<circle cx="${x}" cy="${y}" r="4" fill="${["#F1B6A8","#F4D79C","#B9D9EE","#FFFFFF"][(k+r)%4]}"/>`}s+=`<g opacity="${P[4]}">${d}</g>`}
+ s+=`<path d="M190 610Q800 540 1410 610" stroke="${P[2]}" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+ [[330,560],[1270,560]].forEach(([x,y])=>s+=`<rect x="${x-2.5}" y="${y}" width="5" height="${606-y}" fill="${P[3]}"/><rect x="${x-18}" y="${y-14}" width="36" height="16" rx="3" fill="${P[2]}"/>`);
+ if(!ph)s+=scr(S);
+ if(v==="A"){/* the field */
+  for(let k=0;k<6;k++)s+=`<rect x="0" y="${664+k*28}" width="1600" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
+  s+=`<g opacity=".75"><rect x="0" y="662" width="1600" height="4" fill="#F6F9F7"/><path d="M800 666V830" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="748" rx="110" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/></g>`;
+  [[170,1],[1430,-1]].forEach(([x,d])=>{s+=`<g opacity=".85"><rect x="${x-4}" y="680" width="7" height="110" fill="#fff"/><rect x="${x+d*66-3}" y="702" width="6" height="88" fill="#fff"/><path d="M${x} 680L${x+d*66} 702" stroke="#fff" stroke-width="6"/></g>`});
+  s+=`<image href="${I}" x="782" y="724" width="36" height="36"/>`;
+  return {svg:s+sbWalk(),ty:600,fx:800}}
+ /* B: a plaza with a few people heading in */
+ s+=`<rect x="0" y="664" width="1600" height="${GB.walk-664}" fill="#E9E3D6"/>`;for(let k=0;k<8;k++)s+=`<rect x="${k*210+60}" y="${690+(k%2)*44}" width="120" height="6" rx="3" fill="#DDD5C4"/>`;
+ [[520,0,0,1],[560,1,1,1],[860,2,2,-1],[1090,3,3,1],[1125,4,0,1]].forEach(([x,c,k,f])=>s+=pp(x,b+20,{p:"walk",c:OG.cl[c],k:OG.skin[k],f,s:.9}));
+ s+=FX.ytree(120,b+8,.58,MT)+FX.ytree(1520,b+8,.55,MT)+lamp2(300,b+28,130)+lamp2(1340,b+28,130);
+ return {svg:s+sbWalk("#D8CFBE"),ty:600,fx:800}}
+if(window.SBV&&"AB".includes(window.SBV))AREAS_FS[2]=()=>basicStadium(window.SBV);
+
+/* ---- Consulting variants (window.CSV: a range, b deck slide, c sell-to-run) ---- */
+document.addEventListener("DOMContentLoaded",()=>{const v=window.CSV;if(!v)return;document.documentElement.dataset.csv=v;const p=document.getElementById("c3");if(!p)return;
+ const kick=p.querySelector(".kick"),lead=p.querySelector(".lead"),r=p.querySelector(".r");
+ kick.textContent="2012–2022 · Corporate Consulting, Solutioning, and Sales";
+ const LOGOS=n=>`<div class="lgs">${Array.from({length:n},()=>'<span><i></i>Client logo</span>').join("")}</div>`;
+ if(v==="a"){/* the range: four hats, one line each, then the logo row */
+  lead.textContent="Ten years on the Microsoft stack, from building it to selling it.";
+  r.innerHTML=`<ol class="rng">
+   <li><b>Consultant</b><span>Built and ran Azure for enterprise teams.</span></li>
+   <li><b>Solution architect</b><span>Designed the platforms and owned how they fit together.</span></li>
+   <li><b>Transformation lead</b><span>Led cloud transformation programs end to end.</span></li>
+   <li><b>Sales director</b><span>Shaped the offers and closed the work.</span></li></ol>
+   <p class="lgh">Trusted by</p>${LOGOS(6)}`}
+ if(v==="b"){/* a deck slide: four capabilities in a grid, logo footer */
+  lead.textContent="I sat on both sides of the table: the person designing the system and the person selling it.";
+  r.innerHTML=`<div class="dk"><div class="dkh"><span>Capabilities</span><span>2012–2022</span></div><div class="dkg">
+   <div><b>Microsoft ecosystem</b><span>Azure and the wider Microsoft cloud</span></div>
+   <div><b>Transformation</b><span>Cloud transformation programs, start to finish</span></div>
+   <div><b>Solution architecture</b><span>Enterprise designs that held up in production</span></div>
+   <div><b>Sales leadership</b><span>Offerings, pursuits and the deals behind them</span></div></div>
+   <div class="dkf"><span>Selected clients</span>${LOGOS(5)}</div></div>`}
+ if(v==="c"){/* the whole lifecycle: sell, design, build, run */
+  lead.textContent="Most people own one stage of a deal. I worked every one of them.";
+  r.innerHTML=`<div class="lc">
+   <div><em>01</em><b>Sell</b><span>Sales director</span></div><i></i>
+   <div><em>02</em><b>Design</b><span>Solution architect</span></div><i></i>
+   <div><em>03</em><b>Build</b><span>Transformation lead</span></div><i></i>
+   <div><em>04</em><b>Run</b><span>Managed services</span></div></div>
+   <p class="lcn">All of it on Azure and the wider Microsoft cloud.</p>${LOGOS(6)}`}
+ if("abc".includes(v))r.insertAdjacentHTML("beforeend",'<p class="fine">Client logos are placeholders.</p>');
+});
+
+/* ---- Consulting, process versions (window.CSV: d staircase, e timeline, f one deal) ---- */
+document.addEventListener("DOMContentLoaded",()=>{const v=window.CSV;if(!"def".includes(v||"x"))return;const p=document.getElementById("c3");if(!p)return;
+ const lead=p.querySelector(".lead"),r=p.querySelector(".r");
+ const STG=["Sales","Presales","Solutioning","Delivery","Run"];
+ /* title, first stage col (1-based), last stage col, when */
+ const T=[["Consultant",4,4,"2012"],["Senior Consultant",3,4,""],["Manager, Innovation & Offerings",2,4,"–2021"],["Solutions Director, Managed Services",1,5,"2021–2022"]];
+ const LOGOS=n=>`<div class="lgs">${Array.from({length:n},()=>'<span><i></i>Client logo</span>').join("")}</div>`;
+ if(v==="d"){/* staircase: each title spans the stages it covered; the stairs climb toward the client */
+  lead.textContent="I started by building the work, then kept moving closer to the client until I owned the whole deal.";
+  r.innerHTML=`<div class="stc"><div class="sth">${STG.map(s=>`<span>${s}</span>`).join("")}</div>`+
+   T.map(([t,a,b,w],i)=>`<div class="str"><b style="grid-column:${a}/${b+1};--k:${i}">${t}${w?`<em>${w}</em>`:""}</b></div>`).join("")+`</div>${LOGOS(6)}`}
+ if(v==="e"){/* a timeline; under each title, the stages it covered light up */
+  lead.textContent="Ten years, one direction: from building the work to owning the whole deal.";
+  r.innerHTML=`<div class="tml">`+T.map(([t,a,b,w],i)=>`<div class="tst"><i></i><small>${w||"&nbsp;"}</small><b>${t}</b><ul>${STG.map((s,j)=>`<li class="${j+1>=a&&j+1<=b?"on":""}">${s}</li>`).join("")}</ul></div>`).join("")+`</div>${LOGOS(6)}`}
+ if(v==="f"){/* one deal, start to finish, and the title where I first owned each stage */
+  lead.textContent="Every stage of a deal, and the job where I first owned it.";
+  const D=[["Sales","Owned the relationship and closed the work.","Solutions Director"],["Presales","Scoped the problem and shaped the offer.","Manager, Innovation & Offerings"],["Solutioning","Designed the architecture on Azure.","Senior Consultant"],["Delivery","Built it with the team and shipped it.","Consultant"],["Run","Kept it running and improving after launch.","Solutions Director, Managed Services"]];
+  r.innerHTML=`<ol class="dl">`+D.map(([s,l,t],i)=>`<li><em>${String(i+1).padStart(2,"0")}</em><div><b>${s}</b><span>${l}</span></div><small>${t}</small></li>`).join("")+`</ol>${LOGOS(6)}`}
+ r.insertAdjacentHTML("beforeend",'<p class="fine">Stage mapping is a draft. Client logos are placeholders.</p>');
+});
+
+const END=ENDS.contact;const START=ABOUTS.sc_sign;const EX=START?.4:0;
 const ZONES={sky:i=>i===4?END.sky:SETS.playful.sky(i),far:(i,U)=>i===4?END.far(U):SETS.playful.far(i,U),near:(i,U)=>i===4?END.near(U):SETS.playful.near(i,U)+(i===3?K.end(U,END.sign):"")};
 </script>
 <script>
@@ -790,10 +1817,10 @@ function build(){
     if(still)document.querySelectorAll("#start animateTransform").forEach(a=>a.remove())}
   fit();last=-9;shown=-9;lastX=null;drawn=null;frame();
 }
-function fit(){panes.forEach(p=>{const w=p.querySelector(".wrap");w.style.transform="";const cs=getComputedStyle(p);const av=p.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);const s=Math.min(1,av/w.offsetHeight);if(s<1)w.style.transform=`scale(${s.toFixed(3)})`})}
-function showPanes(a){panes.forEach((p,j)=>{p.classList.toggle("on",j-1===a);p.classList.toggle("past",j-1<a);p.inert=j-1!==a});if(TINT)stage.style.setProperty("--bg",TINT[a+1]);document.body.dataset.at=a}
-let finT0=null;function finTick(){if(finT0===null)return;frame();if(performance.now()-finT0<2100)requestAnimationFrame(finTick)}
-let last=-9,shown=-9,lastX=null,busy=false,u=0,pw=0,drawn=null,AW=0,jump=false;
+function fit(){panes.forEach(p=>{if(!p.classList.contains("on")||p.classList.contains("hero"))return;const w=p.querySelector(".wrap");w.style.transform="";const cs=getComputedStyle(p);const av=p.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);const s=Math.min(1,av/w.offsetHeight);if(s<1)w.style.transform=`scale(${s.toFixed(3)})`})}
+function showPanes(a){panes.forEach((p,j)=>{p.classList.toggle("on",j-1===a);p.classList.toggle("past",j-1<a);p.inert=j-1!==a});fit();if(TINT)stage.style.setProperty("--bg",TINT[a+1]);document.body.dataset.at=a}
+let finT0=null,AF=null,AFd=null,AFw=0,AFh=0;function finTick(){if(finT0===null)return;frame();if(performance.now()-finT0<2100)requestAnimationFrame(finTick)}
+let last=-9,shown=-9,lastX=null,busy=false,u=0,pw=0,drawn=null,AW=0,jump=false,LOCK=null;["wheel","touchmove"].forEach(ev=>addEventListener(ev,e=>{if(LOCK!==null)e.preventDefault()},{passive:false}));
 /* each area is wider than the screen; the camera pans through it */
 function drawArea(sa){drawn=sa;AW=Math.round(W*(small?1.8:1.35));const UA=AW*200/H,FW=Math.round(W+(AW-W)*.5),UF=FW*200/H,z=Math.max(0,sa);
   near.style.left="0px";near.style.width=AW+"px";near.innerHTML=`<div class="nz" style="left:0;width:${AW}px">${K.wrap(UA,ZONES.near(sa,UA))}</div>`;
@@ -825,7 +1852,7 @@ function wscene(a){if(wsA===a&&wipe.dataset.w==innerWidth)return;wsA=a;wipe.data
 function riderC(){const r=(stage.classList.contains("fin")?$("fw"):stage.classList.contains("strt")?$("sw"):rider).getBoundingClientRect(),s=stage.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height*.4-s.top]}
 function circ(r,[x,y]){return `circle(${r}px at ${x}px ${y}px)`}
 function runWipe(){
-  if(still){shown=last;showPanes(shown);frame();return}
+  if(still){shown=last;showPanes(shown);setTimeout(()=>{LOCK=null},350);frame();return}
   busy=true;card(last);const prevShown=shown;
   const c=riderC(),R=Math.hypot(Math.max(c[0],W-c[0]),Math.max(c[1],innerHeight-c[1]))+20;
   wipe.style.visibility="visible";
@@ -834,14 +1861,14 @@ function runWipe(){
     setTimeout(()=>{
       const c2=riderC(),R2=Math.hypot(Math.max(c2[0],W-c2[0]),Math.max(c2[1],innerHeight-c2[1]))+20;
       wOut(c2,R2).onfinish=()=>{
-        busy=false;wipe.style.visibility="hidden";if(shown!==last)runWipe();
+        busy=false;wipe.style.visibility="hidden";setTimeout(()=>{LOCK=null},350);if(shown!==last)runWipe();
       };
     },560);
   };
 }
 function frame(){
-  {const raw=(scrollY-track.offsetTop)/S;u=cl((raw<1+EX?raw/(1+EX):raw-EX)/6)*6}
-  const a=Math.max(-1,Math.min(4,Math.floor(u-1)));
+  {if(LOCK!==null&&Math.abs(scrollY-LOCK)>1)scrollTo(0,LOCK);const raw=((LOCK!==null?LOCK:scrollY)-track.offsetTop)/S;u=cl((raw<1+EX?raw/(1+EX):raw-EX)/6)*6}
+  let a=Math.max(-1,Math.min(4,Math.floor(u-1)));if(MODE==="G"&&a!==last&&shown!==-9&&!jump){const t=last+Math.sign(a-last),fw=t>last;LOCK=t<0?track.offsetTop:track.offsetTop+(t+(fw?1:2)+EX)*S+(fw?1:-2);scrollTo(0,LOCK);const r2=(LOCK-track.offsetTop)/S;u=cl((r2<1+EX?r2/(1+EX):r2-EX)/6)*6;a=t}
   if(MODE==="G"){
     pw=u-1.5;
     if(a!==last){last=a;gos.forEach(g=>{const j=+g.dataset.go;g.classList.toggle("on",j===a);g.classList.toggle("done",j<a)});if(shown===-9||jump){shown=a;showPanes(a);lastX=null}else if(!busy)runWipe()}
@@ -852,12 +1879,19 @@ function frame(){
     const cam=Math.max(0,Math.min(AW-W,wxw-(W*.4-rw/2)));
     near.style.transform=`translateX(${-cam}px)`;if(farBox.firstChild)farBox.firstChild.style.transform=`translateX(${-cam*.5}px)`;
     rider.style.left=(wxw-cam)+"px";
+    {const fa=!!window.FULL&&sa>=0&&sa<=3;stage.classList.toggle("full",fa);
+     if(fa){const H0=innerHeight,vis=900*W/H0;if(AFd!==sa||AFw!==W||AFh!==H0){AFd=sa;AFw=W;AFh=H0;AF=AREAS_FS[sa]();AF.vx=vis<1600?Math.max(0,Math.min(1600-vis,(AF.fx||800)-vis/2)):0;const vb=vis<1600?`${AF.vx} 0 ${vis} 900`:"0 0 1600 900";
+       $("areasvg").innerHTML=`<svg viewBox="${vb}" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">${AF.svg}<g id="aw"><svg viewBox="0 0 110 100" overflow="visible" width="178" height="162">${WALK_SVG}</svg></g></svg>`;legs=[...document.querySelectorAll(".lg")];
+       const sc=Math.max(W/1600,H0/900);$("panes").style.bottom=Math.max(0,(900-AF.ty+10)*sc)+"px";fit()}
+       const vl=vis<1600?AF.vx:0,vr=vl+Math.min(vis,1600),ax=vl+10+f*(vr-vl+20),bk=rider.classList.contains("back");
+       $("aw").setAttribute("transform",`translate(${ax} ${GB.gy-162})`+(bk?" translate(178 0) scale(-1 1)":""))}
+     else if(AFd!==null){AFd=null;$("panes").style.bottom="";fit()}}
     const fin=sa===4&&!!END.fin;stage.classList.toggle("fin",fin);if(fin){if(finT0===null){finT0=performance.now();if(!still)requestAnimationFrame(finTick)}}else finT0=null;const FP=still||finT0===null?1:Math.min(1,(performance.now()-finT0)/2000);
     if(fin&&FIN){const x0=Math.max(FIN.vx,0)-FIN.wk,p=sm(Math.min(1,FP/.6)),vx=x0+p*(FIN.x1-x0),k=FIN.wk,bk=rider.classList.contains("back");
       $("fw").setAttribute("transform",`translate(${vx} ${FIN.gy-k*100/110})`+(bk?` translate(${k} 0) scale(-1 1)`:""));$("fw").firstElementChild.setAttribute("width",k);$("fw").firstElementChild.setAttribute("height",k*100/110);$("fin").classList.toggle("rest",FP>.62);if(!still){const g=FP<.6?Math.sin(performance.now()/80)*24:0;$("fw").querySelectorAll(".lg").forEach((l,i)=>{const [ang,cx,cy]=[[g,24,60],[-g,34,60],[-g,69,82],[g,91,82]][i%4];l.setAttribute("transform",`rotate(${ang} ${cx} ${cy})`)})}}
     const stt=sa===-1&&!!SV;stage.classList.toggle("strt",stt);
-    if(stt){$("start").dataset.p=f<.3?"a":f<.46?"b":"c";const vis=900*W/innerHeight,right=(vis<1600?SV.vx+vis:800+vis/2)+10,p2=cl((f-.48)/.52),vx=SV.xr+p2*(right-SV.xr),k=SV.wk,bk=rider.classList.contains("back");
-      $("sw").setAttribute("transform",`translate(${vx} ${SV.gy-k*100/110})`+(bk?` translate(${k} 0) scale(-1 1)`:""));$("sw").firstElementChild.setAttribute("width",k);$("sw").firstElementChild.setAttribute("height",k*100/110);$("panes").style.opacity=1-sm((f-(SV.fd!=null?SV.fd:.2))/.1);if(SV.pc&&W>=760){const e=sm(cl((f-.05)/.2)),k0=SV.pc.k,k=k0+(1-k0)*e,nh=nav.getBoundingClientRect().bottom,H0=innerHeight,x0=W-W*k0-W*SV.pc.m,y0=nh+(H0-nh-H0*k0)/2;$("start").style.transform=`translate(${x0*(1-e)}px,${y0*(1-e)}px) scale(${k})`;$("start").style.borderRadius=(26*(1-e)/k)+"px";$("start").style.boxShadow=e<1?`0 ${30*(1-e)}px ${60*(1-e)}px rgba(10,40,51,${.18*(1-e)})`:""}}else{$("panes").style.opacity="";$("start").style.transform="";$("start").style.borderRadius="";$("start").style.boxShadow=""}
+    if(stt){$("start").dataset.p=f<.18?"a":f<.34?"b":"c";const vis=900*W/innerHeight,right=(vis<1600?SV.vx+vis:800+vis/2)+10,p2=cl((f-.36)/.64),vx=SV.xr+p2*(right-SV.xr),k=SV.wk,bk=rider.classList.contains("back");
+      $("sw").setAttribute("transform",`translate(${vx} ${SV.gy-k*100/110})`+(bk?` translate(${k} 0) scale(-1 1)`:""));$("sw").firstElementChild.setAttribute("width",k);$("sw").firstElementChild.setAttribute("height",k*100/110);$("panes").style.opacity=1-sm((f-(SV.fd!=null?SV.fd:.08))/.1);if(SV.pc&&W>=760){const e=sm(cl((f-.05)/.2)),k0=SV.pc.k,k=k0+(1-k0)*e,nh=nav.getBoundingClientRect().bottom,H0=innerHeight,x0=W-W*k0-W*SV.pc.m,y0=nh+(H0-nh-H0*k0)/2;$("start").style.transform=`translate(${x0*(1-e)}px,${y0*(1-e)}px) scale(${k})`;$("start").style.borderRadius=(26*(1-e)/k)+"px";$("start").style.boxShadow=e<1?`0 ${30*(1-e)}px ${60*(1-e)}px rgba(10,40,51,${.18*(1-e)})`:""}}else{$("panes").style.opacity="";$("start").style.transform="";$("start").style.borderRadius="";$("start").style.boxShadow=""}
     if(lastX!==null&&Math.abs(wxw-lastX)>.5)rider.classList.toggle("back",wxw<lastX);
     if(!still&&lastX!==null){const mv=Math.min(1,Math.abs(wxw-lastX)/2);const g=Math.sin(wxw/14)*24*mv;legs.forEach((l,i)=>{const [ang,cx,cy]=[[g,24,60],[-g,34,60],[-g,69,82],[g,91,82]][i%4];l.setAttribute("transform",`rotate(${ang} ${cx} ${cy})`)})}
     lastX=wxw;
@@ -872,14 +1906,14 @@ function frame(){
     if(!still&&lastX!==null){const mv=Math.min(1,Math.abs(x-lastX)/3);const g=Math.sin(x/18)*24*mv;legs.forEach((l,i)=>{const [ang,cx,cy]=[[g,24,60],[-g,34,60],[-g,69,82],[g,91,82]][i%4];l.setAttribute("transform",`rotate(${ang} ${cx} ${cy})`)})}
     lastX=x;
   }
-  if(TP.length===6){const q=Math.max(.5,Math.min(5.5,u))-.5,k=Math.min(4,Math.floor(q)),x=TP[k]+(TP[k+1]-TP[k])*(q-k);$("dot").style.left=x+"px";$("tf").style.left=TP[0]+"px";$("tf").style.width=(x-TP[0])+"px"}
+  if(TP.length===6){const q=MODE==="G"&&shown>-9?shown+1:Math.max(.5,Math.min(5.5,u))-.5,k=Math.min(4,Math.floor(q)),x=TP[k]+(TP[k+1]-TP[k])*(q-k);$("dot").style.left=x+"px";$("tf").style.left=TP[0]+"px";$("tf").style.width=(x-TP[0])+"px"}
 }
-gos.forEach(g=>g.addEventListener("click",e=>{e.preventDefault();const j=+g.dataset.go;const top=track.offsetTop+(j<0?0:(j+1.5+EX)*S);if(MODE==="G"){jump=true;scrollTo({top,behavior:"instant"})}else scrollTo({top,behavior:still?"auto":"smooth"})}));
+gos.forEach(g=>g.addEventListener("click",e=>{e.preventDefault();const j=+g.dataset.go;const top=track.offsetTop+(j<0?0:(j+1+EX)*S+1);if(MODE==="G"){jump=true;LOCK=null;scrollTo({top,behavior:"instant"})}else scrollTo({top,behavior:still?"auto":"smooth"})}));
 let tick=false;
 addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(()=>{frame();tick=false})}},{passive:true});
 let rz;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(build,120)});
 build();document.fonts&&document.fonts.ready.then(()=>{fit();measure();frame()});
-document.querySelectorAll(".mail").forEach(m=>m.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("chandler@liveopti.com");m.lastElementChild.textContent="Copied"}catch{m.lastElementChild.textContent="Select to copy"}}));
+document.querySelectorAll(".mail").forEach(m=>m.addEventListener("click",async()=>{let ok=true;try{await navigator.clipboard.writeText("chandler@liveopti.com")}catch{ok=false}const t=m.querySelector(".tip");if(t){t.textContent=ok?"Copied":"chandler@liveopti.com";m.classList.add("tp");clearTimeout(m._t);m._t=setTimeout(()=>m.classList.remove("tp"),1800)}else if(m.lastElementChild)m.lastElementChild.textContent=ok?"Copied":"Select to copy"}));
 }
 </script>
 </body>
