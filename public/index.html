@@ -3,8 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandler, Consulting plaza 1: campus</title>
-
+<title>Chandler, Consulting campus light 1: lunch hour</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
@@ -1303,6 +1302,41 @@ const S={
  s+=FX.mlamp(470,b+30)+FX.mlamp(1130,b+30)+people(b);
  return {svg:s,ty:440,fx:800}}};
 if(S[V])AREAS_FS[3]=S[V];})();
+window.CXL="1";
+/* light flavor on the campus plaza. window.CXL = "1" lunch hour, "2" warm windows, "3" small occasion */
+(function(){if(typeof AREAS_FS==="undefined")return;const base=AREAS_FS[3],V=window.CXL,G=652;
+const P=(x,b,o)=>typeof pp==="function"?pp(x,b,o):"";
+const X={
+"1":b=>{let s="";
+ /* thin string of warm bulbs between the lamps */
+ s+=`<path d="M470 ${b-100}Q800 ${b-60} 1130 ${b-100}" stroke="#7C8F99" stroke-width="1.2" fill="none" opacity=".6"/>`;
+ for(let i=1;i<16;i++){const t=i/16,x=470+660*t,y=(1-t)*(1-t)*(b-100)+2*(1-t)*t*(b-60)+t*t*(b-100);s+=`<circle cx="${x.toFixed(1)}" cy="${(y+4).toFixed(1)}" r="3" fill="${i%2?"#FFC84A":"#F2A93B"}" opacity=".85"/>`}
+ /* two friends on a small blanket, off to the left */
+ s+=`<path d="M290 ${b+30}L420 ${b+30}L402 ${b+12}L306 ${b+12}Z" fill="#FF6D5A" opacity=".85"/>`;
+ s+=P(330,b+20,{p:"sit",c:"#5FB8A0",k:"#C98F6B",s:.8})+P(376,b+20,{p:"read",c:"#FFC84A",k:"#F1D1B5",f:-1,s:.8});
+ return s},
+"2":b=>{let s="";const L=330,T=470,cell=(c,r)=>[L+c*47,T+r*36];
+ /* a few windows glowing warm */
+ [[2,1],[5,1],[6,1],[11,2],[14,0],[16,3]].forEach(([c,r])=>{const [x,y]=cell(c,r);s+=`<rect x="${x+3}" y="${y+3}" width="41" height="30" fill="#FFC84A" opacity=".22"/>`});
+ /* someone at a whiteboard, someone at a laptop */
+ {const [x,y]=cell(5,1);s+=`<rect x="${x+8}" y="${y+7}" width="34" height="18" rx="1" fill="#FBFDFE" opacity=".8"/><path d="M${x+12} ${y+21}l8 -4l7 2l9 -8" stroke="#F2A93B" stroke-width="2" fill="none" stroke-linecap="round"/>`+P(x+58,y+35,{p:"stand",c:"#41608A",k:"#8A5A3B",s:.3,f:-1})}
+ {const [x,y]=cell(11,2);s+=`<rect x="${x+20}" y="${y+24}" width="18" height="2" fill="#5E7180"/><rect x="${x+22}" y="${y+15}" width="13" height="9" rx="1" fill="#41608A"/>`+P(x+12,y+35,{p:"stand",c:"#5FB8A0",k:"#C98F6B",s:.3})}
+ /* plants on three sills */
+ [[3,0],[13,1],[17,2]].forEach(([c,r])=>{const [x,y]=cell(c,r);s+=`<rect x="${x+18}" y="${y+28}" width="10" height="7" rx="2" fill="#C98F6B"/><circle cx="${x+21}" cy="${y+24}" r="5" fill="#5FB8A0"/><circle cx="${x+26}" cy="${y+23}" r="4" fill="#8DBBA2"/>`});
+ /* one gold sunshade on the roof */
+ s+=`<rect x="1150" y="452" width="2" height="12" fill="#7C8F99"/><path d="M1134 454q17 -10 34 0z" fill="#F2A93B"/>`;
+ return s},
+"3":b=>{let s="";
+ /* one light strand of pennants under the roofline */
+ const x1=360,x2=1240,y=482,sag=8,n=26;s+=`<path d="M${x1} ${y}Q800 ${y+sag*2} ${x2} ${y}" stroke="#7C8F99" stroke-width="1.2" fill="none" opacity=".6"/>`;
+ for(let i=1;i<n;i++){const t=i/n,x=x1+(x2-x1)*t,yy=y+2*sag*2*t*(1-t)*.5;s+=`<path d="M${(x-5).toFixed(1)} ${yy.toFixed(1)}h10l-5 9z" fill="${["#F2A93B","#FF6D5A","#5FB8A0"][i%3]}" opacity=".8"/>`}
+ /* a few balloons tied by the door */
+ [[700,0],[900,1]].forEach(([x,k])=>{const c=k?["#5FB8A0","#F2A93B","#FF6D5A"]:["#FF6D5A","#FFC84A","#5FB8A0"];
+  [[-8,-62],[6,-70],[0,-54]].forEach(([dx,dy],i)=>s+=`<path d="M${x} ${G-8}Q${x+dx/2} ${G-30} ${x+dx} ${G+dy+9}" stroke="#93A3AA" stroke-width="1" fill="none"/><ellipse cx="${x+dx}" cy="${G+dy}" rx="8" ry="9.5" fill="${c[i]}"/>`)});
+ return s}};
+if(X[V])AREAS_FS[3]=()=>{const r=base();r.svg+=X[V](GB.base);return r};})();
+
+
 
 
 
