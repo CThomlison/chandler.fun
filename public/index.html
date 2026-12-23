@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandler, Consulting 1f: client emblems</title>
+<title>Chandler, stop labels: year and role</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -1201,6 +1201,70 @@ const AREAS_FS=[
   s+=FX.planter(300,b-2)+FX.planter(1320,b-2)+FX.mbench(470,b+24)+FX.mlamp(700,b+30)+FX.mlamp(1140,b+30)+FX.cart(880,b+16);
   return {svg:s,ty:440,fx:800}}
 ];
+window.CXS="c";
+/* downtown alts for the Consulting stop: window.CXS = "a" skyline, "b" office plaza, "c" street corner */
+(function(){if(typeof AREAS_FS==="undefined")return;const V=window.CXS;const G=652;
+const win=(x,t,w,h,o={})=>{let s="";const cw=o.cw||14,ch=o.ch||10,gx=o.gx||8,gy=o.gy||12,lit=o.lit||0;let k=0;
+ for(let yy=t+(o.pt||16);yy+ch<=t+h-(o.pb||10);yy+=ch+gy)for(let xx=x+(o.px||10);xx+cw<=x+w-(o.px||10)+.1;xx+=cw+gx){k++;const L=lit&&((k*7+Math.floor(yy))%lit===0);s+=`<rect x="${xx}" y="${yy}" width="${cw}" height="${ch}" rx="1.5" fill="${L?"#F6E2B4":(o.wc||"#E2ECF2")}"/>`}return s};
+const tower=(x,t,w,c,o={})=>{let s=`<rect x="${x}" y="${t}" width="${w}" height="${G-t}" fill="${c}"/>`;
+ if(o.crown==="step")s+=`<rect x="${x+w*.18}" y="${t-34}" width="${w*.64}" height="34" fill="${c}"/><rect x="${x+w*.34}" y="${t-60}" width="${w*.32}" height="26" fill="${c}"/>`;
+ if(o.crown==="spire")s+=`<rect x="${x+w*.25}" y="${t-24}" width="${w*.5}" height="24" fill="${c}"/><rect x="${x+w/2-2}" y="${t-90}" width="4" height="66" fill="${c}"/>`;
+ if(o.crown==="slant")s+=`<path d="M${x} ${t}L${x+w} ${t-46}V${t}Z" fill="${c}"/>`;
+ if(o.crown==="pyr")s+=`<path d="M${x} ${t}L${x+w/2} ${t-54}L${x+w} ${t}Z" fill="${c}"/>`;
+ if(o.band)for(let yy=t+o.band;yy<G-20;yy+=o.band)s+=`<rect x="${x}" y="${yy}" width="${w}" height="3" fill="${o.bc||"#D8E4EC"}"/>`;
+ if(o.win!==false)s+=win(x,t,w,G-t,o);return s};
+const base=()=>{let s=`<defs>${FX.sky("f3s","#D8E7F1","#ECF3F8","#F8FAFA")}</defs><rect width="1600" height="900" fill="url(#f3s)"/>`+FX.soft(240,300,.55,.45)+FX.soft(1360,250,.5,.4);return s};
+const ground=()=>{let s=`<rect x="0" y="${G}" width="1600" height="180" fill="#E9E1D2"/>`;for(let x=-30;x<1600;x+=120)s+=`<line x1="${x}" y1="700" x2="${x+40}" y2="${GB.walk}" stroke="#DDD3C0" stroke-width="2"/>`;
+ s+=`<rect x="0" y="${GB.walk}" width="1600" height="34" fill="#F1EBDF"/>`;for(let x=40;x<1600;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#DDD3C0" stroke-width="2"/>`;
+ s+=`<rect x="0" y="${GB.walk+34}" width="1600" height="6" fill="#CFC6B4"/><rect x="0" y="${GB.walk+40}" width="1600" height="40" fill="#9FB0B8"/>`;for(let x=20;x<1600;x+=150)s+=`<rect x="${x}" y="${GB.walk+58}" width="70" height="4" fill="#E9EEF0"/>`;return s};
+const S={
+/* a: layered downtown skyline: pale far towers, a mid row of office towers with window grids, tallest at the edges */
+a:()=>{const b=GB.base;let s=base();
+ [[60,300,90],[170,250,70],[260,330,80],[1250,280,80],[1350,230,70],[1440,310,100],[560,470,70],[660,440,60],[880,450,70],[990,480,60]].forEach(([x,t,w])=>s+=`<rect x="${x}" y="${t}" width="${w}" height="${G-t}" fill="#DDE7EE"/>`);
+ s+=`<rect x="1251" y="330" width="8" height="${G-330}" fill="#D2DFE8"/><circle cx="1255" cy="322" r="20" fill="#D2DFE8"/>`;
+ s+=tower(0,190,120,"#C3D3DF",{crown:"step",lit:9})+tower(130,300,96,"#CCDAE4",{band:44,lit:11})+tower(236,250,84,"#BCCEDB",{crown:"spire",lit:7})+tower(330,480,110,"#CAD8E2",{lit:10});
+ s+=tower(450,500,120,"#C6D6E1",{lit:12})+tower(580,470,90,"#BFD0DC",{crown:"slant",lit:9})+tower(680,520,140,"#CCD9E3",{band:36,lit:13})+tower(830,490,100,"#C3D3DF",{lit:8})+tower(940,510,110,"#CAD8E2",{crown:"pyr",lit:11})+tower(1060,460,96,"#BCCEDB",{lit:10});
+ s+=tower(1166,470,100,"#C6D6E1",{band:40,lit:9})+tower(1276,240,96,"#BFD0DC",{crown:"slant",lit:8})+tower(1382,180,110,"#C3D3DF",{crown:"spire",lit:10})+tower(1502,290,98,"#CCDAE4",{crown:"step",lit:7});
+ s+=ground()+FX.planter(300,b-2)+FX.planter(1320,b-2)+FX.mlamp(560,b+30)+FX.mlamp(1040,b+30)+FX.mbench(700,b+24);
+ return {svg:s,ty:440,fx:800}},
+/* b: a corporate plaza: a wide glass HQ low in the middle, flags and a revolving door, towers at the edges */
+b:()=>{const b=GB.base;let s=base();
+ [[40,280,100],[150,330,80],[1300,300,90],[1410,250,110]].forEach(([x,t,w])=>s+=`<rect x="${x}" y="${t}" width="${w}" height="${G-t}" fill="#DDE7EE"/>`);
+ s+=tower(0,230,130,"#C3D3DF",{crown:"step",lit:9})+tower(140,320,110,"#CAD8E2",{band:40,lit:11})+tower(1350,210,120,"#BFD0DC",{crown:"slant",lit:8})+tower(1480,300,120,"#C6D6E1",{lit:10});
+ /* HQ: glass curtain wall, 5 floors */
+ const L=330,R=1270,T=470;s+=`<rect x="${L-14}" y="${T-14}" width="${R-L+28}" height="16" rx="3" fill="#AFC2CF"/><rect x="${L}" y="${T}" width="${R-L}" height="${G-T}" fill="#B7CCDA"/>`;
+ for(let x=L;x<=R;x+=47)s+=`<rect x="${x-1.5}" y="${T}" width="3" height="${G-T}" fill="#9FB6C6"/>`;
+ for(let y=T+36;y<G;y+=36)s+=`<rect x="${L}" y="${y-1.5}" width="${R-L}" height="3" fill="#9FB6C6"/>`;
+ for(let i=0;i<9;i++){const x=L+47*(2+i*2%17),y=T+36*((i*3)%4);s+=`<rect x="${x+2}" y="${y+2}" width="43" height="32" fill="#F3E3BC" opacity=".35"/>`}
+ s+=`<path d="M${L} ${T}L${L+160} ${G}H${L}Z" fill="#fff" opacity=".12"/><path d="M${L+300} ${T}L${L+420} ${G}H${L+360}L${L+260} ${T}Z" fill="#fff" opacity=".1"/>`;
+ /* entrance: canopy, revolving door */
+ const cx=800;s+=`<rect x="${cx-120}" y="${G-64}" width="240" height="64" fill="#8FA7B8"/><rect x="${cx-140}" y="${G-76}" width="280" height="14" rx="3" fill="#6F8A9C"/>`;
+ s+=`<rect x="${cx-34}" y="${G-60}" width="68" height="60" rx="34" fill="#DCE8EF" opacity=".9"/><rect x="${cx-2}" y="${G-60}" width="4" height="60" fill="#8FA7B8"/>`;
+ /* flags */
+ [[cx-250,"#F2A93B"],[cx-200,"#5FB8A0"],[cx+200,"#41608A"],[cx+250,"#FF6D5A"]].forEach(([x,c])=>s+=`<rect x="${x-2}" y="${G-150}" width="4" height="150" fill="#93A3AA"/><path d="M${x+2} ${G-148}h38l-6 12l6 12h-38z" fill="${c}" opacity=".85"/>`);
+ s+=ground()+FX.planter(200,b-2)+FX.planter(1400,b-2)+FX.mlamp(470,b+30)+FX.mlamp(1130,b+30);
+ if(typeof pp==="function")s+=pp(620,b+20,{p:"walk",c:"#41608A",k:"#C98F6B",s:.9})+pp(1000,b+22,{p:"walk",c:"#5E7180",k:"#E9C3A6",s:.9,f:-1});
+ return {svg:s,ty:440,fx:800}},
+/* c: a street corner: storefront ground floors with awnings, office floors above, a bus stop and a signal */
+c:()=>{const b=GB.base;let s=base();
+ [[80,260,90],[200,320,70],[1280,290,80],[1400,240,90]].forEach(([x,t,w])=>s+=`<rect x="${x}" y="${t}" width="${w}" height="${G-t}" fill="#DDE7EE"/>`);
+ s+=tower(0,210,140,"#C3D3DF",{crown:"spire",lit:9})+tower(1460,230,140,"#C6D6E1",{crown:"step",lit:8})+tower(1330,330,120,"#CAD8E2",{band:40,lit:10})+tower(150,350,120,"#BCCEDB",{lit:11});
+ const blocks=[[280,180,470,"#D9C9B4","#E98F6E","CAFÉ"],[470,170,520,"#C9D5DD","#41608A",""],[650,150,500,"#E2D6C4","#5FB8A0","NEWS"],[810,190,480,"#CFDAE2","#F2A93B",""],[1010,160,510,"#D6C7B2","#FF6D5A","DELI"],[1180,160,460,"#C6D3DC","#41608A",""]];
+ blocks.forEach(([x,w,t,c,aw,lab])=>{s+=`<rect x="${x}" y="${t}" width="${w}" height="${G-t}" fill="${c}"/><rect x="${x}" y="${t}" width="${w}" height="8" fill="#000" opacity=".06"/>`;
+  s+=win(x,t,w,G-t-80,{cw:22,ch:18,gx:14,gy:14,px:16,pt:20,wc:"#EEF3F6",lit:7});
+  s+=`<rect x="${x+12}" y="${G-70}" width="${w-24}" height="70" fill="#9FB6C6"/><rect x="${x+12}" y="${G-70}" width="${w-24}" height="70" fill="#fff" opacity=".18"/>`;
+  s+=`<path d="M${x+6} ${G-84}h${w-12}l-10 20h-${w-32}z" fill="${aw}"/>`;for(let i=0;i<(w-12)/20;i++)s+=`<rect x="${x+16+i*20}" y="${G-84}" width="10" height="20" fill="#fff" opacity=".25"/>`;
+  if(lab)s+=`<text x="${x+w/2}" y="${G-91}" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="800" font-size="15" fill="#5E7180">${lab}</text>`});
+ /* bus stop and signal */
+ s+=ground();
+ s+=`<g><rect x="1240" y="${b-96}" width="140" height="8" rx="2" fill="#6F8A9C"/><rect x="1246" y="${b-90}" width="6" height="${96+24}" fill="#93A3AA"/><rect x="1368" y="${b-90}" width="6" height="${96+24}" fill="#93A3AA"/><rect x="1256" y="${b-86}" width="108" height="70" fill="#DCE8EF" opacity=".7"/><rect x="1270" y="${b-8}" width="80" height="8" rx="3" fill="#C9B79A"/></g>`;
+ s+=`<rect x="476" y="${b-150}" width="6" height="${174}" fill="#7C8F99"/><rect x="466" y="${b-196}" width="26" height="54" rx="6" fill="#5E7180"/><circle cx="479" cy="${b-182}" r="6" fill="#E9EEF0"/><circle cx="479" cy="${b-166}" r="6" fill="#E9EEF0"/><circle cx="479" cy="${b-150}" r="6" fill="#7CCFA8"/>`;
+ s+=FX.planter(900,b-2,.45)+FX.mlamp(700,b+30)+FX.mlamp(1110,b+30);
+ if(typeof pp==="function")s+=pp(1300,b+18,{p:"stand",c:"#F4B9A9",k:"#8A5A3B",s:.85})+pp(800,b+22,{p:"walk",c:"#9FC6E0",k:"#F1D1B5",s:.9});
+ return {svg:s,ty:440,fx:800}}};
+if(S[V])AREAS_FS[3]=S[V];})();
+
+
 
 /* ---- Live Opti ground scenes under the dusk constellation (window.STG: 1 habits street, 2 memory garden, 3 spark market) ---- */
 const OG={skin:["#E9C3A6","#C98F6B","#8A5A3B","#F1D1B5"],cl:["#9FC6E0","#F4B9A9","#BFDDC7","#F2D29A","#C9B7DE","#EFA796"]};
@@ -2239,5 +2303,7 @@ function go(){const g=document.querySelector("#c3 .cxf");if(!g||g.dataset.real)r
  g.innerHTML=I.map(([f,n])=>`<span class="lg"><img src="assets/logos/${f}.svg" alt="${n}"></span>`).join("");
  g.insertAdjacentHTML("beforebegin",`<p class="lead cxlead">${LEAD}</p>`);
  g.querySelectorAll("img").forEach(im=>im.complete?size():im.addEventListener("load",size))}
-setInterval(go,300);addEventListener("resize",()=>requestAnimationFrame(size))})();</script></body>
+setInterval(go,300);addEventListener("resize",()=>requestAnimationFrame(size))})();</script><script>(function(){const K={c0:"Currently · Data &amp; AI Consultant",c1:"2026 · Founder",c3:"2012–2022 · Sales &amp; Solution Director"};
+function go(){for(const [id,t] of Object.entries(K)){const e=document.querySelector("#"+id+" .kick");if(e&&e.innerHTML!==t)e.innerHTML=t}}
+setInterval(go,300);document.readyState==="loading"?addEventListener("DOMContentLoaded",go):go()})();</script></body>
 </html>
