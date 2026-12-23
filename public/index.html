@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandler, stop labels: year and role</title>
+<title>Chandler, Consulting plaza 1: campus</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -1263,6 +1263,48 @@ c:()=>{const b=GB.base;let s=base();
  if(typeof pp==="function")s+=pp(1300,b+18,{p:"stand",c:"#F4B9A9",k:"#8A5A3B",s:.85})+pp(800,b+22,{p:"walk",c:"#9FC6E0",k:"#F1D1B5",s:.9});
  return {svg:s,ty:440,fx:800}}};
 if(S[V])AREAS_FS[3]=S[V];})();
+window.CXP="1";
+/* plaza alts for Consulting: the glass HQ stays in the middle, the surroundings change. window.CXP = "1" campus, "2" city behind, "3" stepped wings */
+(function(){if(typeof AREAS_FS==="undefined")return;const V=window.CXP;const G=652;
+const glass=(L,R,T,o={})=>{let s=`<rect x="${L}" y="${T}" width="${R-L}" height="${G-T}" fill="${o.c||"#B7CCDA"}"/>`;
+ for(let x=L;x<=R+.1;x+=47)s+=`<rect x="${x-1.5}" y="${T}" width="3" height="${G-T}" fill="#9FB6C6"/>`;
+ for(let y=T+36;y<G;y+=36)s+=`<rect x="${L}" y="${y-1.5}" width="${R-L}" height="3" fill="#9FB6C6"/>`;
+ if(o.cap!==false)s+=`<rect x="${L-10}" y="${T-12}" width="${R-L+20}" height="14" rx="3" fill="#AFC2CF"/>`;return s};
+const lit=(L,R,T,n,seed)=>{let s="";const cols=Math.floor((R-L)/47),rows=Math.floor((G-T)/36);for(let i=0;i<n;i++){const c=(i*7+seed)%cols,r=(i*3+seed)%rows;s+=`<rect x="${L+c*47+2}" y="${T+r*36+2}" width="43" height="32" fill="#F3E3BC" opacity=".35"/>`}return s};
+const hq=()=>{const L=330,R=1270,T=470;let s=glass(L,R,T)+lit(L,R,T,9,2);
+ s+=`<path d="M${L} ${T}L${L+160} ${G}H${L}Z" fill="#fff" opacity=".12"/><path d="M${L+300} ${T}L${L+420} ${G}H${L+360}L${L+260} ${T}Z" fill="#fff" opacity=".1"/>`;
+ const cx=800;s+=`<rect x="${cx-120}" y="${G-64}" width="240" height="64" fill="#8FA7B8"/><rect x="${cx-140}" y="${G-76}" width="280" height="14" rx="3" fill="#6F8A9C"/><rect x="${cx-34}" y="${G-60}" width="68" height="60" rx="34" fill="#DCE8EF" opacity=".9"/><rect x="${cx-2}" y="${G-60}" width="4" height="60" fill="#8FA7B8"/>`;return s};
+const sky=()=>`<defs>${FX.sky("f3s","#D8E7F1","#ECF3F8","#F8FAFA")}</defs><rect width="1600" height="900" fill="url(#f3s)"/>`+FX.soft(240,300,.55,.45)+FX.soft(1360,250,.5,.4);
+const ground=()=>{let s=`<rect x="0" y="${G}" width="1600" height="180" fill="#E9E1D2"/>`;for(let x=-30;x<1600;x+=120)s+=`<line x1="${x}" y1="700" x2="${x+40}" y2="${GB.walk}" stroke="#DDD3C0" stroke-width="2"/>`;
+ s+=`<rect x="0" y="${GB.walk}" width="1600" height="34" fill="#F1EBDF"/>`;for(let x=40;x<1600;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#DDD3C0" stroke-width="2"/>`;
+ s+=`<rect x="0" y="${GB.walk+34}" width="1600" height="6" fill="#CFC6B4"/><rect x="0" y="${GB.walk+40}" width="1600" height="40" fill="#9FB0B8"/>`;for(let x=20;x<1600;x+=150)s+=`<rect x="${x}" y="${GB.walk+58}" width="70" height="4" fill="#E9EEF0"/>`;return s};
+const bush=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+const people=b=>typeof pp==="function"?pp(620,b+20,{p:"walk",c:"#41608A",k:"#C98F6B",s:.9})+pp(1000,b+22,{p:"walk",c:"#5E7180",k:"#E9C3A6",s:.9,f:-1}):"";
+const S={
+/* 1 campus: low glass wings either side, trees behind and around, no towers */
+"1":()=>{const b=GB.base;let s=sky();
+ [[60,560,70,"#AFD3BD"],[170,540,80,"#9CC7AE"],[290,555,60,"#8DBBA2"],[1310,555,60,"#8DBBA2"],[1430,540,80,"#9CC7AE"],[1540,560,70,"#AFD3BD"]].forEach(([x,y,r,c])=>s+=bush(x,y,r,c));
+ s+=`<rect x="0" y="600" width="1600" height="60" fill="#B7D2C2"/>`;
+ s+=glass(120,330,560,{c:"#C2D4E0"})+lit(120,330,560,2,1)+glass(1270,1480,560,{c:"#C2D4E0"})+lit(1270,1480,560,2,4)+hq();
+ s+=ground()+FX.ytree(60,b+8,.5,MT)+FX.ytree(1545,b+8,.5,MT)+FX.planter(230,b-2)+FX.planter(1370,b-2)+FX.mlamp(470,b+30)+FX.mlamp(1130,b+30)+people(b);
+ return {svg:s,ty:440,fx:800}},
+/* 2 city behind: one pale skyline across the horizon, kept below the text, the HQ in front */
+"2":()=>{const b=GB.base;let s=sky();
+ [[0,400,110],[100,360,80],[190,430,90],[1310,420,90],[1400,350,90],[1500,410,100]].forEach(([x,t,w])=>s+=`<rect x="${x}" y="${t}" width="${w}" height="${G-t}" fill="#DCE6ED"/>`);
+ [[30,470,120],[160,500,100],[260,450,80],[1260,460,90],[1350,490,110],[1470,470,130]].forEach(([x,t,w])=>{s+=`<rect x="${x}" y="${t}" width="${w}" height="${G-t}" fill="#CFDCE6"/>`;for(let yy=t+14;yy<G-10;yy+=20)for(let xx=x+10;xx<x+w-16;xx+=20)s+=`<rect x="${xx}" y="${yy}" width="10" height="8" rx="1" fill="#E2ECF2"/>`});
+ s+=`<rect x="1186" y="360" width="8" height="${G-360}" fill="#D6E1E9"/><circle cx="1190" cy="352" r="18" fill="#D6E1E9"/>`;
+ s+=hq()+ground()+FX.planter(200,b-2)+FX.planter(1400,b-2)+FX.mlamp(470,b+30)+FX.mlamp(1130,b+30)+people(b);
+ return {svg:s,ty:440,fx:800}},
+/* 3 stepped wings: matching glass wings step down from the HQ on both sides, a fountain on the plaza */
+"3":()=>{const b=GB.base;let s=sky();
+ s+=glass(40,200,580,{c:"#C6D7E2"})+glass(1400,1560,580,{c:"#C6D7E2"})+glass(180,340,520,{c:"#BED1DE"})+lit(180,340,520,2,3)+glass(1260,1420,520,{c:"#BED1DE"})+lit(1260,1420,520,2,5)+hq();
+ s+=ground();
+ [[300,b+18],[1300,b+18]].forEach(([x,y])=>{s+=`<ellipse cx="${x}" cy="${y}" rx="70" ry="12" fill="#C9D9E0"/><ellipse cx="${x}" cy="${y-4}" rx="62" ry="8" fill="#9DD3EE" opacity=".7"/><rect x="${x-4}" y="${y-40}" width="8" height="36" fill="#B7C6CE"/><path d="M${x} ${y-40}q-30 -24 -50 30M${x} ${y-40}q30 -24 50 30M${x} ${y-40}v-26" stroke="#9DD3EE" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>`});
+ s+=FX.mlamp(470,b+30)+FX.mlamp(1130,b+30)+people(b);
+ return {svg:s,ty:440,fx:800}}};
+if(S[V])AREAS_FS[3]=S[V];})();
+
+
 
 
 
@@ -2303,7 +2345,7 @@ function go(){const g=document.querySelector("#c3 .cxf");if(!g||g.dataset.real)r
  g.innerHTML=I.map(([f,n])=>`<span class="lg"><img src="assets/logos/${f}.svg" alt="${n}"></span>`).join("");
  g.insertAdjacentHTML("beforebegin",`<p class="lead cxlead">${LEAD}</p>`);
  g.querySelectorAll("img").forEach(im=>im.complete?size():im.addEventListener("load",size))}
-setInterval(go,300);addEventListener("resize",()=>requestAnimationFrame(size))})();</script><script>(function(){const K={c0:"Currently · Data &amp; AI Consultant",c1:"2026 · Founder",c3:"2012–2022 · Sales &amp; Solution Director"};
+setInterval(go,300);addEventListener("resize",()=>requestAnimationFrame(size))})();</script><script>(function(){const K={c0:"Currently · Data &amp; AI – Projects and Partnerships",c1:"2026 · Founder",c3:"2012–2022 · Sales &amp; Solution Director"};
 function go(){for(const [id,t] of Object.entries(K)){const e=document.querySelector("#"+id+" .kick");if(e&&e.innerHTML!==t)e.innerHTML=t}}
 setInterval(go,300);document.readyState==="loading"?addEventListener("DOMContentLoaded",go):go()})();</script></body>
 </html>
