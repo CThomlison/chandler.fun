@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandler, map icons 1, spaced</title>
+<title>Chandler, transitions 3: light up and arrive</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -753,14 +753,36 @@ function cBall2(v,x,y,r){const id="cb"+Math.round(x)+"_"+Math.round(y);
   s+=`<path d="M${x-r*1.05} ${y-r*.55}C${x-r*.2} ${y-r*.35} ${x-r*.15} ${y+r*.45} ${x-r*.55} ${y+r*1.05}" fill="none" stroke="#fff" stroke-width="${w}" stroke-linecap="round"/>`;
   s+=`<path d="M${x+r*.55} ${y-r*1.05}C${x+r*.15} ${y-r*.45} ${x+r*.2} ${y+r*.35} ${x+r*1.05} ${y+r*.55}" fill="none" stroke="#fff" stroke-width="${w}" stroke-linecap="round"/>`}
  return s+`</g><circle cx="${x-r*.38}" cy="${y-r*.42}" r="${r*.18}" fill="#fff" opacity=".55"/>`}
-</script><script>window.CB="beach"</script><style id="yl">html[data-yl] body #c1 .cst .ycl{display:inline-block!important;margin:.6em auto 0!important;max-width:none!important;font:600 14px "Albert Sans",sans-serif!important;color:#D5E7EA!important;border-bottom:1.5px solid rgba(255,200,74,.8);padding-bottom:1px;text-align:center}
+</script><script>window.CB="beach"</script><style id="yl">html[data-yl] body #c1 .cst .ycl{display:inline-block!important;margin:.4em auto 0!important;max-width:none!important;font:600 14px "Albert Sans",sans-serif!important;color:#D5E7EA!important;border-bottom:1.5px solid rgba(255,200,74,.8);padding-bottom:1px;text-align:center}
 html[data-yl] body #c1 .cst .ycl span{display:inline!important;margin:0 0 0 4px!important;color:#FFC84A!important;font:inherit!important}
 html[data-yl] body #c1 .cst:hover .ycl{color:#FFC84A!important}</style><script>document.documentElement.dataset.yl="1"</script><style>#fin .msg h2{color:#fff}</style><script>window.MIC=1</script><style id="mapsp">@media (min-width:761px){
 html body #wipe .mapt{height:156px!important}
 html body #wipe .mapt i svg{width:42px!important;height:42px!important;margin-bottom:52px!important}
 html body #wipe .mapt b{bottom:108px!important}
 html body #wipe .mapt em{bottom:-8px!important}
-}</style><style>#wipe #wk{display:none!important}</style></head>
+}</style><style>#wipe #wk{display:none!important}</style><style id="mapfx">@media (min-width:761px){
+html body #wipe .mapt .mprog{position:absolute;left:0;bottom:30px;height:4px;width:0;border-radius:2px;background:var(--gold);z-index:0}
+html body #wipe .mapt i{z-index:1}
+html body #wipe .mapt i svg{transition:filter .35s,opacity .35s}
+html body #wipe .mapt i:not(.lit) svg{filter:grayscale(1)!important;opacity:.35}
+html body #wipe .mapt i:not(.lit)::after{border-color:rgba(150,170,178,.7)}
+html body #wipe .mapt i:not(.lit) em{opacity:.45}
+@keyframes mpop{0%{transform:scale(1)}45%{transform:scale(1.32)}100%{transform:scale(1.14)}}
+html body #wipe .mapt i.now svg{animation:mpop .5s cubic-bezier(.3,1.4,.5,1) forwards}
+html body #wipe .mapt i.now::before{content:"";position:absolute;bottom:40px;width:78px;height:78px;border-radius:50%;background:radial-gradient(rgba(255,200,74,.42),rgba(255,200,74,0) 68%);pointer-events:none}
+html body #wipe .mapt i.now em{color:#FFC84A;opacity:1;font-weight:700}
+#wipe:not(.dk) .mapt i.now em{color:#B06F0C}
+}</style><script>document.addEventListener("DOMContentLoaded",()=>{const d=document.getElementById("mtd");if(!d)return;const m=d.parentNode,I=[...m.querySelectorAll("i")];
+const pr=document.createElement("span");pr.className="mprog";m.insertBefore(pr,m.firstChild);
+let reached=-1,arrived=false,T=[];
+const paint=()=>I.forEach((el,j)=>{el.classList.toggle("lit",j<=reached);el.classList.toggle("now",arrived&&j===reached)});
+new MutationObserver(()=>{const t=Math.round(parseFloat(d.style.left)/20);if(isNaN(t))return;const tr=d.style.transition;T.forEach(clearTimeout);T=[];
+ if(!tr||tr==="none"){pr.style.transition="none";pr.style.width=t*20+"%";reached=t;arrived=false;paint();return}
+ pr.style.transition=tr.replace("left","width");pr.style.width=t*20+"%";arrived=false;
+ const from=reached,n=Math.abs(t-from)||1,dir=t>from?1:-1;
+ for(let k=1;k<=Math.abs(t-from);k++)T.push(setTimeout(()=>{reached=from+dir*k;paint()},60+540*k/n));
+ if(t<from){reached=from;}
+ T.push(setTimeout(()=>{reached=t;arrived=true;paint()},620));paint()}).observe(d,{attributes:true,attributeFilter:["style"]})});</script></head>
 <body>
 <nav class="nav" id="nav"><a class="logo" href="#top" data-go="-1">chandler<i>.</i></a><div class="trail" id="trail"><i class="tl" id="tl"></i><i class="tf" id="tf"></i><a class="st cap" href="#top" data-go="-1"><b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.2L8 3l6 5.2V14h-4v-3.6H6V14H2z" fill="currentColor"/></svg></b><span>About</span></a><a class="st" href="#c0" data-go="0"><b></b><span>Data & AI</span></a><a class="st" href="#c1" data-go="1"><b></b><span>Stealth</span></a><a class="st" href="#c2" data-go="2"><b></b><span>Sparkball</span></a><a class="st" href="#c3" data-go="3"><b></b><span>Consulting</span></a><a class="st cap" href="#c4" data-go="4"><b><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="3.6" width="12.4" height="9.2" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.6 4.6L8 8.6l5.4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></b><span>Contact</span></a><span class="dot" id="dot"><img src="assets/max.png" alt=""></span></div></nav>
 
@@ -1882,7 +1904,7 @@ document.addEventListener("DOMContentLoaded",()=>{const v=window.STV;if(!v)retur
    if(ld&&window.STL==="4"){ld.innerHTML=`<span class="row"><b>Experiment</b><span>Gave up on privacy and poured nearly every thought and feeling into AI.</span></span><span class="row"><b>Conclusion</b><span>Our lives are the next training data, most likely involuntarily.</span></span><span class="row"><b>Solution</b><span>A personable AI that meets you with empathy and intention for living rather than doing.</span></span>`}
    else if(ld)ld.innerHTML=window.STL==="1"?`${A} <span class="ar">→</span> now building ${B}`:window.STL==="2"?`<span class="ln1">${A}.</span><span class="ln2">Now building ${B}</span>`:`<span class="row"><b>Then</b><span>${A}.</span></span><span class="row"><b>Now</b><span>Building ${B}</span></span>`}
   if(window.STY==="7"||window.STY==="9"){const k=l.querySelector(".kick");if(k)k.textContent="Founder · Stealth · 2026";const h=l.querySelector("h2");if(h)h.remove()}
-  if(window.STY&&"123".includes(window.STY)){r.remove();l.insertAdjacentHTML("beforeend",`<a class="cl" href="#" onclick="event.preventDefault()" aria-label="A year in conversations"><b>A year in conversations</b>14,981 messages · 66 topics ↗</a>`)}else r.innerHTML=`<a class="cst" href="#" onclick="event.preventDefault()" aria-label="A year in conversations"><svg viewBox="0 0 520 330" role="img" aria-hidden="true">${CONST(520,330,7,{n:420,blob:.1})}</svg><span><b>A year in conversations</b><em>14,981 messages</em><span class="ycl">Explore <span>↗</span></span></span></a>`}
+  if(window.STY&&"123".includes(window.STY)){r.remove();l.insertAdjacentHTML("beforeend",`<a class="cl" href="#" onclick="event.preventDefault()" aria-label="A year in conversations"><b>A year in conversations</b>14,981 messages · 66 topics ↗</a>`)}else r.innerHTML=`<a class="cst" href="#" onclick="event.preventDefault()" aria-label="A year in conversations"><svg viewBox="0 0 520 330" role="img" aria-hidden="true">${CONST(520,330,7,{n:420,blob:.1})}</svg><span><b>A year in conversations</b><span class="ycl">14,981 messages <span>↗</span></span></span></a>`}
 });
 
 /* Stealth layout 8: anchor the text to the logo's left edge and center the constellation over the house, clear of the roof */
