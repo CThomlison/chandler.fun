@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandler, all stops combined</title>
+<title>Chandler, Contact sun 4: horizon glow</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -586,7 +586,7 @@ html[data-cx] #c3 .num{display:none!important}
 html[data-cx] #c3 .kick{color:#C47F12}
 html[data-cx] #c3 .lead{text-wrap:balance}
 html[data-cx] #c3 .fine{font:500 12px/1.4 "Albert Sans",sans-serif;color:#5C7480;margin-top:14px;opacity:.8}
-.lg{display:flex;align-items:center;gap:10px;height:64px;padding:0 18px;border-radius:12px;background:#fff;border:1px solid rgba(10,40,51,.08);box-shadow:0 6px 18px rgba(10,40,51,.06);color:#0A2833;white-space:nowrap;box-sizing:border-box}
+span.lg{display:flex;align-items:center;gap:10px;height:64px;padding:0 18px;border-radius:12px;background:#fff;border:1px solid rgba(10,40,51,.08);box-shadow:0 6px 18px rgba(10,40,51,.06);color:#0A2833;white-space:nowrap;box-sizing:border-box}
 .lg svg{width:26px;height:26px;flex:none}
 .lg b{font:800 17px/1 Gabarito,sans-serif;letter-spacing:-.01em}
 .lg.f1 b{font:700 13px/1 "Albert Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase}
@@ -739,14 +739,30 @@ html[data-sli] body #c1 .lead .row>span{color:#EAF4F6!important;font-weight:400!
 html[data-sli="1"] body #c1.pane .lead .row>b .lt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 html[data-sli="1"] body #c1.pane .lead .row>b{font-size:1em!important}
 html[data-sli="1"] body #c1.pane .lead .row>b svg{width:1.2em;height:1.2em}
-}</style></head>
+}</style><script>
+function cBall2(v,x,y,r){const id="cb"+Math.round(x)+"_"+Math.round(y);
+ let s=`<ellipse cx="${x}" cy="${y+r*.95}" rx="${r*.95}" ry="${r*.22}" fill="#2F5E4A" opacity=".25"/><defs><clipPath id="${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath></defs><g clip-path="url(#${id})">`;
+ if(v==="beach"){const px=x-r*.28,py=y-r*.38,C=["#FF6D5A","#fff","#41A6E0","#FFC84A","#fff","#5FB8A0"];
+  s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/>`;
+  for(let i=0;i<6;i++){const a0=(i*60-90)*Math.PI/180,a1=((i+1)*60-90)*Math.PI/180;
+   const ex0=x+Math.cos(a0)*r*1.3,ey0=y+Math.sin(a0)*r*1.3,ex1=x+Math.cos(a1)*r*1.3,ey1=y+Math.sin(a1)*r*1.3;
+   s+=`<path d="M${px} ${py}L${ex0} ${ey0}L${ex1} ${ey1}Z" fill="${C[i]}"/>`}
+  s+=`<circle cx="${px}" cy="${py}" r="${r*.2}" fill="#fff"/><circle cx="${x+r*.3}" cy="${y+r*.35}" r="${r*1.05}" fill="none" stroke="#0A2833" stroke-opacity=".12" stroke-width="${r*.5}"/>`}
+ else{s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#D6E24A"/><circle cx="${x+r*.35}" cy="${y+r*.4}" r="${r*1.05}" fill="none" stroke="#8FA021" stroke-opacity=".35" stroke-width="${r*.45}"/>`;
+  const w=r*.13;
+  s+=`<path d="M${x-r*1.05} ${y-r*.55}C${x-r*.2} ${y-r*.35} ${x-r*.15} ${y+r*.45} ${x-r*.55} ${y+r*1.05}" fill="none" stroke="#fff" stroke-width="${w}" stroke-linecap="round"/>`;
+  s+=`<path d="M${x+r*.55} ${y-r*1.05}C${x+r*.15} ${y-r*.45} ${x+r*.2} ${y+r*.35} ${x+r*1.05} ${y+r*.55}" fill="none" stroke="#fff" stroke-width="${w}" stroke-linecap="round"/>`}
+ return s+`</g><circle cx="${x-r*.38}" cy="${y-r*.42}" r="${r*.18}" fill="#fff" opacity=".55"/>`}
+</script><script>window.CB="beach"</script><style id="yl">html[data-yl] body #c1 .cst .ycl{display:inline-block!important;margin:.6em auto 0!important;max-width:none!important;font:600 14px "Albert Sans",sans-serif!important;color:#D5E7EA!important;border-bottom:1.5px solid rgba(255,200,74,.8);padding-bottom:1px;text-align:center}
+html[data-yl] body #c1 .cst .ycl span{display:inline!important;margin:0 0 0 4px!important;color:#FFC84A!important;font:inherit!important}
+html[data-yl] body #c1 .cst:hover .ycl{color:#FFC84A!important}</style><script>document.documentElement.dataset.yl="1"</script></head>
 <body>
 <nav class="nav" id="nav"><a class="logo" href="#top" data-go="-1">chandler<i>.</i></a><div class="trail" id="trail"><i class="tl" id="tl"></i><i class="tf" id="tf"></i><a class="st cap" href="#top" data-go="-1"><b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.2L8 3l6 5.2V14h-4v-3.6H6V14H2z" fill="currentColor"/></svg></b><span>About</span></a><a class="st" href="#c0" data-go="0"><b></b><span>Data & AI</span></a><a class="st" href="#c1" data-go="1"><b></b><span>Stealth</span></a><a class="st" href="#c2" data-go="2"><b></b><span>Sparkball</span></a><a class="st" href="#c3" data-go="3"><b></b><span>Consulting</span></a><a class="st cap" href="#c4" data-go="4"><b><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="3.6" width="12.4" height="9.2" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.6 4.6L8 8.6l5.4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></b><span>Contact</span></a><span class="dot" id="dot"><img src="assets/max.png" alt=""></span></div></nav>
 
 <div class="track" id="track"><div class="stage" id="stage">
 <div class="panes" id="panes">
-<section class="pane hero sc s1" id="top"><div class="wrap"><div class="hd"><img src="assets/chandler.webp" alt="Chandler Thomlison"><div><h1>Chandler Thomlison<i>.</i></h1><p class="sub">Lifelong Builder</p></div></div><div class="bd"><p class="intro">Overly analytical human being obsessed with finding a balance between optimism and optimization.</p><dl><div><dt>Current</dt><dd>Data &amp; AI Licensing</dd></div><div><dt>Building</dt><dd>AI for your humanity, not your productivity</dd></div><div><dt>2021–2026</dt><dd>Founder, Opti Games (Sparkball)</dd></div><div><dt>2012–2022</dt><dd>Corporate Consulting</dd></div><div><dt>Best Friend</dt><dd>Max <a class="mxi" href="#" aria-label="Photos of Max"><img src="assets/max.png" alt=""><span>↗</span></a></dd></div></dl></div><div class="tl2"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn <span>↗</span></a><a class="res" href="#">Résumé <span>↗</span></a><button type="button" class="mail">Email <span>↗</span><span class="tip" role="status" aria-live="polite"></span></button><a class="sch" href="https://meet.chandler.fun" target="_blank" rel="noopener">Calendar <span>↗</span></a></div><p class="sh sh2"><span>Scroll Down to Get Started<svg class="ar" viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1.5v10M1.8 7.6L6 11.8l4.2-4.2" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></p></div></section>
-<section class="pane ch" id="c0"><div class="wrap"><div class="num">01</div><div class="l dx dx2"><div class="scene-tag" style="--dotc:#0F3038"><i></i>Scene: the data library</div><div class="dxt"><div class="kick"></div><h2>Data &amp; AI – Projects and Partnerships<i>.</i></h2><div class="dxr"><p class="lead">Building tools that streamline how company codebases and datasets are gathered, priced, and delivered, while representing 15+ clients across gaming, software and more.</p></div></div><div class="dcs"><article class="dc g"><header><code>G-1</code><em>Games</em></header><h4>PvE and PvP shooter</h4><p class="yr">2017–2025</p><ul class="src"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Perforce</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7M18 15.5V10a3 3 0 0 0-3-3h-4"/></svg>Helix Swarm</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>Jira</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>Confluence</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg>Jenkins</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>MS Outlook</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 1.4-2.2-.6-1.3.3-2.8 1.8-2.8H18a3 3 0 0 0 3-3c0-5.5-4-10-9-10z"/><circle cx="8" cy="11" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/></svg>Art source</li></ul></article><article class="dc s"><header><code>S-1</code><em>Software</em></header><h4>Media Platform</h4><p class="yr">2021–2026</p><ul class="src"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>GitHub</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>Linear</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>Notion</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>Google Drive</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 1.4-2.2-.6-1.3.3-2.8 1.8-2.8H18a3 3 0 0 0 3-3c0-5.5-4-10-9-10z"/><circle cx="8" cy="11" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/></svg>Figma</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Slack</li></ul></article><article class="dc m"><header><code>O-1</code><em>Manufacturing</em></header><h4>Made-to-measure apparel factory</h4><p class="yr">2019–2026</p><ul class="src"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>GitHub</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>Notion</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>Google Drive</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 1.4-2.2-.6-1.3.3-2.8 1.8-2.8H18a3 3 0 0 0 3-3c0-5.5-4-10-9-10z"/><circle cx="8" cy="11" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/></svg>Figma</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>AWS S3</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9"/></svg>Garment trail</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9"/></svg>Factory trail</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9"/></svg>AI agent logs</li></ul></article></div><div class="dxc"><a class="catl" href="https://catalog.optiventures.ai" target="_blank" rel="noopener">Browse the catalog <span>↗</span></a></div></div></div></section>
+<section class="pane hero sc s1" id="top"><div class="wrap"><div class="hd"><img src="assets/chandler.webp" alt="Chandler Thomlison"><div><h1>Chandler Thomlison<i>.</i></h1><p class="sub">Lifelong Builder</p></div></div><div class="bd"><p class="intro">Overly analytical human being on a daily adventure to balance optimization and optimism.</p><dl><div><dt>Current</dt><dd>Data &amp; AI Licensing</dd></div><div><dt>Building</dt><dd>AI for your humanity, not your productivity</dd></div><div><dt>2021–2026</dt><dd>Founder, Opti Games (Sparkball)</dd></div><div><dt>2012–2022</dt><dd>Corporate Consulting</dd></div><div><dt>Best Friend</dt><dd>Max <a class="mxi" href="#" aria-label="Photos of Max"><img src="assets/max.png" alt=""><span>↗</span></a></dd></div></dl></div><div class="tl2"><a href="https://www.linkedin.com/in/chandlerthomlison/">LinkedIn <span>↗</span></a><a class="res" href="#">Résumé <span>↗</span></a><button type="button" class="mail">Email <span>↗</span><span class="tip" role="status" aria-live="polite"></span></button><a class="sch" href="https://meet.chandler.fun" target="_blank" rel="noopener">Calendar <span>↗</span></a></div><p class="sh sh2"><span>Scroll Down to Get Started<svg class="ar" viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1.5v10M1.8 7.6L6 11.8l4.2-4.2" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></p></div></section>
+<section class="pane ch" id="c0"><div class="wrap"><div class="num">01</div><div class="l dx dx2"><div class="scene-tag" style="--dotc:#0F3038"><i></i>Scene: the data library</div><div class="dxt"><div class="kick"></div><h2>Data &amp; AI – Projects and Partnerships<i>.</i></h2><div class="dxr"><p class="lead">Building tools that streamline how company codebases and datasets are gathered, priced, and delivered, while representing 15+ clients across gaming, software and more.</p></div></div><div class="dcs"><article class="dc g"><header><code>G-1</code><em>Games</em></header><h4>PvE and PvP shooter</h4><p class="yr">2017–2025</p><ul class="src"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Perforce</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7M18 15.5V10a3 3 0 0 0-3-3h-4"/></svg>Helix Swarm</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>Jira</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>Confluence</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg>Jenkins</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>MS Outlook</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 1.4-2.2-.6-1.3.3-2.8 1.8-2.8H18a3 3 0 0 0 3-3c0-5.5-4-10-9-10z"/><circle cx="8" cy="11" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/></svg>Art source</li></ul></article><article class="dc s"><header><code>S-1</code><em>Software</em></header><h4>Media Platform</h4><p class="yr">2021–2026</p><ul class="src"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>GitHub</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>Linear</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>Notion</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>Google Drive</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 1.4-2.2-.6-1.3.3-2.8 1.8-2.8H18a3 3 0 0 0 3-3c0-5.5-4-10-9-10z"/><circle cx="8" cy="11" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/></svg>Figma</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Slack</li></ul></article><article class="dc m"><header><code>O-1</code><em>Manufacturing</em></header><h4>Made-to-measure apparel factory</h4><p class="yr">2019–2026</p><ul class="src"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>GitHub</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>Notion</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>Google Drive</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 1.4-2.2-.6-1.3.3-2.8 1.8-2.8H18a3 3 0 0 0 3-3c0-5.5-4-10-9-10z"/><circle cx="8" cy="11" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/></svg>Figma</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>AWS S3</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9"/></svg>Garment trail</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9"/></svg>Factory trail</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9"/></svg>AI agent logs</li></ul></article></div><div class="dxc"><a class="catl" href="https://catalog.optiventures.ai" target="_blank" rel="noopener">Browse the full catalog <span>↗</span></a></div></div></div></section>
 <section class="pane ch" id="c1"><div class="wrap"><div class="num">02</div><div class="l"><div class="scene-tag" style="--dotc:#F2A93B"><i></i>Scene: the corner cafe</div>
     <div class="kick">Also · Founder · 2026</div>
     <h2>Stealth<i>.</i></h2>
@@ -976,7 +992,9 @@ const FX={
 Object.assign(FX,{
  hills(gid){let s=`<path d="M0 600C260 535 470 548 720 585S1160 540 1600 590V900H0Z" fill="#BCD9C6"/>`;[[150,575],[205,568],[1420,575],[1470,582]].forEach(([x,y])=>s+=`<circle cx="${x}" cy="${y}" r="26" fill="#A6CBB6"/>`);
   return s+`<path d="M0 650C320 600 620 650 900 632S1360 612 1600 652V900H0Z" fill="#9FCDB3"/><path d="M0 700C420 676 1180 676 1600 700V900H0Z" fill="url(#${gid})"/>`},
- hammockRig(dx){return `<g transform="translate(${dx} 0)"><ellipse cx="800" cy="792" rx="300" ry="24" fill="#3F7A61" opacity=".3"/>`+FX.tree(470,780)+FX.tree(1130,780)
+ treeLow(x,base,k=.72,q=.88){const y=v=>base-v*k;return `<path d="M${x-26} ${base}C${x-20} ${y(180)} ${x-16} ${y(320)} ${x-9} ${y(430)}L${x+9} ${y(430)}C${x+16} ${y(320)} ${x+20} ${y(180)} ${x+26} ${base}Z" fill="#8A5A3B"/><path d="M${x+6} ${y(300)}q46 -24 62 -70" stroke="#8A5A3B" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M${x-26} ${base}q-14 6 -26 4M${x+26} ${base}q14 6 26 4" stroke="#7A4E33" stroke-width="8" stroke-linecap="round"/>`
+  +`<circle cx="${x-98*q}" cy="${y(432)}" r="${80*q}" fill="#3F7A61"/><circle cx="${x+104*q}" cy="${y(438)}" r="${84*q}" fill="#3F7A61"/><circle cx="${x}" cy="${y(472)}" r="${118*q}" fill="#4E8F72"/><circle cx="${x-40*q}" cy="${y(532)}" r="${86*q}" fill="#5FA383"/><circle cx="${x+58*q}" cy="${y(510)}" r="${74*q}" fill="#5FA383"/><circle cx="${x-34*q}" cy="${y(544)}" r="${42*q}" fill="#76BA96" opacity=".7"/>`},
+ hammockRig(dx){return `<g transform="translate(${dx} 0)"><ellipse cx="800" cy="792" rx="300" ry="24" fill="#3F7A61" opacity=".3"/>`+FX.treeLow(470,780)+FX.treeLow(1130,780)
   +`<path d="M482 560L566 604M1118 560L1034 604" stroke="#C9B48E" stroke-width="5"/><rect x="556" y="590" width="8" height="34" rx="3" fill="#8A5A3B"/><rect x="1036" y="590" width="8" height="34" rx="3" fill="#8A5A3B"/>`
   +`<path d="M560 600Q800 696 1040 600L1040 618Q800 732 560 618Z" fill="#FF7E68"/><path d="M560 606Q800 704 1040 606M560 612Q800 716 1040 612" stroke="#FFF1DC" stroke-width="3.5" fill="none"/></g>`},
  sleeper(dx){let s=`<g transform="translate(${dx} 0)"><ellipse cx="648" cy="616" rx="38" ry="14" fill="#FFF8EC" transform="rotate(-12 648 616)"/>`
@@ -1036,11 +1054,11 @@ const STARTS={
 };
 
 const FINALES={
- hammock(){let s=`<defs><linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD9A8"/><stop offset=".65" stop-color="#FFF1DC"/></linearGradient><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#82C4A6"/><stop offset="1" stop-color="#5BA486"/></linearGradient></defs>`;
-  s+=`<rect width="1600" height="900" fill="url(#hs)"/><circle cx="800" cy="420" r="190" fill="#FFE2A8" opacity=".5"/><circle cx="800" cy="420" r="128" fill="#FFD27A" opacity=".55"/><circle cx="800" cy="420" r="86" fill="#FFC84A"/>`;
+ hammock(){let s=`<defs><linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFEBD0"/><stop offset=".6" stop-color="#FFF4E6"/><stop offset="1" stop-color="#FFE2B8"/></linearGradient><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#82C4A6"/><stop offset="1" stop-color="#5BA486"/></linearGradient></defs>`;
+  s+=`<rect width="1600" height="900" fill="url(#hs)"/><ellipse cx="800" cy="610" rx="760" ry="150" fill="#FFD9A8" opacity=".55"/><ellipse cx="800" cy="615" rx="420" ry="80" fill="#FFE9C6" opacity=".7"/>`;
   s+=FX.cloud(300,190,1.4,.85)+FX.cloud(820,120,1,.7,"drift d2")+FX.gull(560,250,1.3)+FX.gull(605,232,1);
   s+=FX.hills("hg");
-  s+=FX.hammockRig(0)+`<g class="sl">`+FX.sleeper(0)+FX.dogLie(780,808,.95,true)+`<text class="rise d3" x="880" y="742" font-family="Gabarito,sans-serif" font-weight="800" font-size="22" fill="#7A9297">z</text></g>`+(window.CB?cBall(window.CB,968,796,19):FX.spark(965,798,17));
+  s+=FX.hammockRig(0)+`<g class="sl">`+FX.sleeper(0)+FX.dogLie(780,808,.95,true)+`<text class="rise d3" x="880" y="742" font-family="Gabarito,sans-serif" font-weight="800" font-size="22" fill="#7A9297">z</text></g>`+(window.CB?cBall2(window.CB,968,796,19):FX.spark(965,798,17));
   s+=`<ellipse cx="1290" cy="818" rx="44" ry="12" fill="#3F7A61" opacity=".3"/><rect x="1252" y="762" width="76" height="52" fill="#8A5A3B"/><ellipse cx="1290" cy="762" rx="38" ry="12" fill="#C79A6A"/><ellipse cx="1290" cy="762" rx="24" ry="7" fill="#B0845A"/><path d="M1300 712h20l-4 46h-12z" fill="#FFF1C9" opacity=".95"/><rect x="1302" y="726" width="16" height="30" fill="#FFD27A"/><line x1="1314" y1="716" x2="1326" y2="690" stroke="#FF6D5A" stroke-width="3"/><circle cx="1312" cy="724" r="7" fill="#FFE47A"/>`;
   s+=FX.foreground();
   [[560,300],[980,250],[1080,420]].forEach(([x,y],k)=>s+=`<ellipse class="fall d${k}" cx="${x}" cy="${y}" rx="8" ry="4" fill="#76BA96"/>`);
@@ -1753,6 +1771,45 @@ const S={
 };
 if(S[V])AREAS_FS[0]=S[V];
 })();
+window.D5V="A";
+/* Data & AI louvered building at walker scale. window.D5V: A bigger centered block, B wall running edge to edge.
+   Height budget: roof line ~600 (cards end ~550, link ~575-600 at 1280x720). */
+(function(){if(typeof AREAS_FS==="undefined"||!window.D5V)return;
+const b=GB.base,V=window.D5V;
+const bg=()=>`<defs>${FX.sky("f0s","#D4EAF5","#E9F5FA","#F6FAF6")}${FX.lawnG("f0g","#B5D8C2","#9CCAAE")}</defs><rect width="1600" height="900" fill="url(#f0s)"/>`+FX.soft(260,520,.7)+FX.soft(1380,508,.6)+FX.hz(590,"#DCEBE4",12)+FX.ground("f0g",{far:"#D2E6DA",farT:"#BFDACB"});
+const fan=(x,y,r)=>`<g transform="translate(${x} ${y})"><circle r="${r}" fill="#A9B6BD"/><g class="spin slow"><path d="M0 -${r-2}L4 0L0 ${r-2}L-4 0Z" fill="#7C8F99"/><path d="M-${r-2} 0L0 4L${r-2} 0L0 -4Z" fill="#7C8F99"/></g></g>`;
+const blink=(x,y,i,r)=>`<circle class="${i%3?"":"blink"}" cx="${x}" cy="${y}" r="${r}" fill="${["#5FB8A0","#FFC84A","#5FB8EE"][i%3]}"/>`;
+const chiller=(x,y,w)=>`<rect x="${x}" y="${y}" width="${w}" height="26" rx="4" fill="#C9D3D8"/>`+fan(x+w*.28,y+13,10)+fan(x+w*.72,y+13,10);
+const gen=(x,g)=>`<rect x="${x}" y="${g-62}" width="108" height="62" rx="5" fill="#E2E8EB"/><rect x="${x+9}" y="${g-50}" width="62" height="28" rx="3" fill="#C3CDD2"/>${[0,1,2,3,4].map(k=>`<rect x="${x+14+k*11}" y="${g-46}" width="5" height="20" fill="#AEBAC0"/>`).join("")}<rect x="${x+84}" y="${g-86}" width="12" height="28" fill="#9AA8B0"/>`+blink(x+92,g-16,1,3.4);
+/* the block: L..R wide, H tall, ground line g, entry centered on ex */
+const block=(L,R,H,g,ex)=>{let s=`<ellipse cx="${(L+R)/2}" cy="${g+8}" rx="${(R-L)/2+40}" ry="14" fill="#5E8F79" opacity=".14"/>`;
+ s+=`<rect x="${L}" y="${g-H}" width="${R-L}" height="${H}" fill="#E9EEF0"/><rect x="${L-12}" y="${g-H-10}" width="${R-L+24}" height="13" rx="4" fill="#C9D3D8"/>`;
+ for(let x=L+20;x<R-14;x+=22)if(x<ex-84||x>ex+76)s+=`<rect x="${x}" y="${g-H+24}" width="11" height="${H-84}" rx="2" fill="#D3DBDF"/>`;
+ s+=`<rect x="${L}" y="${g-52}" width="${R-L}" height="12" fill="#F2A93B"/>`;
+ /* entry: door about 1.25x the walker's height scaled to the building line */
+ s+=`<rect x="${ex-70}" y="${g-112}" width="140" height="112" fill="#CFE4EE"/><rect x="${ex-82}" y="${g-122}" width="164" height="12" rx="3" fill="#0F3038"/><path d="M${ex} ${g-112}V${g}" stroke="#AFC6D3" stroke-width="4"/><rect x="${ex-14}" y="${g-62}" width="5" height="20" rx="2" fill="#7F98A6"/><rect x="${ex+9}" y="${g-62}" width="5" height="20" rx="2" fill="#7F98A6"/>`;
+ s+=`<text x="${ex}" y="${g-H+16}" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-weight="600" font-size="11" letter-spacing="2" fill="#8C9CA4">DC-01</text>`;
+ const n=Math.round((R-L-80)/70);for(let k=0;k<=n;k++){const x=L+40+k*((R-L-80)/n);if(Math.abs(x-ex)>110)s+=blink(x,g-H+12,k,3.2)}
+ return s};
+const S={
+/* A: one bigger block, centered, roof chillers only toward the ends so the middle stays under the link */
+"A":()=>{let s=bg();const g=b+14,L=250,R=1350,H=190;
+ s+=block(L,R,H,g,800);
+ [L+24,L+132,R-236,R-128].forEach(x=>s+=chiller(x,g-H-38,104));
+ s+=gen(1378,g+4)+gen(1490,g+4);
+ s+=pp(905,g+26,{p:"walk",c:"#41608A",k:"#8A5A3B",s:.78})+FX.ytree(130,b+18,.8,MT)+FX.bush(310,b+20,.8,"#8DBBA2","#9CC7AE");
+ return {svg:s,ty:440,fx:900}},
+/* B: the wall runs past both edges of the screen, so it reads as right across the lawn */
+"B":()=>{let s=bg();const g=b+16,L=-60,R=1660,H=196;
+ s+=block(L,R,H,g,800);
+ [80,200,320,1180,1300,1420].forEach(x=>s+=chiller(x,g-H-38,104));
+ s+=gen(1150,g+6)+gen(1262,g+6);
+ s+=pp(640,g+28,{p:"walk",c:"#41608A",k:"#8A5A3B",s:.8,f:-1})+FX.ytree(1500,b+22,.74,MT)+FX.bush(370,b+24,.85,"#8DBBA2","#9CC7AE")+FX.bush(470,b+26,.7,"#7FB396","#8DBBA2");
+ return {svg:s,ty:440,fx:900}}
+};
+if(S[V])AREAS_FS[0]=S[V];
+})();
+
 
 
 /* ---- Stealth variants (window.STV: a dusk constellation, b movie night, c lanterns) ---- */
@@ -1820,7 +1877,7 @@ document.addEventListener("DOMContentLoaded",()=>{const v=window.STV;if(!v)retur
    if(ld&&window.STL==="4"){ld.innerHTML=`<span class="row"><b>Experiment</b><span>Gave up on privacy and poured nearly every thought and feeling into AI.</span></span><span class="row"><b>Conclusion</b><span>Our lives are the next training data, most likely involuntarily.</span></span><span class="row"><b>Solution</b><span>A personable AI that meets you with empathy and intention for living rather than doing.</span></span>`}
    else if(ld)ld.innerHTML=window.STL==="1"?`${A} <span class="ar">→</span> now building ${B}`:window.STL==="2"?`<span class="ln1">${A}.</span><span class="ln2">Now building ${B}</span>`:`<span class="row"><b>Then</b><span>${A}.</span></span><span class="row"><b>Now</b><span>Building ${B}</span></span>`}
   if(window.STY==="7"||window.STY==="9"){const k=l.querySelector(".kick");if(k)k.textContent="Founder · Stealth · 2026";const h=l.querySelector("h2");if(h)h.remove()}
-  if(window.STY&&"123".includes(window.STY)){r.remove();l.insertAdjacentHTML("beforeend",`<a class="cl" href="#" onclick="event.preventDefault()" aria-label="A year in conversations, coming soon"><b>A year in conversations</b>14,981 messages · 66 topics · Coming soon ↗</a>`)}else r.innerHTML=`<a class="cst" href="#" onclick="event.preventDefault()" aria-label="A year in conversations, coming soon"><svg viewBox="0 0 520 330" role="img" aria-hidden="true">${CONST(520,330,7,{n:420,blob:.1})}</svg><span><b>A year in conversations</b><em>14,981 messages · <i>Coming soon ↗</i></em></span></a>`}
+  if(window.STY&&"123".includes(window.STY)){r.remove();l.insertAdjacentHTML("beforeend",`<a class="cl" href="#" onclick="event.preventDefault()" aria-label="A year in conversations"><b>A year in conversations</b>14,981 messages · 66 topics ↗</a>`)}else r.innerHTML=`<a class="cst" href="#" onclick="event.preventDefault()" aria-label="A year in conversations"><svg viewBox="0 0 520 330" role="img" aria-hidden="true">${CONST(520,330,7,{n:420,blob:.1})}</svg><span><b>A year in conversations</b><em>14,981 messages</em><span class="ycl">Explore <span>↗</span></span></span></a>`}
 });
 
 /* Stealth layout 8: anchor the text to the logo's left edge and center the constellation over the house, clear of the roof */
@@ -2305,6 +2362,51 @@ document.addEventListener("DOMContentLoaded",()=>{const v=window.CSV;if(!"def".i
  r.insertAdjacentHTML("beforeend",'<p class="fine">Stage mapping is a draft. Client logos are placeholders.</p>');
 });
 
+window.HSV="3";
+/* About house, simplified. window.HSV: 1 fewer details, 2 flat shapes. Same layout, characters and walk-off as ABOUTS.porch. */
+(function(){if(typeof ABOUTS==="undefined"||!window.HSV)return;
+const V=window.HSV;
+const C={wall:"#DFF1EA",roof:"#41608A",roofD:"#2E4A6B",door:"#FF6D5A",trim:"#FFFFFF",glass:"#BFE3F3",deck:"#8A5A3B",deckT:"#A87449",bench:"#C9573F"};
+function house(cx,b){const w=180,top=b-220,pk=b-352;let s=`<ellipse cx="${cx}" cy="${b+6}" rx="${w+70}" ry="16" fill="#2F5E4A" opacity=".18"/>`;
+ if(V==="3"){s+=`<rect x="${cx+86}" y="${pk+40}" width="34" height="110" fill="${C.roofD}"/><rect x="${cx+80}" y="${pk+32}" width="46" height="12" rx="3" fill="#24405F"/>`;
+  s+=`<rect x="${cx-w}" y="${top}" width="${2*w}" height="220" fill="${C.wall}"/>`;
+  s+=`<path d="M${cx-w-26} ${top+4}L${cx} ${pk}L${cx+w+26} ${top+4}Z" fill="${C.roof}"/><rect x="${cx-w-30}" y="${top-4}" width="${2*w+60}" height="14" rx="4" fill="${C.roofD}"/>`;
+  s+=`<circle cx="${cx}" cy="${pk+70}" r="20" fill="${C.trim}"/><circle cx="${cx}" cy="${pk+70}" r="14" fill="${C.glass}"/><path d="M${cx} ${pk+56}V${pk+84}M${cx-14} ${pk+70}H${cx+14}" stroke="${C.trim}" stroke-width="3"/>`;
+  [cx-148,cx+68].forEach((x,i)=>{const t=b-182,h=82;s+=`<rect x="${x-14}" y="${t}" width="14" height="${h}" rx="2" fill="#5FB8A0"/><rect x="${x+80}" y="${t}" width="14" height="${h}" rx="2" fill="#5FB8A0"/><rect x="${x}" y="${t}" width="80" height="${h}" rx="3" fill="${C.trim}"/><rect x="${x+6}" y="${t+6}" width="68" height="${h-12}" rx="2" fill="${C.glass}"/><path d="M${x+40} ${t+6}V${t+h-6}M${x+6} ${t+h/2}H${x+74}" stroke="${C.trim}" stroke-width="5"/>`
+   +(i?"":`<rect x="${x-6}" y="${t+h}" width="92" height="12" rx="3" fill="${C.roof}"/>`+[0,1,2].map(k=>`<circle cx="${x+16+k*24}" cy="${t+h-2}" r="8" fill="${["#FF8A72","#FFC84A","#FF8A72"][k]}"/>`).join(""))});
+  s+=`<rect x="${cx-36}" y="${b-190}" width="72" height="172" rx="6" fill="${C.door}"/><rect x="${cx-24}" y="${b-176}" width="48" height="34" rx="4" fill="${C.glass}" opacity=".9"/><circle cx="${cx+24}" cy="${b-96}" r="5" fill="#FFC84A"/>`;
+  s+=`<rect x="${cx-w-4}" y="${b-18}" width="${2*w+8}" height="20" fill="#C9B48E"/>`;
+  return s}
+ if(V==="1")s+=`<rect x="${cx+86}" y="${pk+40}" width="34" height="110" fill="${C.roofD}"/>`;
+ s+=`<rect x="${cx-w}" y="${top}" width="${2*w}" height="220" fill="${C.wall}"/>`;
+ s+=`<path d="M${cx-w-26} ${top+4}L${cx} ${pk}L${cx+w+26} ${top+4}Z" fill="${C.roof}"/>`;
+ if(V==="1")s+=`<rect x="${cx-w-30}" y="${top-4}" width="${2*w+60}" height="12" rx="4" fill="${C.roofD}"/><circle cx="${cx}" cy="${pk+70}" r="17" fill="${C.trim}"/><circle cx="${cx}" cy="${pk+70}" r="11" fill="${C.glass}"/>`;
+ [cx-148,cx+68].forEach(x=>{s+=V==="1"?`<rect x="${x}" y="${b-176}" width="80" height="88" rx="3" fill="${C.trim}"/><rect x="${x+7}" y="${b-169}" width="66" height="74" rx="2" fill="${C.glass}"/><path d="M${x+40} ${b-169}V${b-95}" stroke="${C.trim}" stroke-width="5"/>`
+  :`<rect x="${x+4}" y="${b-172}" width="72" height="80" rx="4" fill="${C.glass}"/>`});
+ s+=`<rect x="${cx-36}" y="${b-190}" width="72" height="172" rx="6" fill="${C.door}"/>`+(V==="1"?`<circle cx="${cx+22}" cy="${b-96}" r="5" fill="#FFC84A"/>`:"");
+ s+=`<rect x="${cx-w-4}" y="${b-18}" width="${2*w+8}" height="20" fill="#C9B48E"/>`;
+ return s}
+ABOUTS.porchS=function(cx,tx){const b=GB.base,sun=[180,140];let s=`<defs>${FX.sky("a2s","#7CC6EE","#CFEDFA","#F4FAF6")}${FX.lawnG("a2g","#93CFAE","#6DB28F")}</defs><rect width="1600" height="900" fill="url(#a2s)"/>`+FX.sun(sun[0],sun[1],48)+FX.cloud(560,150,.9,.9)+FX.cloud(1300,110,1.1,.85,"drift d2")+FX.cloud(980,250,.6,.7,"drift d3");
+ {const ft=FX.farTree;if(V==="3")FX.farTree=()=>"";s+=FX.ground("a2g",{far:"#D5EADD"});FX.farTree=ft}
+ s+=""+FX.ytree(tx,b+20,.82,["#3F7A61","#4E8F72","#5FA383"]);
+ s+=house(cx,b);
+ /* porch: deck, roof, posts; version 1 keeps a solid rail and two steps, version 2 drops them */
+ s+=`<rect x="${cx-206}" y="${b-32}" width="412" height="26" fill="${C.deck}"/>`+(V!=="2"?`<rect x="${cx-206}" y="${b-34}" width="412" height="6" rx="2" fill="${C.deckT}"/>`:"");
+ s+=`<path d="M${cx-216} ${b-196}H${cx+216}L${cx+200} ${b-214}H${cx-200}Z" fill="${C.roof}"/>`+(V!=="2"?`<rect x="${cx-216}" y="${b-198}" width="432" height="10" fill="${C.roofD}"/>`:"");
+ (V==="3"?[-200,-49,39,192]:V!=="2"?[-200,-60,52,192]:[-200,192]).forEach(d=>s+=`<rect x="${cx+d}" y="${b-188}" width="10" height="158" fill="${C.trim}"/>`);
+ if(V==="1")s+=`<rect x="${cx-200}" y="${b-82}" width="140" height="44" rx="3" fill="${C.trim}" opacity=".9"/>`;
+ if(V==="3"){s+=`<rect x="${cx-200}" y="${b-84}" width="152" height="6" fill="${C.trim}"/>`;for(let x=cx-188;x<cx-50;x+=23)s+=`<rect x="${x}" y="${b-80}" width="6" height="48" fill="${C.trim}"/>`}
+ s+=V==="3"?`<rect x="${cx+190}" y="${b-30}" width="60" height="12" fill="${C.deckT}"/><rect x="${cx+200}" y="${b-18}" width="66" height="12" fill="${C.deck}"/><rect x="${cx+210}" y="${b-6}" width="72" height="12" fill="${C.deckT}"/>`:V==="1"?`<rect x="${cx+190}" y="${b-22}" width="66" height="14" fill="${C.deckT}"/><rect x="${cx+204}" y="${b-8}" width="74" height="14" fill="${C.deck}"/>`:`<rect x="${cx+196}" y="${b-18}" width="76" height="18" fill="${C.deckT}"/>`;
+ s+=`<path d="M${cx+230} ${b+6}H${cx+300}L${cx+330} ${GB.walk}H${cx+240}Z" fill="#E6DCC8"/>`;
+ /* bench: seat, back, two legs */
+ s+=`<rect x="${cx+58}" y="${b-84}" width="128" height="12" rx="4" fill="${C.bench}"/><rect x="${cx+64}" y="${b-72}" width="8" height="40" fill="${C.deck}"/><rect x="${cx+172}" y="${b-72}" width="8" height="40" fill="${C.deck}"/>`+(V==="1"?`<rect x="${cx+60}" y="${b-130}" width="124" height="10" rx="4" fill="${C.bench}"/>`:"");
+ s+=FX.bush(cx-250,b+10,1);
+ s+=BOX(cx+62,b-84+35,FX.mug2,"pa")+`<g class="pa">`+FX.dogLie(cx-6,b-34,.7,true)+`<text class="rise" x="${cx+50}" y="${b-90}" font-family="Gabarito,sans-serif" font-weight="800" font-size="20" fill="#5F7F86">z</text></g>`;
+ s+=BOX(cx+340,GB.walk+14,FX.stand2,"pb")+`<g class="pb">`+FX.dogSit(cx+470,GB.walk+26,.7)+`</g>`;
+ return {svg:s,gy:GB.gy,xr:cx+340,wk:W2,fx:cx+140,txt:{x0:820,x1:1500,y1:770,mob:420,align:"left"}}};
+ABOUTS.sc_sign=()=>Object.assign(ABOUTS.porchS(430,150),{fx:innerWidth<760?570:800,txt:{hl:224,x0:820,x1:1340,y0:110,y1:676,mob:430,em:17}});
+})();
+
 const END=ENDS.contact;const START=ABOUTS.sc_sign;const EX=START?.4:0;
 const ZONES={sky:i=>i===4?END.sky:SETS.playful.sky(i),far:(i,U)=>i===4?END.far(U):SETS.playful.far(i,U),near:(i,U)=>i===4?END.near(U):SETS.playful.near(i,U)+(i===3?K.end(U,END.sign):"")};
 </script>
@@ -2407,7 +2509,7 @@ function frame(){
     rider.style.left=(wxw-cam)+"px";
     {const fa=!!window.FULL&&sa>=0&&sa<=3;stage.classList.toggle("full",fa);
      if(fa){const H0=innerHeight,vis=900*W/H0;if(AFd!==sa||AFw!==W||AFh!==H0){AFd=sa;AFw=W;AFh=H0;AF=AREAS_FS[sa]();AF.vx=vis<1600?Math.max(0,Math.min(1600-vis,(AF.fx||800)-vis/2)):0;const vb=vis<1600?`${AF.vx} 0 ${vis} 900`:"0 0 1600 900";
-       $("areasvg").innerHTML=`<svg viewBox="${vb}" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">${AF.svg}<g id="aw"><svg viewBox="0 0 110 100" overflow="visible" width="178" height="162">${WALK_SVG}</svg></g></svg>`;legs=[...document.querySelectorAll(".lg")];
+       $("areasvg").innerHTML=`<svg viewBox="${vb}" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">${AF.svg}<g id="aw"><svg viewBox="0 0 110 100" overflow="visible" width="178" height="162">${WALK_SVG}</svg></g></svg>`;legs=[...document.querySelectorAll("svg .lg")];
        const sc=Math.max(W/1600,H0/900);$("panes").style.bottom=Math.max(0,(900-AF.ty+10)*sc)+"px";fit()}
        const vl=vis<1600?AF.vx:0,vr=vl+Math.min(vis,1600),ax=vl+10+f*(vr-vl+20),bk=rider.classList.contains("back");
        $("aw").setAttribute("transform",`translate(${ax} ${GB.gy-162})`+(bk?" translate(178 0) scale(-1 1)":""))}
