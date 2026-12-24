@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandler, transitions 3: light up and arrive</title>
+<title>Chandler, sign 4: lower sign, short posts</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -782,7 +782,8 @@ new MutationObserver(()=>{const t=Math.round(parseFloat(d.style.left)/20);if(isN
  const from=reached,n=Math.abs(t-from)||1,dir=t>from?1:-1;
  for(let k=1;k<=Math.abs(t-from);k++)T.push(setTimeout(()=>{reached=from+dir*k;paint()},60+540*k/n));
  if(t<from){reached=from;}
- T.push(setTimeout(()=>{reached=t;arrived=true;paint()},620));paint()}).observe(d,{attributes:true,attributeFilter:["style"]})});</script></head>
+ T.push(setTimeout(()=>{reached=t;arrived=true;paint()},620));paint()}).observe(d,{attributes:true,attributeFilter:["style"]})});</script><style id="post">html[data-abs] body .s1 .wrap{transform:translateY(3.5em)}
+html[data-abs] body .s1 .wrap::before,html[data-abs] body .s1 .wrap::after{height:5.07em!important;width:.55em!important}</style></head>
 <body>
 <nav class="nav" id="nav"><a class="logo" href="#top" data-go="-1">chandler<i>.</i></a><div class="trail" id="trail"><i class="tl" id="tl"></i><i class="tf" id="tf"></i><a class="st cap" href="#top" data-go="-1"><b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.2L8 3l6 5.2V14h-4v-3.6H6V14H2z" fill="currentColor"/></svg></b><span>About</span></a><a class="st" href="#c0" data-go="0"><b></b><span>Data & AI</span></a><a class="st" href="#c1" data-go="1"><b></b><span>Stealth</span></a><a class="st" href="#c2" data-go="2"><b></b><span>Sparkball</span></a><a class="st" href="#c3" data-go="3"><b></b><span>Consulting</span></a><a class="st cap" href="#c4" data-go="4"><b><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="3.6" width="12.4" height="9.2" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.6 4.6L8 8.6l5.4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></b><span>Contact</span></a><span class="dot" id="dot"><img src="assets/max.png" alt=""></span></div></nav>
 
@@ -2427,7 +2428,7 @@ ABOUTS.porchS=function(cx,tx){const b=GB.base,sun=[180,140];let s=`<defs>${FX.sk
  s+=`<path d="M${cx+230} ${b+6}H${cx+300}L${cx+330} ${GB.walk}H${cx+240}Z" fill="#E6DCC8"/>`;
  /* bench: seat, back, two legs */
  s+=`<rect x="${cx+58}" y="${b-84}" width="128" height="12" rx="4" fill="${C.bench}"/><rect x="${cx+64}" y="${b-72}" width="8" height="40" fill="${C.deck}"/><rect x="${cx+172}" y="${b-72}" width="8" height="40" fill="${C.deck}"/>`+(V==="1"?`<rect x="${cx+60}" y="${b-130}" width="124" height="10" rx="4" fill="${C.bench}"/>`:"");
- s+=FX.bush(cx-250,b+10,1);
+
  s+=BOX(cx+62,b-84+35,FX.mug2,"pa")+`<g class="pa">`+FX.dogLie(cx-6,b-34,.7,true)+`<text class="rise" x="${cx+50}" y="${b-90}" font-family="Gabarito,sans-serif" font-weight="800" font-size="20" fill="#5F7F86">z</text></g>`;
  s+=BOX(cx+340,GB.walk+14,FX.stand2,"pb")+`<g class="pb">`+FX.dogSit(cx+470,GB.walk+26,.7)+`</g>`;
  return {svg:s,gy:GB.gy,xr:cx+340,wk:W2,fx:cx+140,txt:{x0:820,x1:1500,y1:770,mob:420,align:"left"}}};
