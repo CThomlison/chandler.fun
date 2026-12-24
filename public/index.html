@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandler, sign 4: lower sign, short posts</title>
+<title>Chandler, text fits wide screens</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Gabarito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -16,27 +16,27 @@ img,video{max-width:100%;display:block}
 a{color:inherit}
 h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;line-height:1;margin:0}
 p{margin:0}
-.nav{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;gap:4px;padding:12px max(4vw,16px);background:rgba(255,255,255,.86);backdrop-filter:blur(8px)}
+.nav{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;gap:4px;padding:12px max(min(4vw,7.11vh),16px);background:rgba(255,255,255,.86);backdrop-filter:blur(8px)}
 .logo{font:800 24px Gabarito,sans-serif;text-decoration:none;margin-right:auto}
 .logo i{font-style:normal;color:var(--gold)}
 .nav a.l{padding:10px 12px;border-radius:999px;text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center;color:var(--soft)}
 .nav a.l.on{color:var(--ink);background:var(--pale)}
 .hi{padding:10px 18px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;min-height:44px;display:flex;align-items:center;margin-left:6px}
-.hero{min-height:100vh;display:flex;align-items:center;padding:100px max(6vw,16px) calc(var(--sh) + 40px)}
-.hero .wrap{max-width:1200px;margin:0 auto;width:100%;display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,56px);align-items:center}
+.hero{min-height:100vh;display:flex;align-items:center;padding:100px max(min(6vw,10.7vh),16px) calc(var(--sh) + 40px)}
+.hero .wrap{max-width:1200px;margin:0 auto;width:100%;display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,min(4vw,7.11vh),56px);align-items:center}
 .hero img{width:clamp(110px,14vw,180px);aspect-ratio:1;border-radius:50%;border:6px solid var(--gold)}
-.hero h1{font-size:clamp(52px,8vw,120px);font-weight:900;letter-spacing:-.025em}
+.hero h1{font-size:clamp(52px,min(8vw,14.2vh),120px);font-weight:900;letter-spacing:-.025em}
 .hero h1 i,.ch h2 i{font-style:normal;color:var(--gold)}
-.hero p{font-size:clamp(19px,1.6vw,24px);max-width:36ch;margin-top:14px;color:var(--body)}
+.hero p{font-size:clamp(19px,min(1.6vw,2.84vh),24px);max-width:36ch;margin-top:14px;color:var(--body)}
 .idx{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
 .idx a{text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;background:var(--pale);min-height:40px;display:flex;align-items:center;gap:8px}
 .idx a small{font-weight:600;color:var(--soft)}
-.ch{min-height:100vh;background:var(--tint);display:flex;align-items:center;padding:96px max(6vw,16px) calc(var(--sh) + 40px)}
-.ch .wrap{max-width:1200px;margin:0 auto;width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,64px);align-items:start}
-.num{font:900 clamp(40px,4vw,64px)/1 Gabarito,sans-serif;color:var(--gold)}
+.ch{min-height:100vh;background:var(--tint);display:flex;align-items:center;padding:96px max(min(6vw,10.7vh),16px) calc(var(--sh) + 40px)}
+.ch .wrap{max-width:1200px;margin:0 auto;width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,min(4vw,7.11vh),64px);align-items:start}
+.num{font:900 clamp(40px,min(4vw,7.11vh),64px)/1 Gabarito,sans-serif;color:var(--gold)}
 .kick{font-weight:700;color:#C47F12;font-size:16px;margin-bottom:8px}
-.ch h2{font-size:clamp(52px,6vw,104px);font-weight:900;letter-spacing:-.025em;margin-bottom:16px}
-.lead{font-size:clamp(19px,1.4vw,24px);line-height:1.42;max-width:30ch}
+.ch h2{font-size:clamp(52px,min(6vw,10.7vh),104px);font-weight:900;letter-spacing:-.025em;margin-bottom:16px}
+.lead{font-size:clamp(19px,min(1.4vw,2.49vh),24px);line-height:1.42;max-width:30ch}
 .rows div{display:grid;grid-template-columns:5.6em 1fr;gap:14px;padding:14px 0;border-top:1px solid #DCE3E6}
 .rows div:last-child{border-bottom:1px solid #DCE3E6}
 .rows b{font:800 20px Gabarito,sans-serif}
@@ -51,14 +51,14 @@ p{margin:0}
 .vid video{width:100%;height:100%;object-fit:cover}
 .nums{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
 .nums div{font-size:14px;color:var(--soft);line-height:1.25}
-.nums b{display:block;font:800 clamp(22px,1.8vw,30px) Gabarito,sans-serif;color:var(--ink)}
+.nums b{display:block;font:800 clamp(22px,min(1.8vw,3.2vh),30px) Gabarito,sans-serif;color:var(--ink)}
 .cta{display:inline-flex;align-items:center;margin-top:18px;font-weight:700;background:var(--ink);color:#fff;text-decoration:none;padding:12px 18px;border-radius:12px;min-height:44px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .chips span{font:500 13.5px "IBM Plex Mono",monospace;background:#fff;color:var(--body);padding:6px 12px;border-radius:999px;border:1px solid #CFE0EA}
 .fine{font-size:13px;color:var(--soft);margin-top:10px}
-.foot{background:var(--gold);color:var(--navy);padding:clamp(56px,8vw,110px) max(5vw,16px)}
+.foot{background:var(--gold);color:var(--navy);padding:clamp(56px,min(8vw,14.2vh),110px) max(min(5vw,8.89vh),16px)}
 .in{max-width:1200px;margin:0 auto}
-.foot h2{font-size:clamp(44px,6vw,84px);margin-bottom:24px}
+.foot h2{font-size:clamp(44px,min(6vw,10.7vh),84px);margin-bottom:24px}
 .links{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
 .links a,.links button{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:18px 22px;border-radius:16px;background:#fff;text-decoration:none;font:600 17px "Albert Sans",sans-serif;color:var(--ink);border:0;cursor:pointer;min-height:44px;text-align:left}
 .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px;margin-top:40px}
@@ -85,7 +85,7 @@ html{scroll-behavior:auto}
 .track{position:relative}
 .stage{position:sticky;top:0;height:100vh;overflow:hidden;background:var(--bg,#fff);transition:background-color .7s}
 .panes{position:absolute;left:0;right:0;top:var(--nh,68px);bottom:var(--sh);z-index:2}
-.pane.ch,.pane.hero{position:absolute;inset:0;min-height:0;display:flex;align-items:center;padding:16px max(5vw,16px);background:none}
+.pane.ch,.pane.hero{position:absolute;inset:0;min-height:0;display:flex;align-items:center;padding:16px max(min(5vw,8.89vh),16px);background:none}
 .pane .wrap{transform-origin:50% 50%}
 .hint{margin-top:22px;font:500 13px "IBM Plex Mono",monospace;color:var(--soft)}
 .strip{position:absolute;left:0;right:0;bottom:0;height:var(--sh);z-index:3;overflow:hidden;background:linear-gradient(var(--s1,#061A21),var(--s2,#1D4A57))}
@@ -93,7 +93,7 @@ html{scroll-behavior:auto}
 .fz,.nz{position:absolute;top:0;bottom:0}
 .fz{left:0;right:0;will-change:transform,opacity}
 #near{position:absolute;top:0;bottom:0;will-change:transform;z-index:2}
-.rider{position:absolute;left:var(--wx);z-index:5;bottom:calc(var(--sh)*.12);width:clamp(52px,4.6vw,76px)}
+.rider{position:absolute;left:var(--wx);z-index:5;bottom:calc(var(--sh)*.12);width:clamp(52px,min(4.6vw,8.18vh),76px)}
 .rider svg{display:block;width:100%;height:auto;overflow:visible}
 .rider.back svg{transform:scaleX(-1)}
 .nav{background:rgba(255,255,255,.9)}
@@ -114,8 +114,8 @@ html{scroll-behavior:auto}
 .stage{transition:none}
 .pane{visibility:hidden}.pane.on{visibility:visible}
 #wipe{position:absolute;inset:0;z-index:20;background:#0A2833;visibility:hidden;clip-path:circle(0 at 50% 50%);display:grid;place-items:center;text-align:center;color:#E7F4F1}
-#wipe small{display:block;font:500 clamp(13px,1.2vw,16px) "IBM Plex Mono",monospace;color:var(--lift);letter-spacing:.12em;margin-bottom:10px}
-#wipe b{display:block;font:900 clamp(56px,9vw,140px)/.95 Gabarito,sans-serif;letter-spacing:-.03em}
+#wipe small{display:block;font:500 clamp(13px,min(1.2vw,2.13vh),16px) "IBM Plex Mono",monospace;color:var(--lift);letter-spacing:.12em;margin-bottom:10px}
+#wipe b{display:block;font:900 clamp(56px,min(9vw,16vh),140px)/.95 Gabarito,sans-serif;letter-spacing:-.03em}
 #wipe b i{font-style:normal;color:var(--gold)}
 .ld{display:flex;gap:8px;justify-content:center;margin-top:22px}
 .ld i{width:10px;height:10px;border-radius:2px;background:var(--gold);animation:ld .9s infinite}
@@ -155,7 +155,7 @@ html{scroll-behavior:auto}
 #fin .msg{position:absolute;left:0;right:0;top:calc(var(--nh) + 4vh);z-index:2;text-align:center;opacity:0;transform:translateY(10px);transition:opacity .6s .2s,transform .6s .2s}
 #fin.rest .msg{opacity:1;transform:none}
 #fin .msg .lk{justify-content:center}
-#fin h2{font-size:clamp(44px,5vw,80px);font-weight:900;letter-spacing:-.025em;margin:0}
+#fin h2{font-size:clamp(44px,min(5vw,8.89vh),80px);font-weight:900;letter-spacing:-.025em;margin:0}
 #fin h2 i{font-style:normal;color:var(--gold)}
 @media(max-width:900px){.lk a,.lk button{font-size:14px;min-height:40px;padding:6px 12px}#fin h2{font-size:44px}}
 
@@ -170,8 +170,8 @@ html{scroll-behavior:auto}
 #start[data-p="c"] .pa,#start[data-p="c"] .pb{opacity:0}
 .pane.hero{padding:10px 0!important}
 .pane.hero .wrap{display:block;max-width:none;margin:0;width:100%}
-.hero h1{font-size:clamp(46px,5vw,78px)}
-.hero p{font-size:clamp(17px,1.3vw,20px);max-width:44ch;margin-top:14px;color:var(--body)}
+.hero h1{font-size:clamp(46px,min(5vw,8.89vh),78px)}
+.hero p{font-size:clamp(17px,min(1.3vw,2.31vh),20px);max-width:44ch;margin-top:14px;color:var(--body)}
 .hero .hint{font:500 13px "IBM Plex Mono",monospace;color:var(--soft);margin-top:18px}
 .ab1{justify-content:center}.ab1 .wrap{text-align:center}.ab1 p{margin-left:auto;margin-right:auto;max-width:52ch}.ab1 .lk{justify-content:center}
 .ab2 .who{display:flex;align-items:center;gap:18px}.ab2 img{width:84px!important;border-width:4px!important}
@@ -208,21 +208,21 @@ a.mx{display:inline-block;margin-left:8px;font:600 14px "Albert Sans",sans-serif
 .mail .tip::after{content:"";position:absolute;left:50%;top:100%;margin-left:-5px;border:5px solid transparent;border-top-color:#0A2833}.mail.tp .tip{opacity:1;transform:translate(-50%,0)}
 /* 1 card */
 .g1 .wrap{background:#fff;border-radius:20px;padding:28px 30px 26px;box-shadow:0 14px 40px rgba(10,40,51,.14);max-width:540px!important}
-.g1 .who img{width:64px!important}.g1 h1{font-size:clamp(30px,2.6vw,40px)!important;letter-spacing:-.02em}
+.g1 .who img{width:64px!important}.g1 h1{font-size:clamp(30px,min(2.6vw,4.62vh),40px)!important;letter-spacing:-.02em}
 .g1 .sub{margin:4px 0 0!important;font:500 13px "IBM Plex Mono",monospace!important;color:var(--soft)!important}
 .g1 .intro{font-size:17px!important;color:#24454D!important;margin-top:18px!important;max-width:none!important}
 .g1 dl{margin-top:16px}.g1 dl div{display:grid;grid-template-columns:118px 1fr;gap:12px;padding:9px 0;border-top:1px solid #E6ECEE}
 .g1 dt{font-size:14px;color:var(--soft)}.g1 dd{font-size:15.5px;font-weight:600;color:var(--ink)}
 /* 2 panel */
-.pane.hero.g2{background:#FFF8EC;box-shadow:-1px 0 0 rgba(15,48,56,.08);padding:0 clamp(24px,3.4vw,56px)!important}
+.pane.hero.g2{background:#FFF8EC;box-shadow:-1px 0 0 rgba(15,48,56,.08);padding:0 clamp(24px,min(3.4vw,6.04vh),56px)!important}
 .g2 .eyebrow{font:600 12px "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#C47F12;margin:0 0 14px!important}
-.g2 .who img{width:72px!important}.g2 h1{font-size:clamp(38px,3.6vw,54px)!important;line-height:.98}
+.g2 .who img{width:72px!important}.g2 h1{font-size:clamp(38px,min(3.6vw,6.4vh),54px)!important;line-height:.98}
 .g2 .intro{font-size:19px!important;color:#24454D!important;margin-top:18px!important;max-width:30ch!important;line-height:1.45}
 .g2 dl{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;margin-top:26px}
 .g2 dl div:last-child{grid-column:1/-1}
 .g2 dt{font-size:13px;color:var(--soft);margin-bottom:2px}.g2 dd{font-size:16px;font-weight:600;color:var(--ink);line-height:1.35}
 /* 3 tiles */
-.g3 .who img{width:58px!important}.g3 h1{font-size:clamp(34px,3.2vw,48px)!important;background:rgba(255,255,255,.88);padding:10px 16px;border-radius:14px;letter-spacing:-.02em}
+.g3 .who img{width:58px!important}.g3 h1{font-size:clamp(34px,min(3.2vw,5.69vh),48px)!important;background:rgba(255,255,255,.88);padding:10px 16px;border-radius:14px;letter-spacing:-.02em}
 .g3 .intro{background:rgba(255,255,255,.88);padding:12px 16px;border-radius:14px;font-size:17px!important;color:#24454D!important;margin-top:10px!important;max-width:none!important;display:inline-block}
 .g3 dl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 .g3 dl div{background:rgba(255,255,255,.88);border-radius:14px;padding:11px 14px}.g3 dl div:last-child{grid-column:1/-1}
@@ -245,7 +245,7 @@ a.mx{display:inline-block;margin-left:8px;font:600 14px "Albert Sans",sans-serif
 .wc{position:relative;z-index:2}
 .ws-preview{place-items:start center!important}.ws-preview .wc{margin-top:16vh}
 .ws-level .wc{background:#fff;color:#0F3038;padding:34px 48px 26px;border-radius:24px;box-shadow:0 20px 50px rgba(10,40,51,.18);margin-top:-14vh}
-.ws-level .wc small{color:#B06F0C!important}.ws-level .wc b{font-size:clamp(48px,6.5vw,100px)!important}
+.ws-level .wc small{color:#B06F0C!important}.ws-level .wc b{font-size:clamp(48px,min(6.5vw,11.6vh),100px)!important}
 .wr{margin:10px 0 0;font:600 17px "Albert Sans",sans-serif;color:#3D5A62}
 .mt::before{background:rgba(15,48,56,.2)!important}.dk .mt::before,.ws-level .mt::before{background:rgba(15,48,56,.2)!important}.dk:not(.ws-level) .mt::before{background:rgba(243,247,246,.3)!important}
 .mt i{background:#fff!important}
@@ -448,10 +448,10 @@ html[data-sby] #c2 h2{margin:0}
 .sys span{font-size:13px;color:#4C6970}.sys b{display:block;font:800 26px/1.05 Gabarito,sans-serif;color:#0A2833}
 .sy-l{text-align:center;max-width:640px;margin:0 auto}
 .sy-l .kick{color:#FFC84A;justify-content:center}
-.sy-l h2{color:#fff;font-size:clamp(64px,7.4vw,118px)!important;line-height:.95;text-shadow:0 6px 30px rgba(10,40,51,.6)}
+.sy-l h2{color:#fff;font-size:clamp(64px,min(7.4vw,13.2vh),118px)!important;line-height:.95;text-shadow:0 6px 30px rgba(10,40,51,.6)}
 .sy-l .lead{color:#E7F4F1;margin:.5em auto 0;max-width:30em;text-shadow:0 2px 12px rgba(10,40,51,.7)}
 .sy-l .sys{justify-content:center}.sy-l .sys span{color:#BFD9E3}.sy-l .sys b{color:#fff}
-html[data-sbs] .sy-l{max-width:min(580px,39vw)}html[data-sbs] .sy-l h2{font-size:clamp(54px,6vw,94px)!important}html[data-sbs] .sy-l .lead{max-width:34em;font-size:.9em;margin-top:.35em}html[data-sbs] .sy-l .tbtn{margin-top:14px}html[data-sbs] .sy-l .sys{margin-top:10px}
+html[data-sbs] .sy-l{max-width:min(580px,39vw)}html[data-sbs] .sy-l h2{font-size:clamp(54px,min(6vw,10.7vh),94px)!important}html[data-sbs] .sy-l .lead{max-width:34em;font-size:.9em;margin-top:.35em}html[data-sbs] .sy-l .tbtn{margin-top:14px}html[data-sbs] .sy-l .sys{margin-top:10px}
 html[data-sbt] .sy-l{display:none}
 html[data-sbt] #panes{pointer-events:none}html[data-sbt] #panes>*{pointer-events:auto}html[data-sbt] #panes>#c2{pointer-events:none}
 .sct{position:relative;width:100%;height:100%;box-sizing:border-box;padding:34px 40px;font-family:"Albert Sans",sans-serif;color:#fff}
@@ -490,7 +490,7 @@ html[data-sbt] #panes{pointer-events:none}html[data-sbt] #panes>*{pointer-events
 #trm .x:focus-visible,#trm .yt:focus-visible,#trm .op:focus-visible{outline:3px solid #FFC84A;outline-offset:3px}
 #trm .op{display:inline-block;margin-top:12px;color:#CFE3E8;font:600 13px/1.4 "Albert Sans",sans-serif;text-decoration:none}#trm .op:hover{color:#FFC84A}
 .sy-m{max-width:min(28em,36vw)}
-.sy-m h2{font-size:clamp(60px,6vw,96px)!important;line-height:.95}
+.sy-m h2{font-size:clamp(60px,min(6vw,10.7vh),96px)!important;line-height:.95}
 .sy-m .lead{margin:.5em 0 0}
 .bcast{position:relative;width:100%;height:100%;font-family:"Albert Sans",sans-serif}
 .bcast .tbtn{position:absolute;top:20px;left:20px;margin:0;font-size:15px;padding:7px 15px 7px 7px}.bcast .tbtn i{width:24px;height:24px}
@@ -504,7 +504,7 @@ html[data-sbt] #panes{pointer-events:none}html[data-sbt] #panes>*{pointer-events
 html[data-sby=n] #panes{pointer-events:none}html[data-sby=n] #panes>*{pointer-events:auto}html[data-sby=n] #panes>#c2{pointer-events:none}
 @media(max-width:760px){.sy-l,.sy-m{display:none}.sy-ph{display:block}.sy-ph .clip{position:relative;margin-top:14px}.sy-ph .tbtn{position:absolute;left:10px;bottom:10px;margin:0;font-size:13px;padding:6px 12px 6px 6px}.sy-ph .tbtn i{width:22px;height:22px}.sy-ph .sys{justify-content:space-between;gap:10px}.sy-ph .sys b{font-size:22px}html[data-sby=n] #panes,html[data-sby=n] #panes>#c2{pointer-events:auto}}
 
-html[data-slr] #c1 .cst span{display:block;text-align:center;max-width:none!important;margin:.5em 0 0!important}html[data-slr] #c1 .cst b,html[data-slr] #c1 .cst em{display:block;text-align:center}html[data-slr] #c1 .cst b{margin-bottom:.2em}html[data-slr="C"] #c1 .cst{display:flex;flex-direction:column-reverse}html[data-slr="C"] #c1 .cst span{margin:0 0 .4em!important}html[data-sly][data-stl="4"] #c1 .lead{font-size:clamp(16px,1.05vw,20px)!important;max-width:none!important}html[data-stl="4"] #c1 .lead .row{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:1em;align-items:baseline}html[data-stl="4"] #c1 .lead .row+.row{margin-top:.7em}
+html[data-slr] #c1 .cst span{display:block;text-align:center;max-width:none!important;margin:.5em 0 0!important}html[data-slr] #c1 .cst b,html[data-slr] #c1 .cst em{display:block;text-align:center}html[data-slr] #c1 .cst b{margin-bottom:.2em}html[data-slr="C"] #c1 .cst{display:flex;flex-direction:column-reverse}html[data-slr="C"] #c1 .cst span{margin:0 0 .4em!important}html[data-sly][data-stl="4"] #c1 .lead{font-size:clamp(16px,min(1.05vw,1.87vh),20px)!important;max-width:none!important}html[data-stl="4"] #c1 .lead .row{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:1em;align-items:baseline}html[data-stl="4"] #c1 .lead .row+.row{margin-top:.7em}
 html[data-stl="4"] #c1 .lead .row b{font:700 .6em/1 "Albert Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#FFC84A}
 html[data-stl="4"] #c1 .lead .row:nth-child(1)>span{color:#BFD6DC}html[data-stl="4"] #c1 .lead .row:nth-child(2)>span{color:#E2EEF1}html[data-stl="4"] #c1 .lead .row:nth-child(3)>span{color:#fff;font-weight:600}
 html[data-sty="8"] #c1 .cst em{white-space:normal!important;text-wrap:balance}html[data-sty="8"] #c1 .cst span{max-width:30em;margin-left:auto;margin-right:auto}
@@ -515,8 +515,8 @@ html[data-stl="3"] #c1 .lead .row{display:grid;grid-template-columns:3.4em minma
 html[data-stl="3"] #c1 .lead .row b{font:700 .62em/1 "Albert Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#FFC84A;padding-top:.1em}html[data-stl="3"] #c1 .lead .row:first-child span{color:#BFD6DC}html[data-stl="3"] #c1 .lead .row+.row span{color:#fff;font-weight:600}
 
 html[data-sly] #c1 .kick{font-size:13px!important;letter-spacing:.08em}html[data-sly] #c1 h2{font-size:clamp(40px,min(3.3vw,6.6vh),64px)!important;margin:.12em 0 .32em!important}
-html[data-sly] #c1 .lead{line-height:1.55!important;color:#F1F7F8!important}html[data-sly="a"] #c1 .lead{font-size:clamp(18px,1.2vw,22px)!important}html[data-sly="b"] #c1 .lead{font-size:clamp(18px,1.28vw,23px)!important}html[data-sly="c"] #c1 .lead{font-size:clamp(19px,1.36vw,24px)!important}
-html[data-sly] #c1 .cst span{margin-top:.15em!important;font-size:clamp(14px,.9vw,16px)!important}html[data-sly] #c1 .cst b{font-size:clamp(17px,1.1vw,20px)!important}
+html[data-sly] #c1 .lead{line-height:1.55!important;color:#F1F7F8!important}html[data-sly="a"] #c1 .lead{font-size:clamp(18px,min(1.2vw,2.13vh),22px)!important}html[data-sly="b"] #c1 .lead{font-size:clamp(18px,min(1.28vw,2.28vh),23px)!important}html[data-sly="c"] #c1 .lead{font-size:clamp(19px,min(1.36vw,2.42vh),24px)!important}
+html[data-sly] #c1 .cst span{margin-top:.15em!important;font-size:clamp(14px,min(.9vw,1.6vh),16px)!important}html[data-sly] #c1 .cst b{font-size:clamp(17px,min(1.1vw,1.96vh),20px)!important}
 
 html[data-sty="8"] #c1 .kick::before{content:none!important}
 .cst em i{font-style:normal;color:#FFC84A}
@@ -530,21 +530,21 @@ html[data-sty="7"] #c1 .kick::before,html[data-sty="8"] #c1 .kick::before,html[d
 html[data-sty="7"] #c1 .wrap,html[data-sty="8"] #c1 .wrap,html[data-sty="9"] #c1 .wrap{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3em;align-items:center}
 html[data-sty="7"] #c1 .r,html[data-sty="8"] #c1 .r,html[data-sty="9"] #c1 .r{width:min(100%,480px);justify-self:end;margin-bottom:-24px}html[data-sty="7"] #c1 .cst,html[data-sty="8"] #c1 .cst,html[data-sty="9"] #c1 .cst{margin:0;max-width:none}
 html[data-sty="7"] #c1 .cst span,html[data-sty="8"] #c1 .cst span,html[data-sty="9"] #c1 .cst span{font-size:16px}html[data-sty="7"] #c1 .cst b,html[data-sty="8"] #c1 .cst b,html[data-sty="9"] #c1 .cst b{font-size:21px}
-html[data-sty="7"] #c1 .kick{font-size:15px!important;letter-spacing:.08em}html[data-sty="7"] #c1 .lead{margin-top:.7em;font-size:clamp(19px,1.55vw,26px)!important;line-height:1.5;color:#F4FAFB!important;max-width:24em}
-html[data-sty="8"] #c1 h2{font-size:clamp(44px,3.6vw,64px)!important;margin:.15em 0 .3em}html[data-sty="8"] #c1 .lead{font-size:clamp(18px,1.4vw,24px)!important;line-height:1.5;color:#F4FAFB!important;max-width:25em}
+html[data-sty="7"] #c1 .kick{font-size:15px!important;letter-spacing:.08em}html[data-sty="7"] #c1 .lead{margin-top:.7em;font-size:clamp(19px,min(1.55vw,2.76vh),26px)!important;line-height:1.5;color:#F4FAFB!important;max-width:24em}
+html[data-sty="8"] #c1 h2{font-size:clamp(44px,min(3.6vw,6.4vh),64px)!important;margin:.15em 0 .3em}html[data-sty="8"] #c1 .lead{font-size:clamp(18px,min(1.4vw,2.49vh),24px)!important;line-height:1.5;color:#F4FAFB!important;max-width:25em}
 html[data-sty="9"] #c1 .kick{font-size:14px!important;letter-spacing:.1em;display:flex;align-items:center;gap:0;white-space:pre}html[data-sty="9"] #c1 .kick::after{content:"";width:3em;height:2px;margin-left:.9em;background:#F2A93B}
-html[data-sty="9"] #c1 .lead{margin-top:.6em;font:700 clamp(24px,2.1vw,36px)/1.25 Gabarito,sans-serif!important;letter-spacing:-.01em;color:#fff!important;max-width:19em}
+html[data-sty="9"] #c1 .lead{margin-top:.6em;font:700 clamp(24px,min(2.1vw,3.73vh),36px)/1.25 Gabarito,sans-serif!important;letter-spacing:-.01em;color:#fff!important;max-width:19em}
 
 html[data-sty="4"] #c1 .num,html[data-sty="5"] #c1 .num,html[data-sty="6"] #c1 .num{display:none}
 html[data-sty="4"] #c1 .kick::before,html[data-sty="5"] #c1 .kick::before,html[data-sty="6"] #c1 .kick::before{content:"02 · ";color:#FFC84A}
 html[data-sty="4"] #c1 .wrap{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"k k" "t t" "l r";column-gap:2.6em;row-gap:0;align-items:start}
-html[data-sty="4"] #c1 .l{display:contents}html[data-sty="4"] #c1 .kick{grid-area:k;text-align:center}html[data-sty="4"] #c1 h2{grid-area:t;text-align:center;margin-bottom:.3em;font-size:clamp(52px,4.8vw,84px)!important;line-height:.95}html[data-sty="4"] #c1 .kick{font-size:1em}
+html[data-sty="4"] #c1 .l{display:contents}html[data-sty="4"] #c1 .kick{grid-area:k;text-align:center}html[data-sty="4"] #c1 h2{grid-area:t;text-align:center;margin-bottom:.3em;font-size:clamp(52px,min(4.8vw,8.53vh),84px)!important;line-height:.95}html[data-sty="4"] #c1 .kick{font-size:1em}
 html[data-sty="4"] #c1 .lead{grid-area:l;justify-self:end;text-align:right;max-width:22em;margin:0;font-size:1.1em;line-height:1.5}html[data-sty="4"] #c1 .r{grid-area:r;justify-self:start;width:min(100%,300px)}html[data-sty="4"] #c1 .cst span{margin-top:.2em}html[data-sty="4"] #c1 .cst{margin:0}
 html[data-sty="5"] #c1 .wrap{display:flex!important;justify-content:center;align-items:stretch;gap:1.6em}
 html[data-sty="5"] #c1 .l,html[data-sty="5"] #c1 .r{background:rgba(10,40,51,.74);border:1px solid rgba(255,255,255,.08);border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.25);backdrop-filter:blur(6px)}
 html[data-sty="5"] #c1 .l{padding:1.4em 1.7em;max-width:24em}html[data-sty="5"] #c1 .r{padding:1em 1.2em .9em;width:min(40vw,380px);display:flex;flex-direction:column;justify-content:center}html[data-sty="5"] #c1 .cst{margin:0}
 html[data-sty="6"] #c1 .wrap{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:2.4em;align-items:end}
-html[data-sty="6"] #c1 h2{font-size:clamp(64px,7.2vw,128px)!important;line-height:.9}html[data-sty="6"] #c1 .lead{font-size:1.12em;max-width:28em}html[data-sty="6"] #c1 .r{width:min(100%,400px);justify-self:end}html[data-sty="6"] #c1 .cst{margin:0}
+html[data-sty="6"] #c1 h2{font-size:clamp(64px,min(7.2vw,12.8vh),128px)!important;line-height:.9}html[data-sty="6"] #c1 .lead{font-size:1.12em;max-width:28em}html[data-sty="6"] #c1 .r{width:min(100%,400px);justify-self:end}html[data-sty="6"] #c1 .cst{margin:0}
 
 html[data-sty] #c1 .l{text-shadow:0 2px 14px rgba(10,40,51,.85),0 0 2px rgba(10,40,51,.6)}html[data-sty] #c1 .lead{color:#EAF4F6!important}
 html[data-sty] #c1 .cl{display:block;white-space:nowrap;margin-top:1.1em;font:600 14px/1.45 "IBM Plex Mono",monospace;letter-spacing:.03em;color:#FFC84A;text-decoration:none}html[data-sty] #c1 .cl b{display:block;margin-bottom:.15em;font:700 17px/1.2 Gabarito,sans-serif;letter-spacing:0;color:#fff}html[data-sty] #c1 .cl:hover{color:#FFE2A8}
@@ -607,7 +607,7 @@ html[data-cx="1"] #c3 .lead,html[data-cx="3"] #c3 .lead{margin-left:auto!importa
 /* 3 by the numbers */
 .cxn{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:clamp(20px,3.5vh,36px) auto 0;max-width:880px}
 .cxn div{padding:22px 12px;border-radius:16px;background:rgba(255,255,255,.78);border:1px solid rgba(10,40,51,.08)}
-.cxn b{display:block;font:800 clamp(44px,4.6vw,76px)/1 Gabarito,sans-serif;color:#0A2833;letter-spacing:-.03em}
+.cxn b{display:block;font:800 clamp(44px,min(4.6vw,8.18vh),76px)/1 Gabarito,sans-serif;color:#0A2833;letter-spacing:-.03em}
 .cxn b i{color:#F2A93B;font-style:normal}
 .cxn span{display:block;margin-top:8px;font:600 15px/1.3 "Albert Sans",sans-serif;color:#41608A}
 .cxs{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:18px}
@@ -626,39 +626,39 @@ html[data-cx="1"] #c3 .lead,html[data-cx="3"] #c3 .lead{margin-left:auto!importa
 html[data-cx="1"] body #c3.pane .l,html[data-cx="3"] body #c3.pane .l{left:50%!important;right:auto!important;margin:0!important;transform:translateX(-50%)!important}
 html[data-cx="1"] body #c3.pane .l .lead,html[data-cx="3"] body #c3.pane .l .lead{margin-left:auto!important;margin-right:auto!important}
 }</style><style id="cxf">@media (min-width:761px){
-html[data-cx="1"] body #c3.pane .cxw.cxf{display:flex!important;flex-wrap:wrap;justify-content:center;column-gap:clamp(36px,3.6vw,72px);row-gap:clamp(12px,2vh,22px);margin:clamp(28px,5vh,56px) auto 0;max-width:min(1440px,calc(100vw - 96px))}
+html[data-cx="1"] body #c3.pane .cxw.cxf{display:flex!important;flex-wrap:wrap;justify-content:center;column-gap:clamp(36px,min(3.6vw,6.4vh),72px);row-gap:clamp(12px,2vh,22px);margin:clamp(28px,5vh,56px) auto 0;max-width:min(1440px,calc(100vw - 96px))}
 html[data-cx="1"] body #c3.pane .l{width:min(1440px,calc(100vw - 96px))!important}
 html[data-cx="1"] body #c3.pane .cxf .lg{flex:none}
 html[data-cx="1"] body #c3.pane .cxf .lg:nth-child(n+6){order:2}
 html[data-cx="1"] body #c3.pane .cxf::before{content:"";flex-basis:100%;height:0;order:1}
-html[data-cx="1"] body #c3.pane .cxw.cxf{column-gap:clamp(28px,3vw,64px)!important}
+html[data-cx="1"] body #c3.pane .cxw.cxf{column-gap:clamp(28px,min(3vw,5.33vh),64px)!important}
 html[data-cx="1"] body #c3.pane .cxf .lg{background:none;border:0;box-shadow:none;padding:0;height:auto;gap:12px}
-html[data-cx="1"] body #c3.pane .cxf .lg svg{width:clamp(24px,1.7vw,32px);height:clamp(24px,1.7vw,32px)}
-html[data-cx="1"] body #c3.pane .cxf .lg b{font-size:clamp(15px,1.1vw,20px)}
-html[data-cx="1"] body #c3.pane .cxf .lg.f1 b{font-size:clamp(12px,.82vw,15px)}
-html[data-cx="1"] body #c3.pane .cxf .lg.f2 b{font-size:clamp(14px,1vw,18px)}
-html[data-cx="1"] body #c3.pane .cxf .lg.f3 b{font-size:clamp(16px,1.15vw,21px)}
+html[data-cx="1"] body #c3.pane .cxf .lg svg{width:clamp(24px,min(1.7vw,3.02vh),32px);height:clamp(24px,min(1.7vw,3.02vh),32px)}
+html[data-cx="1"] body #c3.pane .cxf .lg b{font-size:clamp(15px,min(1.1vw,1.96vh),20px)}
+html[data-cx="1"] body #c3.pane .cxf .lg.f1 b{font-size:clamp(12px,min(.82vw,1.46vh),15px)}
+html[data-cx="1"] body #c3.pane .cxf .lg.f2 b{font-size:clamp(14px,min(1vw,1.78vh),18px)}
+html[data-cx="1"] body #c3.pane .cxf .lg.f3 b{font-size:clamp(16px,min(1.15vw,2.04vh),21px)}
 html[data-cx="1"] body #c3.pane .fine{margin-top:clamp(24px,4vh,40px)}
 }</style><style id="cxreal">@media (min-width:761px){
 html[data-cx="1"] body #c3.pane .cxf .lg svg{display:none}
 html[data-cx="1"] body #c3.pane .fine{display:none!important}
-html[data-cx="1"] body #c3.pane .cxf .lg b,html[data-cx="1"] body #c3.pane .cxf .lg.f1 b,html[data-cx="1"] body #c3.pane .cxf .lg.f2 b,html[data-cx="1"] body #c3.pane .cxf .lg.f3 b{font:800 clamp(18px,1.35vw,26px)/1 Gabarito,sans-serif!important;letter-spacing:-.01em!important;text-transform:none!important;font-style:normal!important;color:#2B4752}
+html[data-cx="1"] body #c3.pane .cxf .lg b,html[data-cx="1"] body #c3.pane .cxf .lg.f1 b,html[data-cx="1"] body #c3.pane .cxf .lg.f2 b,html[data-cx="1"] body #c3.pane .cxf .lg.f3 b{font:800 clamp(18px,min(1.35vw,2.4vh),26px)/1 Gabarito,sans-serif!important;letter-spacing:-.01em!important;text-transform:none!important;font-style:normal!important;color:#2B4752}
 }</style><style id="cxlogos">@media (min-width:761px){
-html[data-cx="1"] body #c3.pane .cxw.cxf{--lh:clamp(24px,min(2.3vw,4vh),44px);align-items:center;column-gap:clamp(36px,3.6vw,72px)!important;row-gap:clamp(12px,2.4vh,32px)!important;margin-top:clamp(18px,3.6vh,52px)}
+html[data-cx="1"] body #c3.pane .cxw.cxf{--lh:clamp(24px,min(2.3vw,4vh),44px);align-items:center;column-gap:clamp(36px,min(3.6vw,6.4vh),72px)!important;row-gap:clamp(12px,2.4vh,32px)!important;margin-top:clamp(18px,3.6vh,52px)}
 html[data-cx="1"] body #c3.pane .cxf .lg{height:auto}
 html[data-cx="1"] body #c3.pane .cxf .lg img{display:block;filter:grayscale(1) contrast(1.15);opacity:.78}
 html[data-cx="1"] body #c3.pane .cxlead{margin-top:.2em!important;color:#0F3038}
 }</style><style id="cxem">@media (min-width:761px){
-html[data-cx="1"] body #c3.pane .cxw.cxf{--lh:clamp(40px,min(3.4vw,6vh),68px)!important;column-gap:clamp(40px,4.4vw,88px)!important;margin-top:clamp(24px,4.4vh,56px)}
+html[data-cx="1"] body #c3.pane .cxw.cxf{--lh:clamp(40px,min(3.4vw,6vh),68px)!important;column-gap:clamp(40px,min(4.4vw,7.82vh),88px)!important;margin-top:clamp(24px,4.4vh,56px)}
 html[data-cx="1"] body #c3.pane .cxf::before{display:none}
 html[data-cx="1"] body #c3.pane .cxf .lg:nth-child(n){order:0}
 html[data-cx="1"] body #c3.pane .cxf img[src$="abinbev.svg"]{filter:grayscale(1) brightness(.62) contrast(1.3)}
 }</style><style id="dai2">
 @media (min-width:761px){
-html[data-sys] body #c0 .l.dx{left:50%!important;transform:translateX(-50%)!important;width:min(1200px,calc(100vw - 2*clamp(24px,5vw,96px)))!important}
+html[data-sys] body #c0 .l.dx{left:50%!important;transform:translateX(-50%)!important;width:min(1200px,calc(100vw - 2*clamp(24px,min(5vw,8.89vh),96px)))!important}
 }
 #c0 .l.dx .lead{max-width:none!important}
-#c0 .dcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.2vw,20px);font-size:clamp(12.5px,min(.82vw,1.9vh),16px)}
+#c0 .dcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,min(1.2vw,2.13vh),20px);font-size:clamp(12.5px,min(.82vw,1.9vh),16px)}
 #c0 .dc{background:rgba(255,255,255,.9);border:1px solid rgba(15,48,56,.08);border-radius:14px;padding:1em 1.15em 1.1em;box-shadow:0 1px 0 rgba(15,48,56,.04)}
 #c0 .dc header{display:flex;justify-content:space-between;align-items:center}
 #c0 .dc code{font:600 .85em/1 "IBM Plex Mono",monospace;color:#C47F12}
@@ -673,16 +673,16 @@ html[data-sys] body #c0 .l.dx{left:50%!important;transform:translateX(-50%)!impo
 #c0 .src svg{width:1.15em;height:1.15em;fill:none;stroke:#41608A;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 #c0 .cta{white-space:nowrap}
 /* 1: split header */
-#c0 .dx1 .dxh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,4vw,64px);align-items:start;margin-bottom:clamp(20px,2.4vw,32px)}
+#c0 .dx1 .dxh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,min(4vw,7.11vh),64px);align-items:start;margin-bottom:clamp(20px,min(2.4vw,4.27vh),32px)}
 #c0 .dx1 .dxh h2{margin-bottom:0!important}
 #c0 .dx1 .dxh .lead{margin:0!important}
 #c0 .dx1 .dxh .cta{margin-top:16px!important}
 /* 2: centered text, fanned index cards */
 #c0 .dx2{text-align:center}
-#c0 .dx2 .dxr{display:flex;justify-content:center;align-items:center;gap:clamp(24px,2.4vw,40px)}
+#c0 .dx2 .dxr{display:flex;justify-content:center;align-items:center;gap:clamp(24px,min(2.4vw,4.27vh),40px)}
 #c0 .dx2 .dxt .lead{max-width:37em!important;margin:0!important;text-align:left}
 #c0 .dx2 .dxr .cta{margin:0!important;flex:none}
-#c0 .dx2 .dcs{max-width:1080px;margin:clamp(18px,2.2vw,30px) auto 0;gap:0;text-align:left}
+#c0 .dx2 .dcs{max-width:1080px;margin:clamp(18px,min(2.2vw,3.91vh),30px) auto 0;gap:0;text-align:left}
 #c0 .dx2 .dc{box-shadow:0 10px 24px -14px rgba(15,48,56,.35);transition:transform .25s ease}
 #c0 .dx2 .dc:nth-child(1){transform:rotate(-2.5deg) translate(12px,8px)}
 #c0 .dx2 .dc:nth-child(2){transform:translateY(-4px);position:relative;z-index:2}
@@ -690,18 +690,18 @@ html[data-sys] body #c0 .l.dx{left:50%!important;transform:translateX(-50%)!impo
 #c0 .dx2 .dc:hover{transform:translateY(-8px) rotate(0);z-index:3;position:relative}
 @media (prefers-reduced-motion:reduce){#c0 .dx2 .dc{transition:none}}
 /* 3: cards first, blurb as caption */
-#c0 .dx3 .dxh{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:clamp(18px,2vw,28px)}
+#c0 .dx3 .dxh{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:clamp(18px,min(2vw,3.56vh),28px)}
 #c0 .dx3 .dxh h2{margin-bottom:0!important}
 #c0 .dx3 .dxh .cta{margin:0!important}
 #c0 .dx3 .ax{position:relative;height:6px;border-radius:99px;background:rgba(65,96,138,.12);margin:-.2em 0 .9em}
 #c0 .dx3 .ax i{position:absolute;top:0;bottom:0;border-radius:99px}
 #c0 .dx3 .g .ax i{background:#FF6D5A}#c0 .dx3 .m .ax i{background:#5FB8A0}#c0 .dx3 .s .ax i{background:#41608A}
-#c0 .dx3 .dxt{margin-top:clamp(14px,1.6vw,22px)}
+#c0 .dx3 .dxt{margin-top:clamp(14px,min(1.6vw,2.84vh),22px)}
 #c0 .dx3 .dxt .lead{max-width:48em!important;text-align:left}
 @media (max-width:760px){#c0 .dcs{grid-template-columns:1fr}#c0 .dx1 .dxh{grid-template-columns:1fr}#c0 .dx2 .dc{transform:none!important}#c0 .dx2 .dxr{flex-direction:column;align-items:flex-start}#c0 .dx3 .dxh{flex-direction:column;align-items:flex-start;gap:12px}}
 </style><style>
 #c0 .dx2 .dxt .lead{max-width:47em!important;text-wrap:balance;text-align:center!important;margin-left:auto!important;margin-right:auto!important}
-#c0 .dx2 .dxc{text-align:center;margin-top:clamp(14px,1.6vw,26px)}#c0 .dx2 .dcs{margin-top:clamp(12px,1.6vw,26px)!important}
+#c0 .dx2 .dxc{text-align:center;margin-top:clamp(14px,min(1.6vw,2.84vh),26px)}#c0 .dx2 .dcs{margin-top:clamp(12px,min(1.6vw,2.84vh),26px)!important}
 #c0 .dx2 .dxc .cta{margin:0!important}
 @media (max-width:760px){#c0 .dx2 .dxr{align-items:center}}
 </style><style>.spin.slow{animation-duration:7s}</style><style>
@@ -727,7 +727,7 @@ html[data-sys] body #c0 .l.dx{margin-top:clamp(-16px,calc((100vh - 900px) * .08)
 html[data-sys] body #c0.pane.ch .l h2{font-size:clamp(34px,min(3vw,5.8vh),54px)!important;white-space:nowrap}
 #c0 .catl{color:var(--ink);font:700 16px "Albert Sans",sans-serif;text-decoration:none;white-space:nowrap;border-bottom:2px solid var(--gold);padding-bottom:2px}#c0 .catl span{color:#C47F12;margin-left:4px}#c0 .catl:hover,#c0 .catl:focus-visible{color:#B06F0C}
 }
-@media (min-width:761px){#c0 .dx2 .dxc{margin-top:clamp(28px,4vh,48px)!important}#c0 .dxc .catl{font-size:clamp(16px,1.1vw,19px)}}</style><style id="sli">@media (min-width:761px){
+@media (min-width:761px){#c0 .dx2 .dxc{margin-top:clamp(28px,4vh,48px)!important}#c0 .dxc .catl{font-size:clamp(16px,min(1.1vw,1.96vh),19px)}}</style><style id="sli">@media (min-width:761px){
 html[data-sli] body #c1.pane .lead{display:grid!important;grid-template-columns:auto minmax(0,1fr);column-gap:.75em;row-gap:.8em;align-items:center}
 html[data-sli] body #c1.pane .lead .row{display:contents!important}
 html[data-sli] body #c1.pane .lead .row>b{display:flex!important;align-items:center;gap:.5em;margin:0!important;text-align:left!important;color:#FFC84A}
@@ -783,7 +783,18 @@ new MutationObserver(()=>{const t=Math.round(parseFloat(d.style.left)/20);if(isN
  for(let k=1;k<=Math.abs(t-from);k++)T.push(setTimeout(()=>{reached=from+dir*k;paint()},60+540*k/n));
  if(t<from){reached=from;}
  T.push(setTimeout(()=>{reached=t;arrived=true;paint()},620));paint()}).observe(d,{attributes:true,attributeFilter:["style"]})});</script><style id="post">html[data-abs] body .s1 .wrap{transform:translateY(3.5em)}
-html[data-abs] body .s1 .wrap::before,html[data-abs] body .s1 .wrap::after{height:5.07em!important;width:.55em!important}</style></head>
+html[data-abs] body .s1 .wrap::before,html[data-abs] body .s1 .wrap::after{height:5.07em!important;width:.55em!important}</style><style id="fluid-short">@media (min-width:761px){
+html[data-sys] body .pane.ch .l h2{font-size:clamp(30px,min(3.3vw,6.6vh),64px)!important}
+html[data-sys] body #c0.pane.ch .l h2{font-size:clamp(28px,min(3vw,5.8vh),54px)!important}
+html[data-sys] body #c0 .lead,html[data-sys] body #c3 .lead{font-size:clamp(15px,min(1.2vw,2.5vh),22px)!important}
+#c0 .dcs{font-size:clamp(11px,min(.82vw,1.9vh),16px)}
+#c0 .dx2 .dcs{margin-top:clamp(14px,4.6vh,56px)!important}
+#c0 .dx2 .dxc{margin-top:clamp(14px,4vh,48px)!important}
+#c0 .dxc .catl{font-size:clamp(14px,min(1.1vw,2.2vh),19px)}
+html[data-cx="1"] body #c3.pane .cxw.cxf{--lh:clamp(28px,min(3.4vw,5.6vh),68px)!important;margin-top:clamp(14px,3.6vh,56px)!important}
+}</style><style id="nav-center">html[data-sys] body #c0 .l.dx{margin-top:0!important}
+@media (min-width:1100px){.nav{display:grid!important;grid-template-columns:1fr minmax(0,760px) 1fr}.nav .logo{justify-self:start}.nav .trail{grid-column:2;width:100%;max-width:none;margin:0!important}}
+h2>i:last-child{position:absolute}</style></head>
 <body>
 <nav class="nav" id="nav"><a class="logo" href="#top" data-go="-1">chandler<i>.</i></a><div class="trail" id="trail"><i class="tl" id="tl"></i><i class="tf" id="tf"></i><a class="st cap" href="#top" data-go="-1"><b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.2L8 3l6 5.2V14h-4v-3.6H6V14H2z" fill="currentColor"/></svg></b><span>About</span></a><a class="st" href="#c0" data-go="0"><b></b><span>Data & AI</span></a><a class="st" href="#c1" data-go="1"><b></b><span>Stealth</span></a><a class="st" href="#c2" data-go="2"><b></b><span>Sparkball</span></a><a class="st" href="#c3" data-go="3"><b></b><span>Consulting</span></a><a class="st cap" href="#c4" data-go="4"><b><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="3.6" width="12.4" height="9.2" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.6 4.6L8 8.6l5.4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></b><span>Contact</span></a><span class="dot" id="dot"><img src="assets/max.png" alt=""></span></div></nav>
 
@@ -1018,8 +1029,8 @@ const FX={
  spark(x,y,r){return `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/><path d="M${x-r} ${y}a${r} ${r} 0 0 1 ${r} ${-r}v${r}z" fill="#FF6D5A"/><path d="M${x+r} ${y}a${r} ${r} 0 0 1 ${-r} ${r}v${-r}z" fill="#5FB8EE"/><path d="M${x} ${y-r*.55}l${r*.16} ${r*.38} ${r*.4} ${r*.17}-${r*.4} ${r*.17}-${r*.16} ${r*.38}-${r*.16}-${r*.38}-${r*.4}-${r*.17} ${r*.4}-${r*.17}z" fill="#FFC84A"/>`}
 };
 Object.assign(FX,{
- hills(gid){let s=`<path d="M0 600C260 535 470 548 720 585S1160 540 1600 590V900H0Z" fill="#BCD9C6"/>`;[[150,575],[205,568],[1420,575],[1470,582]].forEach(([x,y])=>s+=`<circle cx="${x}" cy="${y}" r="26" fill="#A6CBB6"/>`);
-  return s+`<path d="M0 650C320 600 620 650 900 632S1360 612 1600 652V900H0Z" fill="#9FCDB3"/><path d="M0 700C420 676 1180 676 1600 700V900H0Z" fill="url(#${gid})"/>`},
+ hills(gid){let s=`<path d="M-400 600L0 600C260 535 470 548 720 585S1160 540 1600 590H2000V900H-400Z" fill="#BCD9C6"/>`;[[150,575],[205,568],[1420,575],[1470,582]].forEach(([x,y])=>s+=`<circle cx="${x}" cy="${y}" r="26" fill="#A6CBB6"/>`);
+  return s+`<path d="M-400 650L0 650C320 600 620 650 900 632S1360 612 1600 652H2000V900H-400Z" fill="#9FCDB3"/><path d="M-400 700L0 700C420 676 1180 676 1600 700H2000V900H-400Z" fill="url(#${gid})"/>`},
  treeLow(x,base,k=.72,q=.88){const y=v=>base-v*k;return `<path d="M${x-26} ${base}C${x-20} ${y(180)} ${x-16} ${y(320)} ${x-9} ${y(430)}L${x+9} ${y(430)}C${x+16} ${y(320)} ${x+20} ${y(180)} ${x+26} ${base}Z" fill="#8A5A3B"/><path d="M${x+6} ${y(300)}q46 -24 62 -70" stroke="#8A5A3B" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M${x-26} ${base}q-14 6 -26 4M${x+26} ${base}q14 6 26 4" stroke="#7A4E33" stroke-width="8" stroke-linecap="round"/>`
   +`<circle cx="${x-98*q}" cy="${y(432)}" r="${80*q}" fill="#3F7A61"/><circle cx="${x+104*q}" cy="${y(438)}" r="${84*q}" fill="#3F7A61"/><circle cx="${x}" cy="${y(472)}" r="${118*q}" fill="#4E8F72"/><circle cx="${x-40*q}" cy="${y(532)}" r="${86*q}" fill="#5FA383"/><circle cx="${x+58*q}" cy="${y(510)}" r="${74*q}" fill="#5FA383"/><circle cx="${x-34*q}" cy="${y(544)}" r="${42*q}" fill="#76BA96" opacity=".7"/>`},
  hammockRig(dx){return `<g transform="translate(${dx} 0)"><ellipse cx="800" cy="792" rx="300" ry="24" fill="#3F7A61" opacity=".3"/>`+FX.treeLow(470,780,.86,.94)+FX.treeLow(1130,780,.86,.94)
@@ -1048,7 +1059,7 @@ Object.assign(FX,{
 const STAND=(G)=>G-142;const SEAT=(S)=>S-107;
 const STARTS={
  porch(){let s=`<defs><linearGradient id="ps" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6C3B4"/><stop offset=".7" stop-color="#FFEBD3"/></linearGradient><linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#82C4A6"/><stop offset="1" stop-color="#5BA486"/></linearGradient></defs>`;
-  s+=`<rect width="1600" height="900" fill="url(#ps)"/><circle cx="330" cy="600" r="150" fill="#FFE2A8" opacity=".5"/><circle cx="330" cy="600" r="92" fill="#FFC84A"/>`+FX.cloud(620,170,1.2,.85)+FX.cloud(1150,110,.9,.7,"drift d2")+FX.gull(760,260,1.2)+FX.hills("pg");
+  s+=`<rect x="-400" width="2400" height="900" fill="url(#ps)"/><circle cx="330" cy="600" r="150" fill="#FFE2A8" opacity=".5"/><circle cx="330" cy="600" r="92" fill="#FFC84A"/>`+FX.cloud(620,170,1.2,.85)+FX.cloud(1150,110,.9,.7,"drift d2")+FX.gull(760,260,1.2)+FX.hills("pg");
   s+=`<ellipse cx="1220" cy="836" rx="300" ry="20" fill="#3F7A61" opacity=".25"/><rect x="1000" y="430" width="440" height="330" fill="#FFF8EC"/><rect x="1360" y="300" width="40" height="110" fill="#C9573F"/><path class="rise" d="M1380 290q-10 -16 0 -32q10 -16 0 -32" stroke="#fff" stroke-width="6" fill="none" opacity=".8"/><path d="M968 440L1220 262L1472 440Z" fill="#FF6D5A"/><rect x="960" y="432" width="520" height="14" rx="4" fill="#C9573F"/>`;
   [[1040,500],[1310,500]].forEach(([x,y])=>s+=`<rect x="${x}" y="${y}" width="92" height="84" rx="4" fill="#FFD27A"/><path d="M${x+46} ${y}V${y+84}M${x} ${y+42}H${x+92}" stroke="#FFF8EC" stroke-width="6"/><rect x="${x-6}" y="${y+84}" width="104" height="16" rx="3" fill="#8A5A3B"/>`+[0,1,2,3].map(k=>`<circle cx="${x+12+k*24}" cy="${y+82}" r="9" fill="${["#FF8A72","#FFF8EC","#FFC84A","#FF8A72"][k]}"/>`).join(""));
   s+=`<rect x="1172" y="566" width="84" height="194" rx="6" fill="#0A2833"/><circle cx="1240" cy="668" r="5" fill="#FFC84A"/><rect x="990" y="590" width="460" height="14" rx="3" fill="#C9573F"/><rect x="1004" y="604" width="12" height="156" fill="#FFF1DC"/><rect x="1424" y="604" width="12" height="156" fill="#FFF1DC"/>`;
@@ -1060,17 +1071,17 @@ const STARTS={
   s+=FX.foreground();
   return {svg:s,gy:838,xr:1150,wk:178,fx:1180}},
  hammock(){let s=`<defs><linearGradient id="ms" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE1F2"/><stop offset=".7" stop-color="#FFF0DA"/></linearGradient><linearGradient id="mg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#82C4A6"/><stop offset="1" stop-color="#5BA486"/></linearGradient></defs>`;
-  s+=`<rect width="1600" height="900" fill="url(#ms)"/><circle cx="300" cy="600" r="150" fill="#FFF0C4" opacity=".6"/><circle cx="300" cy="600" r="90" fill="#FFD27A"/>`+FX.cloud(560,180,1.3,.9)+FX.cloud(1000,110,.9,.8,"drift d2")+FX.gull(700,250,1.2)+FX.hills("mg");
+  s+=`<rect x="-400" width="2400" height="900" fill="url(#ms)"/><circle cx="300" cy="600" r="150" fill="#FFF0C4" opacity=".6"/><circle cx="300" cy="600" r="90" fill="#FFD27A"/>`+FX.cloud(560,180,1.3,.9)+FX.cloud(1000,110,.9,.8,"drift d2")+FX.gull(700,250,1.2)+FX.hills("mg");
   const dx=450;s+=FX.hammockRig(dx);
   s+=`<g class="pa">`+FX.sleeper(dx)+FX.bigMax(770+dx,800,1.05)+`</g>`;
   s+=FX.box(1130,SEAT(646),FX.sitStretch,"pb")+`<g class="pb"><svg x="${1190}" y="${STAND(800)}" width="178" height="162" viewBox="0 0 110 100" overflow="visible">${FX.maxSit}</svg></g>`;
   s+=FX.spark(1415,798,17)+FX.foreground();
   return {svg:s,gy:820,xr:1190,wk:178,fx:1250}},
  camp(){let s=`<defs><linearGradient id="cs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34507A"/><stop offset=".72" stop-color="#F6B88C"/></linearGradient><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4E8670"/><stop offset="1" stop-color="#335F4E"/></linearGradient></defs>`;
-  s+=`<rect width="1600" height="900" fill="url(#cs)"/>`;for(let k=0;k<26;k++)s+=`<circle class="${k%4?"":"blink"}" cx="${(k*131)%1600}" cy="${30+(k*53)%220}" r="${k%3?1.6:2.4}" fill="#fff" opacity="${.9-((k*53)%220)/300}"/>`;
-  s+=`<path d="M0 640L180 470L330 590L520 420L720 600L900 470L1100 610L1300 450L1480 590L1600 520V900H0Z" fill="#6A7FA0"/><path d="M520 420l-50 47h100zM1300 450l-46 43h92z" fill="#E7F4F1" opacity=".8"/>`;
+  s+=`<rect x="-400" width="2400" height="900" fill="url(#cs)"/>`;for(let k=0;k<26;k++)s+=`<circle class="${k%4?"":"blink"}" cx="${(k*131)%1600}" cy="${30+(k*53)%220}" r="${k%3?1.6:2.4}" fill="#fff" opacity="${.9-((k*53)%220)/300}"/>`;
+  s+=`<path d="M-400 640L0 640L180 470L330 590L520 420L720 600L900 470L1100 610L1300 450L1480 590L1600 520H2000V900H-400Z" fill="#6A7FA0"/><path d="M520 420l-50 47h100zM1300 450l-46 43h92z" fill="#E7F4F1" opacity=".8"/>`;
   for(let x=-20,k=0;x<1640;x+=46,k++){const h=70+(k%3)*24;s+=`<path d="M${x} 690L${x+26} ${690-h}L${x+52} 690Z" fill="#2E5446"/>`}
-  s+=`<path d="M0 700C420 682 1180 682 1600 700V900H0Z" fill="url(#cg)"/>`;
+  s+=`<path d="M-400 700L0 700C420 682 1180 682 1600 700H2000V900H-400Z" fill="url(#cg)"/>`;
   const tx=1300;s+=`<ellipse cx="${tx}" cy="822" rx="160" ry="16" fill="#1F3F33" opacity=".4"/><path d="M${tx-130} 818L${tx} 590L${tx+130} 818Z" fill="#FF6D5A"/><path d="M${tx} 590L${tx+130} 818L${tx+60} 818Z" fill="#E2523F"/><path d="M${tx-44} 818L${tx} 690L${tx+44} 818Z" fill="#5A2018"/><path d="M${tx} 690L${tx+44} 818L${tx+62} 818Z" fill="#FFB3A6"/><line x1="${tx}" y1="590" x2="${tx}" y2="574" stroke="#41545C" stroke-width="5"/><path d="M${tx-130} 818L${tx-190} 830M${tx+130} 818L${tx+190} 830" stroke="#E7F4F1" stroke-width="2"/>`;
   const fx=1030;s+=`<ellipse cx="${fx}" cy="826" rx="70" ry="12" fill="#1F3F33" opacity=".4"/>`+[-50,-26,0,26,50].map(d=>`<circle cx="${fx+d}" cy="${820+Math.abs(d)*.1}" r="11" fill="#8798A6"/>`).join("")+`<rect x="${fx-44}" y="806" width="88" height="14" rx="7" fill="#7A4E33" transform="rotate(14 ${fx} 813)"/><rect x="${fx-44}" y="806" width="88" height="14" rx="7" fill="#8A5A3B" transform="rotate(-14 ${fx} 813)"/>`;
   s+=`<g class="flick"><path d="M${fx} 712q34 44 22 80q-10 16 -22 16q-12 0 -22 -16q-12 -36 22 -80z" fill="#FF6D5A"/><path d="M${fx} 744q20 28 12 50q-6 10 -12 10q-6 0 -12 -10q-8 -22 12 -50z" fill="#FFC84A"/></g><path class="rise" d="M${fx+6} 700q-14 -24 0 -48q14 -24 0 -48" stroke="#E7F4F1" stroke-width="6" fill="none" opacity=".5"/>`;
@@ -1083,23 +1094,23 @@ const STARTS={
 
 const FINALES={
  hammock(){let s=`<defs><linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A2833"/><stop offset=".6" stop-color="#16404C"/><stop offset="1" stop-color="#2B5A62"/></linearGradient><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#82C4A6"/><stop offset="1" stop-color="#5BA486"/></linearGradient></defs>`;
-  s+=`<rect width="1600" height="900" fill="url(#hs)"/><circle class="blink" cx="41" cy="24" r="2.2" fill="#F6EBD0" opacity="0.5"/><circle class="" cx="304" cy="161" r="1.4" fill="#F6EBD0" opacity="0.7"/><circle class="" cx="567" cy="298" r="1.4" fill="#F6EBD0" opacity="0.9"/><circle class="" cx="830" cy="435" r="1.4" fill="#F6EBD0" opacity="0.5"/><circle class="" cx="1093" cy="132" r="1.4" fill="#F6EBD0" opacity="0.7"/><circle class="" cx="1356" cy="269" r="1.4" fill="#F6EBD0" opacity="0.9"/><circle class="" cx="19" cy="406" r="2.2" fill="#F6EBD0" opacity="0.5"/><circle class="blink" cx="282" cy="103" r="1.4" fill="#F6EBD0" opacity="0.7"/><circle class="" cx="545" cy="240" r="1.4" fill="#F6EBD0" opacity="0.9"/><circle class="" cx="808" cy="377" r="1.4" fill="#F6EBD0" opacity="0.5"/><circle class="" cx="1071" cy="74" r="1.4" fill="#F6EBD0" opacity="0.7"/><circle class="" cx="1334" cy="211" r="1.4" fill="#F6EBD0" opacity="0.9"/><circle class="" cx="1597" cy="348" r="2.2" fill="#F6EBD0" opacity="0.5"/><circle class="" cx="260" cy="45" r="1.4" fill="#F6EBD0" opacity="0.7"/><circle class="blink" cx="523" cy="182" r="1.4" fill="#F6EBD0" opacity="0.9"/><circle class="" cx="786" cy="319" r="1.4" fill="#F6EBD0" opacity="0.5"/><circle class="" cx="1049" cy="456" r="1.4" fill="#F6EBD0" opacity="0.7"/><circle class="" cx="1312" cy="153" r="1.4" fill="#F6EBD0" opacity="0.9"/><circle class="" cx="1575" cy="290" r="2.2" fill="#F6EBD0" opacity="0.5"/><circle class="" cx="238" cy="427" r="1.4" fill="#F6EBD0" opacity="0.7"/><circle class="" cx="501" cy="124" r="1.4" fill="#F6EBD0" opacity="0.9"/><circle class="blink" cx="764" cy="261" r="1.4" fill="#F6EBD0" opacity="0.5"/>`;
+  s+=`<rect x="-400" width="2400" height="900" fill="url(#hs)"/><circle class="blink" cx="41" cy="24" r="2.2" fill="#F6EBD0" opacity="0.5"/><circle class="" cx="304" cy="161" r="1.4" fill="#F6EBD0" opacity="0.7"/><circle class="" cx="567" cy="298" r="1.4" fill="#F6EBD0" opacity="0.9"/><circle class="" cx="830" cy="435" r="1.4" fill="#F6EBD0" opacity="0.5"/><circle class="" cx="1093" cy="132" r="1.4" fill="#F6EBD0" opacity="0.7"/><circle class="" cx="1356" cy="269" r="1.4" fill="#F6EBD0" opacity="0.9"/><circle class="" cx="19" cy="406" r="2.2" fill="#F6EBD0" opacity="0.5"/><circle class="blink" cx="282" cy="103" r="1.4" fill="#F6EBD0" opacity="0.7"/><circle class="" cx="545" cy="240" r="1.4" fill="#F6EBD0" opacity="0.9"/><circle class="" cx="808" cy="377" r="1.4" fill="#F6EBD0" opacity="0.5"/><circle class="" cx="1071" cy="74" r="1.4" fill="#F6EBD0" opacity="0.7"/><circle class="" cx="1334" cy="211" r="1.4" fill="#F6EBD0" opacity="0.9"/><circle class="" cx="1597" cy="348" r="2.2" fill="#F6EBD0" opacity="0.5"/><circle class="" cx="260" cy="45" r="1.4" fill="#F6EBD0" opacity="0.7"/><circle class="blink" cx="523" cy="182" r="1.4" fill="#F6EBD0" opacity="0.9"/><circle class="" cx="786" cy="319" r="1.4" fill="#F6EBD0" opacity="0.5"/><circle class="" cx="1049" cy="456" r="1.4" fill="#F6EBD0" opacity="0.7"/><circle class="" cx="1312" cy="153" r="1.4" fill="#F6EBD0" opacity="0.9"/><circle class="" cx="1575" cy="290" r="2.2" fill="#F6EBD0" opacity="0.5"/><circle class="" cx="238" cy="427" r="1.4" fill="#F6EBD0" opacity="0.7"/><circle class="" cx="501" cy="124" r="1.4" fill="#F6EBD0" opacity="0.9"/><circle class="blink" cx="764" cy="261" r="1.4" fill="#F6EBD0" opacity="0.5"/>`;
   
   s+=FX.hills("hg").replace(/<circle cx="(150|205|1420|1470)" cy="[0-9]+" r="26"[^>]*\/>/g,"");
   s+=FX.hammockRig(0)+`<g class="sl">`+FX.sleeper(0)+FX.dogLie(780,808,.95,true)+`<text class="rise d3" x="880" y="742" font-family="Gabarito,sans-serif" font-weight="800" font-size="22" fill="#7A9297">z</text></g>`+(window.CB?cBall2(window.CB,968,796,19):FX.spark(965,798,17));
   s+=`<ellipse cx="1290" cy="818" rx="44" ry="12" fill="#3F7A61" opacity=".3"/><rect x="1252" y="762" width="76" height="52" fill="#8A5A3B"/><ellipse cx="1290" cy="762" rx="38" ry="12" fill="#C79A6A"/><ellipse cx="1290" cy="762" rx="24" ry="7" fill="#B0845A"/><path d="M1300 712h20l-4 46h-12z" fill="#FFF1C9" opacity=".95"/><rect x="1302" y="726" width="16" height="30" fill="#FFD27A"/><line x1="1314" y1="716" x2="1326" y2="690" stroke="#FF6D5A" stroke-width="3"/><circle cx="1312" cy="724" r="7" fill="#FFE47A"/>`;
   s+=FX.foreground();
   [[560,300],[980,250],[1080,420]].forEach(([x,y],k)=>s+=`<ellipse class="fall d${k}" cx="${x}" cy="${y}" rx="8" ry="4" fill="#76BA96"/>`);
-  s+=`<rect width="1600" height="900" fill="#0A2833" opacity=".38"/>`;
+  s+=`<rect x="-400" width="2400" height="900" fill="#0A2833" opacity=".38"/>`;
   return {svg:s,gy:806,x1:420,wk:178}},
  beach(){let s=`<defs><linearGradient id="bs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ED0F0"/><stop offset=".75" stop-color="#E6F6FC"/></linearGradient><linearGradient id="bw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3E9ED6"/><stop offset="1" stop-color="#7FD0EE"/></linearGradient><linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6E6C6"/><stop offset="1" stop-color="#E7CC9C"/></linearGradient></defs>`;
-  s+=`<rect width="1600" height="900" fill="url(#bs)"/><circle cx="1290" cy="190" r="128" fill="#FFF8DC" opacity=".35"/><circle cx="1290" cy="190" r="94" fill="#FFE9A6" opacity=".55"/><circle cx="1290" cy="190" r="66" fill="#FFC84A"/>`;
+  s+=`<rect x="-400" width="2400" height="900" fill="url(#bs)"/><circle cx="1290" cy="190" r="128" fill="#FFF8DC" opacity=".35"/><circle cx="1290" cy="190" r="94" fill="#FFE9A6" opacity=".55"/><circle cx="1290" cy="190" r="66" fill="#FFC84A"/>`;
   s+=FX.cloud(260,160,1.3,.9)+FX.cloud(760,110,.9,.75,"drift d2")+FX.gull(560,230,1.4)+FX.gull(612,214,1.1)+FX.gull(1040,280,1);
-  s+=`<rect x="0" y="470" width="1600" height="200" fill="url(#bw)"/><rect x="0" y="468" width="1600" height="4" fill="#2F8CC4" opacity=".5"/>`;
+  s+=`<rect y="470" x="-400" width="2400" height="200" fill="url(#bw)"/><rect y="468" x="-400" width="2400" height="4" fill="#2F8CC4" opacity=".5"/>`;
   [[180,500,40],[420,530,60],[700,510,30],[980,545,50],[1240,505,40],[1460,535,56],[300,585,70],[860,600,80],[1300,590,64]].forEach(([x,y,w],k)=>s+=`<rect class="blink d${k%4}" x="${x}" y="${y}" width="${w}" height="3" rx="1.5" fill="#fff" opacity=".7"/>`);
   s+=`<g class="bob"><path d="M372 494h64l-10 14h-44z" fill="#fff"/><path d="M402 492V420l30 70z" fill="#FFF8EC"/><path d="M398 492V436l-22 56z" fill="#FF6D5A"/></g>`;
-  s+=`<path d="M0 652C380 630 880 668 1600 636V680C900 708 380 672 0 694Z" fill="#E2C996"/><path class="bob" d="M0 652C380 630 880 668 1600 636" stroke="#fff" stroke-width="7" fill="none" opacity=".9"/>`;
-  s+=`<path d="M0 676C400 664 900 694 1600 662V900H0Z" fill="url(#bd)"/>`;
+  s+=`<path d="M-400 652L0 652C380 630 880 668 1600 636H2000V680H1600C900 708 380 672 0 694H-400Z" fill="#E2C996"/><path class="bob" d="M-400 652L0 652C380 630 880 668 1600 636L2000 636" stroke="#fff" stroke-width="7" fill="none" opacity=".9"/>`;
+  s+=`<path d="M-400 676L0 676C400 664 900 694 1600 662H2000V900H-400Z" fill="url(#bd)"/>`;
   s+=`<ellipse cx="985" cy="842" rx="250" ry="28" fill="#D3B07C" opacity=".55"/>`;
   s+=`<line x1="1012" y1="846" x2="968" y2="420" stroke="#6B4A33" stroke-width="10" stroke-linecap="round"/>`;
   {const ax=962,ay=330,L=[780,476],R=[1150,450],n=6;for(let k=0;k<n;k++){const p=(t)=>[L[0]+(R[0]-L[0])*t,L[1]+(R[1]-L[1])*t];const a=p(k/n),b=p((k+1)/n),c=k%2?"#FFF4E0":"#FF6D5A";s+=`<path d="M${ax} ${ay}L${a[0]} ${a[1]}Q${(a[0]+b[0])/2} ${(a[1]+b[1])/2+26} ${b[0]} ${b[1]}Z" fill="${c}"/>`}s+=`<circle cx="${ax}" cy="${ay}" r="7" fill="#6B4A33"/>`}
@@ -1167,11 +1178,11 @@ Object.assign(FX,{
  ytree(x,b,s=1,c=["#3F7A61","#4E8F72","#5FA383"]){return `<ellipse cx="${x}" cy="${b+4}" rx="${110*s}" ry="${12*s}" fill="#2F5E4A" opacity=".2"/><path d="M${x-14*s} ${b}C${x-10*s} ${b-80*s} ${x-8*s} ${b-130*s} ${x-6*s} ${b-170*s}H${x+6*s}C${x+8*s} ${b-130*s} ${x+10*s} ${b-80*s} ${x+14*s} ${b}Z" fill="#8A5A3B"/><path d="M${x+4*s} ${b-110*s}q${30*s} ${-14*s} ${44*s} ${-54*s}" stroke="#8A5A3B" stroke-width="${8*s}" fill="none" stroke-linecap="round"/>`
   +`<circle cx="${x-64*s}" cy="${b-190*s}" r="${56*s}" fill="${c[0]}"/><circle cx="${x+66*s}" cy="${b-196*s}" r="${58*s}" fill="${c[0]}"/><circle cx="${x}" cy="${b-220*s}" r="${80*s}" fill="${c[1]}"/><circle cx="${x-30*s}" cy="${b-262*s}" r="${56*s}" fill="${c[2]}"/><circle cx="${x+40*s}" cy="${b-248*s}" r="${50*s}" fill="${c[2]}"/><circle cx="${x-28*s}" cy="${b-276*s}" r="${26*s}" fill="#76BA96" opacity=".7"/>`},
  farTree(x,y,r,c="#A9CFB8"){return `<rect x="${x-3}" y="${y-r}" width="6" height="${r}" fill="#9CB9A6"/><circle cx="${x}" cy="${y-r*1.4}" r="${r*.75}" fill="${c}"/>`},
- ground(lawn,opts={}){let s=`<path d="M0 640C300 610 520 626 800 618S1300 600 1600 628V700H0Z" fill="${opts.far||"#CFE5D6"}"/>`;
+ ground(lawn,opts={}){let s=`<path d="M-400 640L0 640C300 610 520 626 800 618S1300 600 1600 628H2000V700H-400Z" fill="${opts.far||"#CFE5D6"}"/>`;
   [[120,630,26],[180,626,20],[640,622,22],[1240,612,24],[1300,616,18],[1520,626,22]].forEach(([x,y,r])=>s+=FX.farTree(x,y,r,opts.farT));
-  s+=`<rect x="0" y="652" width="1600" height="248" fill="url(#${lawn})"/>`;
-  s+=`<rect x="0" y="${GB.walk}" width="1600" height="34" fill="#EDE6D8"/>`;for(let x=40;x<1600;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#D9D0BF" stroke-width="2"/>`;
-  s+=`<rect x="0" y="${GB.walk+34}" width="1600" height="6" fill="#CFC6B4"/><rect x="0" y="${GB.walk+40}" width="1600" height="40" fill="#6DB28F"/>`;return s},
+  s+=`<rect y="652" x="-400" width="2400" height="248" fill="url(#${lawn})"/>`;
+  s+=`<rect y="${GB.walk}" x="-400" width="2400" height="34" fill="#EDE6D8"/>`;for(let x=40-480;x<2000;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#D9D0BF" stroke-width="2"/>`;
+  s+=`<rect y="${GB.walk+34}" x="-400" width="2400" height="6" fill="#CFC6B4"/><rect y="${GB.walk+40}" x="-400" width="2400" height="40" fill="#6DB28F"/>`;return s},
  path(cx){return `<path d="M${cx-60} ${GB.base+18}H${cx+60}L${cx+74} ${GB.walk}H${cx-74}Z" fill="#E6DCC8"/>`},
  fence(x0,x1,y,c="#FFF8EC"){let s=`<rect x="${x0}" y="${y-30}" width="${x1-x0}" height="6" fill="${c}"/><rect x="${x0}" y="${y-14}" width="${x1-x0}" height="6" fill="${c}"/>`;for(let x=x0+4;x<x1-6;x+=20)s+=`<path d="M${x} ${y}V${y-40}l5 -7l5 7V${y}Z" fill="${c}"/>`;return s+`<rect x="${x0}" y="${y-2}" width="${x1-x0}" height="3" fill="#2F5E4A" opacity=".2"/>`},
  mailbox(x,y,c="#41608A"){return `<rect x="${x-4}" y="${y-70}" width="8" height="70" fill="#8A5A3B"/><path d="M${x-26} ${y-70}V${y-96}a14 14 0 0 1 14 -14h24a14 14 0 0 1 14 14V${y-70}Z" fill="${c}"/><rect x="${x+18}" y="${y-112}" width="4" height="26" fill="#FF6D5A"/><rect x="${x+18}" y="${y-112}" width="14" height="9" fill="#FF6D5A"/>`},
@@ -1183,7 +1194,7 @@ Object.assign(FX,{
 const W2=178,BOX=(x,G,inner,cls)=>FX.box(x,G-142,inner,cls);
 const ABOUTS={
  /* A: centred cottage, he sits on the front steps with a coffee, Max on the lawn */
- center(){const cx=800,b=GB.base;let s=`<defs>${FX.sky("a1s","#8FD0F1","#D9F1FB","#FFF4DE")}${FX.lawnG("a1g")}</defs><rect width="1600" height="900" fill="url(#a1s)"/>`+FX.sun(1420,150,54)+FX.cloud(260,170,1,.9)+FX.cloud(1180,260,.7,.8,"drift d2")+FX.gull(1060,170,1.1)+FX.gull(1100,150,.8);
+ center(){const cx=800,b=GB.base;let s=`<defs>${FX.sky("a1s","#8FD0F1","#D9F1FB","#FFF4DE")}${FX.lawnG("a1g")}</defs><rect x="-400" width="2400" height="900" fill="url(#a1s)"/>`+FX.sun(1420,150,54)+FX.cloud(260,170,1,.9)+FX.cloud(1180,260,.7,.8,"drift d2")+FX.gull(1060,170,1.1)+FX.gull(1100,150,.8);
   s+=FX.ground("a1g")+FX.ytree(470,b+10,1)+FX.path(cx);
   s+=FX.house(cx,b,{wall:"#FFF8EC",line:"#F1E6D2",roof:"#FF6D5A",roofD:"#C9573F",door:"#5FB8A0",trim:"#FFFFFF",shut:"#41608A",box:"#8A5A3B"});
   s+=FX.bush(cx-150,b+8,1)+FX.bush(cx+156,b+8,.9)+FX.flowers(cx-170,cx-90,b+30)+FX.flowers(cx+96,cx+180,b+30);
@@ -1193,7 +1204,7 @@ const ABOUTS={
   s+=BOX(880,GB.walk+14,FX.stand2,"pb")+`<g class="pb">`+FX.dogSit(1010,GB.walk+26,.7)+`</g>`;
   return {svg:s,gy:GB.gy,xr:880,wk:W2,fx:860,txt:{x0:330,x1:1270,y1:410,mob:410,align:"center"}}},
  /* B: house on the left with a full-width porch, he sits on the bench, Max on the porch boards */
- porch(cx=330,tx=cx+290,mx=cx+440,plain=false,sun=[180,140]){const b=GB.base;let s=`<defs>${FX.sky("a2s","#7CC6EE","#CFEDFA","#F4FAF6")}${FX.lawnG("a2g","#93CFAE","#6DB28F")}</defs><rect width="1600" height="900" fill="url(#a2s)"/>`+FX.sun(sun[0],sun[1],48)+FX.cloud(560,150,.9,.9)+FX.cloud(1300,110,1.1,.85,"drift d2")+FX.cloud(980,250,.6,.7,"drift d3");
+ porch(cx=330,tx=cx+290,mx=cx+440,plain=false,sun=[180,140]){const b=GB.base;let s=`<defs>${FX.sky("a2s","#7CC6EE","#CFEDFA","#F4FAF6")}${FX.lawnG("a2g","#93CFAE","#6DB28F")}</defs><rect x="-400" width="2400" height="900" fill="url(#a2s)"/>`+FX.sun(sun[0],sun[1],48)+FX.cloud(560,150,.9,.9)+FX.cloud(1300,110,1.1,.85,"drift d2")+FX.cloud(980,250,.6,.7,"drift d3");
   s+=FX.ground("a2g",{far:"#D5EADD"})+FX.ytree(tx,b+20,.82,["#3F7A61","#4E8F72","#5FA383"]);
   s+=FX.house(cx,b,{wall:"#DFF1EA",line:"#CBE4DA",roof:"#41608A",roofD:"#2E4A6B",trim2:"#24405F",door:"#FF6D5A",trim:"#FFFFFF",shut:"#5FB8A0",box:"#41608A"});
   /* full-width porch: deck, roof, posts, rail, steps on the right end */
@@ -1209,12 +1220,12 @@ const ABOUTS={
   s+=BOX(cx+340,GB.walk+14,FX.stand2,"pb")+`<g class="pb">`+FX.dogSit(cx+470,GB.walk+26,.7)+`</g>`;
   return {svg:s,gy:GB.gy,xr:cx+340,wk:W2,fx:cx+140,txt:{x0:820,x1:1500,y1:770,mob:420,align:"left"}}},
  /* C: house on the left in a row of homes, he ties his shoes on the step, Max waits with the leash */
- shoes(){const cx=360,b=GB.base;let s=`<defs>${FX.sky("a3s","#A7D9F2","#E6F5FB","#FFEACB")}${FX.lawnG("a3g")}</defs><rect width="1600" height="900" fill="url(#a3s)"/>`+FX.sun(1180,600,60)+FX.cloud(700,140,1,.9)+FX.cloud(1380,200,.8,.85,"drift d2")+FX.gull(560,230,1.1);
-  s+=`<path d="M0 640C300 610 520 626 800 618S1300 600 1600 628V700H0Z" fill="#CFE5D6"/>`;
+ shoes(){const cx=360,b=GB.base;let s=`<defs>${FX.sky("a3s","#A7D9F2","#E6F5FB","#FFEACB")}${FX.lawnG("a3g")}</defs><rect x="-400" width="2400" height="900" fill="url(#a3s)"/>`+FX.sun(1180,600,60)+FX.cloud(700,140,1,.9)+FX.cloud(1380,200,.8,.85,"drift d2")+FX.gull(560,230,1.1);
+  s+=`<path d="M-400 640L0 640C300 610 520 626 800 618S1300 600 1600 628H2000V700H-400Z" fill="#CFE5D6"/>`;
   [[1000,640,"#E8D5C0","#C9A88C"],[1260,646,"#DCE7EF","#9FB3C4"],[1480,640,"#F0DDD3","#D4A79A"]].forEach(([x,y,w,r])=>s+=`<rect x="${x-60}" y="${y-60}" width="120" height="70" fill="${w}"/><path d="M${x-74} ${y-58}L${x} ${y-116}L${x+74} ${y-58}Z" fill="${r}"/><rect x="${x-40}" y="${y-44}" width="22" height="22" fill="#fff" opacity=".7"/><rect x="${x+18}" y="${y-44}" width="22" height="22" fill="#fff" opacity=".7"/>`);
   [[880,640,24],[1130,644,22],[1370,646,26],[90,630,22]].forEach(([x,y,r])=>s+=FX.farTree(x,y,r));
-  s+=`<rect x="0" y="652" width="1600" height="248" fill="url(#a3g)"/><rect x="0" y="${GB.walk}" width="1600" height="34" fill="#EDE6D8"/>`;for(let x=40;x<1600;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#D9D0BF" stroke-width="2"/>`;
-  s+=`<rect x="0" y="${GB.walk+34}" width="1600" height="6" fill="#CFC6B4"/><rect x="0" y="${GB.walk+40}" width="1600" height="40" fill="#6DB28F"/>`;
+  s+=`<rect y="652" x="-400" width="2400" height="248" fill="url(#a3g)"/><rect y="${GB.walk}" x="-400" width="2400" height="34" fill="#EDE6D8"/>`;for(let x=40-480;x<2000;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#D9D0BF" stroke-width="2"/>`;
+  s+=`<rect y="${GB.walk+34}" x="-400" width="2400" height="6" fill="#CFC6B4"/><rect y="${GB.walk+40}" x="-400" width="2400" height="40" fill="#6DB28F"/>`;
   s+=FX.ytree(110,b+16,.9)+FX.path(cx);
   s+=FX.house(cx,b,{wall:"#FFE2A6",line:"#F4D28E",roof:"#E2523F",roofD:"#B8432F",trim2:"#9C3726",door:"#0F3038",trim:"#FFFFFF",shut:"#FF8A72",box:"#8A5A3B"});
   s+=FX.bush(cx-160,b+8,.95)+FX.bush(cx+164,b+8,.9)+FX.flowers(cx-180,cx-96,b+30)+FX.flowers(cx+100,cx+186,b+30);
@@ -1238,7 +1249,7 @@ ABOUTS.cx_big=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<760?
 ABOUTS.cx_stand=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<760?570:800,txt:{hl:224,x0:760,x1:1410,y0:250,y1:792,mob:430,em:17}});
 ABOUTS.ag_title=()=>Object.assign(ABOUTS.porch(600,960,0,true,[1380,150]),{fx:innerWidth<760?740:800,txt:{x0:170,x1:900,y0:90,y1:430,mob:430,em:17}});
 ABOUTS.ag_post=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<760?570:800,pc:{k:.58,m:.045},fd:.02,txt:{x0:0,x1:0,y1:900,mob:430,em:18}});
-ABOUTS.ag_dlg=()=>{const d=200,P=ABOUTS.porch(520,230,0,true,[1360,330]);P.svg=`<g transform="translate(0 ${-d})">${P.svg}</g><rect y="${900-d-2}" width="1600" height="${d+2}" fill="#6DB28F"/>`;P.gy-=d;return Object.assign(P,{fx:innerWidth<760?660:800,txt:{full:1,x0:0,x1:0,y0:716,y1:884,mb:676,mob:676,em:16}})};
+ABOUTS.ag_dlg=()=>{const d=200,P=ABOUTS.porch(520,230,0,true,[1360,330]);P.svg=`<g transform="translate(0 ${-d})">${P.svg}</g><rect y="${900-d-2}" x="-400" width="2400" height="${d+2}" fill="#6DB28F"/>`;P.gy-=d;return Object.assign(P,{fx:innerWidth<760?660:800,txt:{full:1,x0:0,x1:0,y0:716,y1:884,mb:676,mob:676,em:16}})};
 ABOUTS.sc_post=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<760?570:800,pc:{k:.52,m:.045},fd:.02,txt:{x0:0,x1:0,y1:900,mob:430,em:18}});
 ABOUTS.sc_sign=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<760?570:800,txt:{hl:224,x0:820,x1:1340,y0:110,y1:676,mob:430,em:17}});
 ABOUTS.sc_sky=()=>Object.assign(ABOUTS.porch(430,150,0,true),{fx:innerWidth<760?570:800,txt:{hl:150,x0:770,x1:1490,y0:165,y1:530,mob:430,em:17}});
@@ -1251,10 +1262,10 @@ Object.assign(FX,{
    +`<rect x="-24" y="-140" width="48" height="40" rx="14" fill="#E7F4F1"/><rect x="-16" y="-130" width="32" height="18" rx="6" fill="#0F3038"/><circle cx="-7" cy="-121" r="3.2" fill="#5FB8EE"/><circle cx="7" cy="-121" r="3.2" fill="#5FB8EE"/><line x1="0" y1="-140" x2="0" y2="-156" stroke="#41608A" stroke-width="3"/><circle class="blink" cx="0" cy="-160" r="5" fill="#FF6D5A"/>${extra}</g>`},
  lamp(x,b){return `<rect x="${x-3}" y="${b-150}" width="6" height="150" fill="#41608A"/><rect x="${x-10}" y="${b-8}" width="20" height="8" rx="2" fill="#41608A"/><path d="M${x-14} ${b-150}h28l-6 -22h-16z" fill="#41608A"/><circle cx="${x}" cy="${b-160}" r="7" fill="#FFE2A8"/>`},
  bench(x,b,c="#C9573F"){return `<rect x="${x}" y="${b-40}" width="110" height="10" rx="3" fill="${c}"/><rect x="${x}" y="${b-64}" width="110" height="10" rx="3" fill="${c}"/><rect x="${x+10}" y="${b-30}" width="7" height="30" fill="#41608A"/><rect x="${x+93}" y="${b-30}" width="7" height="30" fill="#41608A"/><rect x="${x+14}" y="${b-64}" width="6" height="30" fill="#41608A"/><rect x="${x+90}" y="${b-64}" width="6" height="30" fill="#41608A"/>`},
- street(far){let s=`<path d="M0 640C300 616 520 628 800 620S1300 606 1600 630V700H0Z" fill="${far||"#D3E6DC"}"/>`;
-  s+=`<rect x="0" y="652" width="1600" height="180" fill="#E9E1D2"/>`;for(let x=-30;x<1600;x+=120)s+=`<line x1="${x}" y1="700" x2="${x+40}" y2="${GB.walk}" stroke="#DDD3C0" stroke-width="2"/>`;
-  s+=`<rect x="0" y="${GB.walk}" width="1600" height="34" fill="#F1EBDF"/>`;for(let x=40;x<1600;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#DDD3C0" stroke-width="2"/>`;
-  return s+`<rect x="0" y="${GB.walk+34}" width="1600" height="6" fill="#CFC6B4"/><rect x="0" y="${GB.walk+40}" width="1600" height="40" fill="#9AA8B0"/><g opacity=".7">`+[0,1,2,3,4,5,6,7].map(k=>`<rect x="${k*220+40}" y="${GB.walk+58}" width="90" height="5" rx="2" fill="#F3F7F6"/>`).join("")+`</g>`},
+ street(far){let s=`<path d="M-400 640L0 640C300 616 520 628 800 620S1300 606 1600 630H2000V700H-400Z" fill="${far||"#D3E6DC"}"/>`;
+  s+=`<rect y="652" x="-400" width="2400" height="180" fill="#E9E1D2"/>`;for(let x=-30-480;x<2000;x+=120)s+=`<line x1="${x}" y1="700" x2="${x+40}" y2="${GB.walk}" stroke="#DDD3C0" stroke-width="2"/>`;
+  s+=`<rect y="${GB.walk}" x="-400" width="2400" height="34" fill="#F1EBDF"/>`;for(let x=40-480;x<2000;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#DDD3C0" stroke-width="2"/>`;
+  return s+`<rect y="${GB.walk+34}" x="-400" width="2400" height="6" fill="#CFC6B4"/><rect y="${GB.walk+40}" x="-400" width="2400" height="40" fill="#9AA8B0"/><g opacity=".7">`+[0,1,2,3,4,5,6,7].map(k=>`<rect x="${k*220+40}" y="${GB.walk+58}" width="90" height="5" rx="2" fill="#F3F7F6"/>`).join("")+`</g>`},
  crate(x,y,w,h,lab,c="#E8C48A"){return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="${c}"/><rect x="${x}" y="${y}" width="${w}" height="8" rx="3" fill="#000" opacity=".08"/><text x="${x+w/2}" y="${y+h/2+6}" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-weight="600" font-size="15" fill="#8A5A3B">${lab}</text>`},
  bubble(x,y,txt,w){return `<g class="bob"><rect x="${x}" y="${y}" width="${w}" height="42" rx="14" fill="#fff"/><path d="M${x+26} ${y+40}l-6 16 22 -16z" fill="#fff"/><text x="${x+w/2}" y="${y+27}" text-anchor="middle" font-family="Albert Sans,sans-serif" font-weight="700" font-size="17" fill="#0F3038">${txt}</text></g>`},
  win(x,y,cols,rows,w,h,gx,gy,c="#CFEAF6"){let s="";for(let r=0;r<rows;r++)for(let k=0;k<cols;k++)s+=`<rect x="${x+k*(w+gx)}" y="${y+r*(h+gy)}" width="${w}" height="${h}" rx="2" fill="${c}"/>`;return s}
@@ -1262,7 +1273,7 @@ Object.assign(FX,{
 /* Background scenes: low horizon, soft color, detail near the ground. Nothing above y ~560 but sky
    and pale far silhouettes, so the chapter text always sits on calm sky. */
 Object.assign(FX,{
- hz(y,c,amp=14){return `<path d="M0 ${y+amp}C260 ${y-amp} 520 ${y+amp*.6} 820 ${y-amp*.4}S1340 ${y+amp} 1600 ${y-amp*.6}V720H0Z" fill="${c}"/>`},
+ hz(y,c,amp=14){return `<path d="M-400 ${y+amp}L0 ${y+amp}C260 ${y-amp} 520 ${y+amp*.6} 820 ${y-amp*.4}S1340 ${y+amp} 1600 ${y-amp*.6}H2000V720H-400Z" fill="${c}"/>`},
  soft(x,y,s,o=.55){return `<g opacity="${o}">`+FX.cloud(x,y,s,1,"drift")+`</g>`},
  planter(x,b,s=.55){return `<rect x="${x-30}" y="${b-8}" width="60" height="34" rx="6" fill="#D9CDB4"/>`+FX.ytree(x,b-8,s,["#7FAE96","#8DBBA2","#9CC7AE"])},
  cart(x,b,c="#E7A595"){return `<rect x="${x}" y="${b-54}" width="104" height="62" rx="8" fill="${c}"/><rect x="${x}" y="${b-32}" width="104" height="10" fill="#FBF3E8"/><path d="M${x-14} ${b-54}l16 -30h100l16 30z" fill="#F2D29A"/><circle cx="${x+20}" cy="${b+14}" r="9" fill="#7D8F99"/><circle cx="${x+84}" cy="${b+14}" r="9" fill="#7D8F99"/>`},
@@ -1272,7 +1283,7 @@ Object.assign(FX,{
 const MT=["#8DBBA2","#9CC7AE","#AFD3BD"];
 const AREAS_FS=[
  /* 0 Data & AI: a low, quiet archive building at the end of a lawn; a few crates by the door */
- ()=>{const b=GB.base;let s=`<defs>${FX.sky("f0s","#D4EAF5","#E9F5FA","#F6FAF6")}${FX.lawnG("f0g","#B5D8C2","#9CCAAE")}</defs><rect width="1600" height="900" fill="url(#f0s)"/>`+FX.soft(260,560,.7)+FX.soft(1380,548,.6);
+ ()=>{const b=GB.base;let s=`<defs>${FX.sky("f0s","#D4EAF5","#E9F5FA","#F6FAF6")}${FX.lawnG("f0g","#B5D8C2","#9CCAAE")}</defs><rect x="-400" width="2400" height="900" fill="url(#f0s)"/>`+FX.soft(260,560,.7)+FX.soft(1380,548,.6);
   s+=FX.hz(590,"#DCEBE4",12);
   s+=FX.ground("f0g",{far:"#D2E6DA",farT:"#BFDACB"});
   /* archive */
@@ -1285,7 +1296,7 @@ const AREAS_FS=[
   s+=FX.ytree(240,b+10,.58,MT)+FX.mbench(420,b+24)+FX.mlamp(640,b+30);
   return {svg:s,ty:440,fx:900}},
  /* 1 Stealth: a small neighbourhood park at golden hour; a cafe kiosk and a produce stand */
- ()=>{const b=GB.base;let s=`<defs>${FX.sky("f1s","#FBE4D3","#FDF0E5","#FFF8F0")}${FX.lawnG("f1g","#C2DDB9","#A9CFA6")}</defs><rect width="1600" height="900" fill="url(#f1s)"/>`+FX.soft(300,556,.7,.6)+FX.soft(1300,546,.55,.5);
+ ()=>{const b=GB.base;let s=`<defs>${FX.sky("f1s","#FBE4D3","#FDF0E5","#FFF8F0")}${FX.lawnG("f1g","#C2DDB9","#A9CFA6")}</defs><rect x="-400" width="2400" height="900" fill="url(#f1s)"/>`+FX.soft(300,556,.7,.6)+FX.soft(1300,546,.55,.5);
   s+=`<circle cx="1180" cy="600" r="54" fill="#FCD9B0" opacity=".7"/>`+FX.hz(596,"#F1E2D2",12);
   s+=FX.ground("f1g",{far:"#E6E3CF",farT:"#CFDDBF"});
   /* kiosk */
@@ -1299,29 +1310,29 @@ const AREAS_FS=[
   s+=FX.ytree(470,b+8,.6,MT)+FX.ytree(1340,b+8,.64,MT)+FX.mbench(1440,b+24)+FX.bush(560,b+12,.5,"#8DBBA2","#9CC7AE")+FX.mlamp(200,b+30);
   return {svg:s,ty:420,fx:820}},
  /* 2 Sparkball: a quiet pitch with the stadium low on the horizon */
- ()=>{const b=GB.base;let s=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}</defs><rect width="1600" height="900" fill="url(#f2s)"/>`+FX.soft(220,540,.65)+FX.soft(1420,532,.6);
+ ()=>{const b=GB.base;let s=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}</defs><rect x="-400" width="2400" height="900" fill="url(#f2s)"/>`+FX.soft(220,540,.65)+FX.soft(1420,532,.6);
   /* stadium, pale and low */
-  s+=`<path d="M-20 664V606Q800 540 1620 606V664Z" fill="#CBDAE4"/><path d="M-20 640Q800 578 1620 640V664H-20Z" fill="#BCCDD9"/>`;
-  {let d="";for(let r=0;r<2;r++)for(let k=0;k<64;k++){const x=-6+k*26+(r%2)*12,y=618+r*14-Math.sin((k/63)*Math.PI)*32;d+=`<circle cx="${x}" cy="${y}" r="4" fill="${["#F1B6A8","#F4D79C","#B9D9EE","#FFFFFF"][(k+r)%4]}"/>`}s+=`<g opacity=".7">${d}</g>`}
-  s+=`<path d="M-20 604Q800 534 1620 604" stroke="#E4ECF1" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+  s+=`<path d="M-420 664V606H-20Q800 540 1620 606H2020V664Z" fill="#CBDAE4"/><path d="M-420 640H-20Q800 578 1620 640H2020V664H-420Z" fill="#BCCDD9"/>`;
+  {let d="";for(let r=0;r<2;r++)for(let k=-16;k<80;k++){const x=-6+k*26+(r%2)*12,y=618+r*14-Math.sin((Math.min(63,Math.max(0,k))/63)*Math.PI)*32;d+=`<circle cx="${x}" cy="${y}" r="4" fill="${["#F1B6A8","#F4D79C","#B9D9EE","#FFFFFF"][(k+r)%4]}"/>`}s+=`<g opacity=".7">${d}</g>`}
+  s+=`<path d="M-420 604H-20Q800 534 1620 604H2020" stroke="#E4ECF1" stroke-width="9" fill="none" stroke-linecap="round"/>`;
   [[330,560],[1270,560]].forEach(([x,y])=>s+=`<rect x="${x-2.5}" y="${y}" width="5" height="${606-y}" fill="#B7C7D2"/><rect x="${x-18}" y="${y-14}" width="36" height="16" rx="3" fill="#E4ECF1"/>`);
   /* pitch */
-  for(let k=0;k<6;k++)s+=`<rect x="0" y="${664+k*28}" width="1600" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
-  s+=`<g opacity=".75"><rect x="0" y="662" width="1600" height="4" fill="#F6F9F7"/><path d="M800 666V830" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="748" rx="110" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/></g>`;
+  for(let k=0;k<6;k++)s+=`<rect y="${664+k*28}" x="-400" width="2400" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
+  s+=`<g opacity=".75"><rect y="662" x="-400" width="2400" height="4" fill="#F6F9F7"/><path d="M800 666V830" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="748" rx="110" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/></g>`;
   [[170,1],[1430,-1]].forEach(([x,d])=>{s+=`<g opacity=".85"><rect x="${x-4}" y="680" width="7" height="110" fill="#fff"/><rect x="${x+d*66-3}" y="702" width="6" height="88" fill="#fff"/><path d="M${x} 680L${x+d*66} 702" stroke="#fff" stroke-width="6"/></g>`});
   s+=FX.spark(800,742,14);
-  s+=`<rect x="0" y="${GB.walk-6}" width="1600" height="6" fill="#93BDA4"/><rect x="0" y="${GB.walk}" width="1600" height="34" fill="#EDE6D8"/>`;for(let x=40;x<1600;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#D9D0BF" stroke-width="2"/>`;
-  s+=`<rect x="0" y="${GB.walk+34}" width="1600" height="6" fill="#CFC6B4"/><rect x="0" y="${GB.walk+40}" width="1600" height="40" fill="#8DBBA2"/>`;
+  s+=`<rect y="${GB.walk-6}" x="-400" width="2400" height="6" fill="#93BDA4"/><rect y="${GB.walk}" x="-400" width="2400" height="34" fill="#EDE6D8"/>`;for(let x=40-480;x<2000;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#D9D0BF" stroke-width="2"/>`;
+  s+=`<rect y="${GB.walk+34}" x="-400" width="2400" height="6" fill="#CFC6B4"/><rect y="${GB.walk+40}" x="-400" width="2400" height="40" fill="#8DBBA2"/>`;
   return {svg:s,ty:440,fx:800}},
  /* 3 Consulting: the Dallas skyline far off, a calm plaza in front */
- ()=>{const b=GB.base;let s=`<defs>${FX.sky("f3s","#D8E7F1","#ECF3F8","#F8FAFA")}</defs><rect width="1600" height="900" fill="url(#f3s)"/>`+FX.soft(300,520,.6,.5);
+ ()=>{const b=GB.base;let s=`<defs>${FX.sky("f3s","#D8E7F1","#ECF3F8","#F8FAFA")}</defs><rect x="-400" width="2400" height="900" fill="url(#f3s)"/>`+FX.soft(300,520,.6,.5);
   /* far skyline */
   {const far=[[120,560,90],[220,530,70],[300,575,80],[400,520,60],[470,548,90],[1040,540,80],[1130,505,70],[1210,552,90],[1310,530,60],[1380,565,100],[1490,545,80]];far.forEach(([x,t,w])=>s+=`<rect x="${x}" y="${t}" width="${w}" height="${680-t}" fill="#D7E3EB"/>`);}
   /* Reunion-style tower */
   s+=`<rect x="1004" y="500" width="8" height="180" fill="#CBDAE4"/><circle cx="1008" cy="494" r="18" fill="#CBDAE4"/>`;
   {const near=[[560,560,110],[680,585,90],[780,540,120],[910,575,100],[1520,590,90],[40,590,90]];near.forEach(([x,t,w])=>{s+=`<rect x="${x}" y="${t}" width="${w}" height="${680-t}" fill="#C6D6E1"/>`;for(let yy=t+16;yy<670;yy+=18)s+=`<rect x="${x+10}" y="${yy}" width="${w-20}" height="3" fill="#D8E4EC"/>`});}
   s+=FX.street("#E3ECF0");
-  s+=`<rect x="0" y="652" width="1600" height="22" fill="#B7D2C2"/><rect x="0" y="672" width="1600" height="4" fill="#A3C4B1"/>`;
+  s+=`<rect y="652" x="-400" width="2400" height="22" fill="#B7D2C2"/><rect y="672" x="-400" width="2400" height="4" fill="#A3C4B1"/>`;
   s+=FX.planter(300,b-2)+FX.planter(1320,b-2)+FX.mbench(470,b+24)+FX.mlamp(700,b+30)+FX.mlamp(1140,b+30)+FX.cart(880,b+16);
   return {svg:s,ty:440,fx:800}}
 ];
@@ -1337,10 +1348,10 @@ const tower=(x,t,w,c,o={})=>{let s=`<rect x="${x}" y="${t}" width="${w}" height=
  if(o.crown==="pyr")s+=`<path d="M${x} ${t}L${x+w/2} ${t-54}L${x+w} ${t}Z" fill="${c}"/>`;
  if(o.band)for(let yy=t+o.band;yy<G-20;yy+=o.band)s+=`<rect x="${x}" y="${yy}" width="${w}" height="3" fill="${o.bc||"#D8E4EC"}"/>`;
  if(o.win!==false)s+=win(x,t,w,G-t,o);return s};
-const base=()=>{let s=`<defs>${FX.sky("f3s","#D8E7F1","#ECF3F8","#F8FAFA")}</defs><rect width="1600" height="900" fill="url(#f3s)"/>`+FX.soft(240,300,.55,.45)+FX.soft(1360,250,.5,.4);return s};
-const ground=()=>{let s=`<rect x="0" y="${G}" width="1600" height="180" fill="#E9E1D2"/>`;for(let x=-30;x<1600;x+=120)s+=`<line x1="${x}" y1="700" x2="${x+40}" y2="${GB.walk}" stroke="#DDD3C0" stroke-width="2"/>`;
- s+=`<rect x="0" y="${GB.walk}" width="1600" height="34" fill="#F1EBDF"/>`;for(let x=40;x<1600;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#DDD3C0" stroke-width="2"/>`;
- s+=`<rect x="0" y="${GB.walk+34}" width="1600" height="6" fill="#CFC6B4"/><rect x="0" y="${GB.walk+40}" width="1600" height="40" fill="#9FB0B8"/>`;for(let x=20;x<1600;x+=150)s+=`<rect x="${x}" y="${GB.walk+58}" width="70" height="4" fill="#E9EEF0"/>`;return s};
+const base=()=>{let s=`<defs>${FX.sky("f3s","#D8E7F1","#ECF3F8","#F8FAFA")}</defs><rect x="-400" width="2400" height="900" fill="url(#f3s)"/>`+FX.soft(240,300,.55,.45)+FX.soft(1360,250,.5,.4);return s};
+const ground=()=>{let s=`<rect y="${G}" x="-400" width="2400" height="180" fill="#E9E1D2"/>`;for(let x=-30-480;x<2000;x+=120)s+=`<line x1="${x}" y1="700" x2="${x+40}" y2="${GB.walk}" stroke="#DDD3C0" stroke-width="2"/>`;
+ s+=`<rect y="${GB.walk}" x="-400" width="2400" height="34" fill="#F1EBDF"/>`;for(let x=40-480;x<2000;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#DDD3C0" stroke-width="2"/>`;
+ s+=`<rect y="${GB.walk+34}" x="-400" width="2400" height="6" fill="#CFC6B4"/><rect y="${GB.walk+40}" x="-400" width="2400" height="40" fill="#9FB0B8"/>`;for(let x=20-450;x<2000;x+=150)s+=`<rect x="${x}" y="${GB.walk+58}" width="70" height="4" fill="#E9EEF0"/>`;return s};
 const S={
 /* a: layered downtown skyline: pale far towers, a mid row of office towers with window grids, tallest at the edges */
 a:()=>{const b=GB.base;let s=base();
@@ -1398,17 +1409,17 @@ const lit=(L,R,T,n,seed)=>{let s="";const cols=Math.floor((R-L)/47),rows=Math.fl
 const hq=()=>{const L=330,R=1270,T=470;let s=glass(L,R,T)+lit(L,R,T,9,2);
  s+=`<path d="M${L} ${T}L${L+160} ${G}H${L}Z" fill="#fff" opacity=".12"/><path d="M${L+300} ${T}L${L+420} ${G}H${L+360}L${L+260} ${T}Z" fill="#fff" opacity=".1"/>`;
  const cx=800;s+=`<rect x="${cx-120}" y="${G-64}" width="240" height="64" fill="#8FA7B8"/><rect x="${cx-140}" y="${G-76}" width="280" height="14" rx="3" fill="#6F8A9C"/><rect x="${cx-34}" y="${G-60}" width="68" height="60" rx="34" fill="#DCE8EF" opacity=".9"/><rect x="${cx-2}" y="${G-60}" width="4" height="60" fill="#8FA7B8"/>`;return s};
-const sky=()=>`<defs>${FX.sky("f3s","#D8E7F1","#ECF3F8","#F8FAFA")}</defs><rect width="1600" height="900" fill="url(#f3s)"/>`+FX.soft(240,300,.55,.45)+FX.soft(1360,250,.5,.4);
-const ground=()=>{let s=`<rect x="0" y="${G}" width="1600" height="180" fill="#E9E1D2"/>`;for(let x=-30;x<1600;x+=120)s+=`<line x1="${x}" y1="700" x2="${x+40}" y2="${GB.walk}" stroke="#DDD3C0" stroke-width="2"/>`;
- s+=`<rect x="0" y="${GB.walk}" width="1600" height="34" fill="#F1EBDF"/>`;for(let x=40;x<1600;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#DDD3C0" stroke-width="2"/>`;
- s+=`<rect x="0" y="${GB.walk+34}" width="1600" height="6" fill="#CFC6B4"/><rect x="0" y="${GB.walk+40}" width="1600" height="40" fill="#9FB0B8"/>`;for(let x=20;x<1600;x+=150)s+=`<rect x="${x}" y="${GB.walk+58}" width="70" height="4" fill="#E9EEF0"/>`;return s};
+const sky=()=>`<defs>${FX.sky("f3s","#D8E7F1","#ECF3F8","#F8FAFA")}</defs><rect x="-400" width="2400" height="900" fill="url(#f3s)"/>`+FX.soft(240,300,.55,.45)+FX.soft(1360,250,.5,.4);
+const ground=()=>{let s=`<rect y="${G}" x="-400" width="2400" height="180" fill="#E9E1D2"/>`;for(let x=-30-480;x<2000;x+=120)s+=`<line x1="${x}" y1="700" x2="${x+40}" y2="${GB.walk}" stroke="#DDD3C0" stroke-width="2"/>`;
+ s+=`<rect y="${GB.walk}" x="-400" width="2400" height="34" fill="#F1EBDF"/>`;for(let x=40-480;x<2000;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#DDD3C0" stroke-width="2"/>`;
+ s+=`<rect y="${GB.walk+34}" x="-400" width="2400" height="6" fill="#CFC6B4"/><rect y="${GB.walk+40}" x="-400" width="2400" height="40" fill="#9FB0B8"/>`;for(let x=20-450;x<2000;x+=150)s+=`<rect x="${x}" y="${GB.walk+58}" width="70" height="4" fill="#E9EEF0"/>`;return s};
 const bush=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
 const people=b=>typeof pp==="function"?pp(620,b+20,{p:"walk",c:"#41608A",k:"#C98F6B",s:.9})+pp(1000,b+22,{p:"walk",c:"#5E7180",k:"#E9C3A6",s:.9,f:-1}):"";
 const S={
 /* 1 campus: low glass wings either side, trees behind and around, no towers */
 "1":()=>{const b=GB.base;let s=sky();
  [[60,560,70,"#AFD3BD"],[170,540,80,"#9CC7AE"],[290,555,60,"#8DBBA2"],[1310,555,60,"#8DBBA2"],[1430,540,80,"#9CC7AE"],[1540,560,70,"#AFD3BD"]].forEach(([x,y,r,c])=>s+=bush(x,y,r,c));
- s+=`<rect x="0" y="600" width="1600" height="60" fill="#B7D2C2"/>`;
+ s+=`<rect y="600" x="-400" width="2400" height="60" fill="#B7D2C2"/>`;
  s+=glass(120,330,560,{c:"#C2D4E0"})+lit(120,330,560,2,1)+glass(1270,1480,560,{c:"#C2D4E0"})+lit(1270,1480,560,2,4)+hq();
  s+=ground()+FX.ytree(60,b+8,.5,MT)+FX.ytree(1545,b+8,.5,MT)+FX.planter(230,b-2)+FX.planter(1370,b-2)+FX.mlamp(470,b+30)+FX.mlamp(1130,b+30)+people(b);
  return {svg:s,ty:440,fx:800}},
@@ -1577,8 +1588,8 @@ function optiGround2(k,b){let s="",gl="";
  let lights="";for(let x=300;x<1300;x+=40){const y=b-176+Math.sin((x-300)/1000*Math.PI)*30;lights+=`<circle cx="${x}" cy="${y}" r="4" fill="#FFE2A8"/>`;gl+=glow(x,y,14,.45)}
  s+=`<rect x="296" y="${b-180}" width="5" height="${200}" fill="#A88B6A"/><rect x="1300" y="${b-180}" width="5" height="${200}" fill="#A88B6A"/><path d="M300 ${b-178}Q800 ${b-118} 1302 ${b-178}" stroke="#7C8F99" stroke-width="2" fill="none"/><g class="tw">${lights}</g>`;
  /* fence */
- for(let x=0;x<1600;x+=26)s+=`<rect x="${x}" y="${b-70}" width="20" height="70" rx="3" fill="#C9B79A" opacity=".55"/>`;
- s+=`<rect x="0" y="${b-54}" width="1600" height="6" fill="#B7A48C" opacity=".55"/>`;
+ for(let x=0-416;x<2000;x+=26)s+=`<rect x="${x}" y="${b-70}" width="20" height="70" rx="3" fill="#C9B79A" opacity=".55"/>`;
+ s+=`<rect y="${b-54}" x="-400" width="2400" height="6" fill="#B7A48C" opacity=".55"/>`;
  /* grill */
  s+=`<path d="M396 ${b-52}h56a28 28 0 0 1 -56 0z" fill="#41608A"/><path d="M404 ${b-28}l-8 28M444 ${b-28}l8 28" stroke="#41608A" stroke-width="4"/><path d="M410 ${b-62}q4 -12 0 -22M424 ${b-64}q4 -12 0 -22M438 ${b-62}q4 -12 0 -22" stroke="#E7F4F1" stroke-width="3" fill="none" opacity=".45" stroke-linecap="round"/>`+pp(370,b+20,{c:OG.cl[3],k:OG.skin[2]});
  /* dinner table */
@@ -1670,7 +1681,7 @@ function houseGround(b){let s="",gl="";const hr=window.HR||"0";
   s+=counter+`<path d="M${kx+76} ${b-60}h40" stroke="#41608A" stroke-width="7" stroke-linecap="round"/><path d="M${kx+116} ${b-60}l26 -6" stroke="#41608A" stroke-width="5" stroke-linecap="round"/><g class="flip"><ellipse cx="${kx+96}" cy="${b-96}" rx="16" ry="5" fill="#E9B070"/><rect x="${kx+90}" y="${b-102}" width="10" height="4" rx="2" fill="#FFE47A"/></g>`+fridge(true);
   const [cb,cf]=couch("#5FB8A0","#4E9F8A");s+=cb+gp(lx+120,b-40,{c:OG.cl[1],k:OG.skin[1]})+`<g transform="rotate(-14 ${lx+180} ${b-40})">`+gp(lx+176,b-40,{c:OG.cl[3],k:OG.skin[0],f:-1,sl:true})+`</g>`+cf+`<text class="rise" x="${lx+178}" y="${b-112}" font-family="Gabarito,sans-serif" font-weight="800" font-size="16" fill="#B7A48C">z</text>`+lamp;gl+=glow(lx+150,b-50,100,.3);}
  if(hr==="5"&&window.SLY&&!houseGround.inner){
-  const P=stPreset(),G=stGrid(),W=innerWidth,H0=innerHeight,vis=900*W/H0,vx=vis<1600?Math.max(0,Math.min(1600-vis,900-vis/2)):0,sc=Math.max(W/1600,H0/900),k=P.k;
+  const P=stPreset(),G=stGrid(),W=innerWidth,H0=innerHeight,vis=900*W/H0,vx=vis<1600?Math.max(0,Math.min(1600-vis,900-vis/2)):800-Math.min(vis,2400)/2,sc=Math.max(W/Math.max(1600,Math.min(vis,2400)),H0/900),k=P.k;
   const vcS=vx+G.vc/sc,tcS=vx+(G.cl+G.tw/2)/sc;
   let hc=W<760?800:window.SWP?Math.max(400,Math.min(1100,tcS)):Math.max(430,Math.min(1250,vcS));
   houseGround.tx=window.SWP&&W>=760?800+(Math.min(1480,vcS)-hc)/k:null;
@@ -1711,7 +1722,7 @@ function houseGround(b){let s="",gl="";const hr=window.HR||"0";
  return {s,gl}}
 
 /* ---- Data & AI as a data center (window.DAV: 1 literal, 2 greenhouse, 3 cutaway) ---- */
-function dcScene(v){const b=GB.base;let s=`<defs>${FX.sky("f0s","#D4EAF5","#E9F5FA","#F6FAF6")}${FX.lawnG("f0g","#B5D8C2","#9CCAAE")}</defs><rect width="1600" height="900" fill="url(#f0s)"/>`+FX.soft(260,560,.7)+FX.soft(1380,548,.6);
+function dcScene(v){const b=GB.base;let s=`<defs>${FX.sky("f0s","#D4EAF5","#E9F5FA","#F6FAF6")}${FX.lawnG("f0g","#B5D8C2","#9CCAAE")}</defs><rect x="-400" width="2400" height="900" fill="url(#f0s)"/>`+FX.soft(260,560,.7)+FX.soft(1380,548,.6);
  s+=FX.hz(590,"#DCEBE4",12)+FX.ground("f0g",{far:"#D2E6DA",farT:"#BFDACB"});
  if(v==="1"){const L=780,R=1440;
   s+=`<ellipse cx="${(L+R)/2}" cy="${b+6}" rx="${(R-L)/2+40}" ry="12" fill="#5E8F79" opacity=".14"/>`;
@@ -1752,7 +1763,7 @@ window.D4V="1";
    Height budget: tops below ~652 under the button (x 640-960), ~600 elsewhere. */
 (function(){if(typeof AREAS_FS==="undefined"||!window.D4V)return;
 const b=GB.base,V=window.D4V;
-const bg=()=>`<defs>${FX.sky("f0s","#D4EAF5","#E9F5FA","#F6FAF6")}${FX.lawnG("f0g","#B5D8C2","#9CCAAE")}</defs><rect width="1600" height="900" fill="url(#f0s)"/>`+FX.soft(260,560,.7)+FX.soft(1380,548,.6)+FX.hz(590,"#DCEBE4",12)+FX.ground("f0g",{far:"#D2E6DA",farT:"#BFDACB"});
+const bg=()=>`<defs>${FX.sky("f0s","#D4EAF5","#E9F5FA","#F6FAF6")}${FX.lawnG("f0g","#B5D8C2","#9CCAAE")}</defs><rect x="-400" width="2400" height="900" fill="url(#f0s)"/>`+FX.soft(260,560,.7)+FX.soft(1380,548,.6)+FX.hz(590,"#DCEBE4",12)+FX.ground("f0g",{far:"#D2E6DA",farT:"#BFDACB"});
 const sh=(L,R)=>`<ellipse cx="${(L+R)/2}" cy="${b+6}" rx="${(R-L)/2+40}" ry="12" fill="#5E8F79" opacity=".14"/>`;
 const fan=(x,y,r=10)=>`<g transform="translate(${x} ${y})"><circle r="${r}" fill="#A9B6BD"/><g class="spin"><path d="M0 -${r-2}L3 0L0 ${r-2}L-3 0Z" fill="#7C8F99"/><path d="M-${r-2} 0L0 3L${r-2} 0L0 -3Z" fill="#7C8F99"/></g></g>`;
 const blink=(x,y,i,r=2.6)=>`<circle class="${i%3?"":"blink"}" cx="${x}" cy="${y}" r="${r}" fill="${["#5FB8A0","#FFC84A","#5FB8EE"][i%3]}"/>`;
@@ -1805,7 +1816,7 @@ window.D5V="A";
    Height budget: roof line ~600 (cards end ~550, link ~575-600 at 1280x720). */
 (function(){if(typeof AREAS_FS==="undefined"||!window.D5V)return;
 const b=GB.base,V=window.D5V;
-const bg=()=>`<defs>${FX.sky("f0s","#D4EAF5","#E9F5FA","#F6FAF6")}${FX.lawnG("f0g","#B5D8C2","#9CCAAE")}</defs><rect width="1600" height="900" fill="url(#f0s)"/>`+FX.soft(260,520,.7)+FX.soft(1380,508,.6)+FX.hz(590,"#DCEBE4",12)+FX.ground("f0g",{far:"#D2E6DA",farT:"#BFDACB"});
+const bg=()=>`<defs>${FX.sky("f0s","#D4EAF5","#E9F5FA","#F6FAF6")}${FX.lawnG("f0g","#B5D8C2","#9CCAAE")}</defs><rect x="-400" width="2400" height="900" fill="url(#f0s)"/>`+FX.soft(260,520,.7)+FX.soft(1380,508,.6)+FX.hz(590,"#DCEBE4",12)+FX.ground("f0g",{far:"#D2E6DA",farT:"#BFDACB"});
 const fan=(x,y,r)=>`<g transform="translate(${x} ${y})"><circle r="${r}" fill="#A9B6BD"/><g class="spin slow"><path d="M0 -${r-2}L4 0L0 ${r-2}L-4 0Z" fill="#7C8F99"/><path d="M-${r-2} 0L0 4L${r-2} 0L0 -4Z" fill="#7C8F99"/></g></g>`;
 const blink=(x,y,i,r)=>`<circle class="${i%3?"":"blink"}" cx="${x}" cy="${y}" r="${r}" fill="${["#5FB8A0","#FFC84A","#5FB8EE"][i%3]}"/>`;
 const chiller=(x,y,w)=>`<rect x="${x}" y="${y}" width="${w}" height="26" rx="4" fill="#C9D3D8"/>`+fan(x+w*.28,y+13,10)+fan(x+w*.72,y+13,10);
@@ -1860,7 +1871,7 @@ function CONST(W,H,seed=7,o={}){let z=seed>>>0;const R=()=>{z=(z+0x6D2B79F5)>>>0
 function stealthScene(v){const b=GB.base;let s="";
  const night=v==="a",dusk=v==="b",eve=v==="c";
  const sky=night?FX.sky("f1s","#0A2833","#1E4A56","#E9A47F"):dusk?FX.sky("f1s","#F6D9CF","#FBE3D2","#FDEBD8"):eve?FX.sky("f1s","#FBE0D2","#FDEDE2","#FFF6EC"):FX.sky("f1s","#FBE4D3","#FDF0E5","#FFF8F0");
- s+=`<defs>${sky}${FX.lawnG("f1g",night?"#9DBFA4":"#C2DDB9",night?"#7FA88C":"#A9CFA6")}<radialGradient id="f1glow"><stop offset="0" stop-color="#FFE2A8" stop-opacity=".9"/><stop offset="1" stop-color="#FFE2A8" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="900" fill="url(#f1s)"/>`;
+ s+=`<defs>${sky}${FX.lawnG("f1g",night?"#9DBFA4":"#C2DDB9",night?"#7FA88C":"#A9CFA6")}<radialGradient id="f1glow"><stop offset="0" stop-color="#FFE2A8" stop-opacity=".9"/><stop offset="1" stop-color="#FFE2A8" stop-opacity="0"/></radialGradient></defs><rect x="-400" width="2400" height="900" fill="url(#f1s)"/>`;
  if(night){let st="";let z=3;const R=()=>(z=(z*16807)%2147483647)/2147483647;for(let k=0;k<70;k++)st+=`<circle cx="${(R()*1600).toFixed(0)}" cy="${(40+R()*480).toFixed(0)}" r="${(.8+R()*1.4).toFixed(1)}" fill="#E7F4F1" opacity="${(.25+R()*.45).toFixed(2)}"/>`;s+=`<g class="tw">${st}</g>`;
   s+=FX.hz(596,"#B99A9A",12)}
  else{s+=FX.soft(300,556,.7,.6)+FX.soft(1300,546,.55,.5);s+=`<circle cx="1180" cy="600" r="54" fill="#FCD9B0" opacity=".7"/>`+FX.hz(596,dusk?"#EBD3CB":"#F1E2D2",12)}
@@ -1882,7 +1893,7 @@ function stealthScene(v){const b=GB.base;let s="";
   s+=`<g fill="#7D8F99" opacity=".8"><circle cx="700" cy="${b-6}" r="13"/><path d="M684 ${b+24}q16 -34 32 0z"/><circle cx="752" cy="${b-2}" r="12"/><path d="M737 ${b+26}q15 -32 30 0z"/><circle cx="1410" cy="${b-2}" r="12"/><path d="M1395 ${b+28}q15 -32 30 0z"/></g>`;
   s+=FX.ytree(380,b+8,.6,MT)+FX.ytree(1520,b+8,.6,MT)+FX.bush(1300,b+12,.5,"#8DBBA2","#9CC7AE")+FX.mlamp(200,b+30);
   return {svg:s,ty:420,fx:1080}}
- if(night&&window.STG){const G=("4567".includes(window.STG)?optiGround2:optiGround)(window.STG,b);s+=G.s+`<rect x="0" y="560" width="1600" height="340" fill="#123A46" opacity=".14"/>`+G.gl;return {svg:s,ty:window.STY&&"789".includes(window.STY)?470:420,fx:window.STY&&"16789".includes(window.STY)?900:window.STY==="3"?680:820}}
+ if(night&&window.STG){const G=("4567".includes(window.STG)?optiGround2:optiGround)(window.STG,b);s+=G.s+`<rect y="560" x="-400" width="2400" height="340" fill="#123A46" opacity=".14"/>`+G.gl;return {svg:s,ty:window.STY&&"789".includes(window.STY)?470:420,fx:window.STY&&"16789".includes(window.STY)?900:window.STY==="3"?680:820}}
  /* kiosk */
  const L=640,R=900;s+=`<ellipse cx="${(L+R)/2}" cy="${b+6}" rx="170" ry="11" fill="#7C8F6E" opacity=".12"/><rect x="${L}" y="${b-120}" width="${R-L}" height="120" rx="4" fill="#FBF3E8"/>`;
  {let a="";const n=9,w=(R-L+20)/n;for(let k=0;k<n;k++){const x=L-10+k*w;a+=`<path d="M${x} ${b-140}h${w}v20a${w/2} ${w/2} 0 0 1 ${-w} 0z" fill="${k%2?"#FBF3E8":"#EFA796"}"/>`}s+=a}
@@ -1891,7 +1902,7 @@ function stealthScene(v){const b=GB.base;let s="";
  [["#E9A27E",px+12],["#B9D08C",px+66],["#F0C27A",px+120]].forEach(([c,x])=>{s+=`<rect x="${x}" y="${b-66}" width="40" height="24" rx="3" fill="#C2A47A"/>`;for(let k=0;k<4;k++)s+=`<circle cx="${x+7+k*9}" cy="${b-70}" r="6" fill="${c}"/>`});
  s+=`<rect x="${px+8}" y="${b-150}" width="5" height="76" fill="#B59E7C"/><rect x="${px+157}" y="${b-150}" width="5" height="76" fill="#B59E7C"/><path d="M${px-10} ${b-150}h190l-12 22h-166z" fill="#9CC7AE"/>`;
  s+=FX.ytree(470,b+8,.6,MT)+FX.ytree(1340,b+8,.64,MT)+FX.mbench(1440,b+24)+FX.bush(560,b+12,.5,"#8DBBA2","#9CC7AE")+FX.mlamp(200,b+30)+LAN;
- if(night)s+=`<rect x="0" y="560" width="1600" height="340" fill="#123A46" opacity=".16"/><circle cx="200" cy="${b-96}" r="46" fill="url(#f1glow)"/><circle cx="${(L+R)/2}" cy="${b-78}" r="120" fill="url(#f1glow)" opacity=".5"/>`;
+ if(night)s+=`<rect y="560" x="-400" width="2400" height="340" fill="#123A46" opacity=".16"/><circle cx="200" cy="${b-96}" r="46" fill="url(#f1glow)"/><circle cx="${(L+R)/2}" cy="${b-78}" r="120" fill="url(#f1glow)" opacity=".5"/>`;
  return {svg:s,ty:420,fx:820}}
 AREAS_FS[1]=()=>stealthScene(window.STV);
 
@@ -1941,58 +1952,58 @@ addEventListener("resize",()=>requestAnimationFrame(stGridAlign));
 document.addEventListener("DOMContentLoaded",()=>{if(!window.SLY)return;document.documentElement.dataset.sly=window.SLY;if(window.SLR)document.documentElement.dataset.slr=window.SLR;const a=document.getElementById("areasvg");if(a)new MutationObserver(()=>requestAnimationFrame(stGridAlign)).observe(a,{childList:true,subtree:true});setInterval(()=>stGridAlign(),500)});
 
 /* ---- Sparkball variants (window.SBV: a matchday jumbotron, b game-day plaza, c night match) ---- */
-function sbPitch(night){let s="";for(let k=0;k<6;k++)s+=`<rect x="0" y="${664+k*28}" width="1600" height="28" fill="${night?(k%2?"#2F6B57":"#357460"):(k%2?"#AFD6BC":"#B9DCC4")}"/>`;
- const lc=night?"#E7F4F1":"#F6F9F7";s+=`<g opacity="${night?.85:.75}"><rect x="0" y="662" width="1600" height="4" fill="${lc}"/><path d="M800 666V830" stroke="${lc}" stroke-width="4"/><ellipse cx="800" cy="748" rx="110" ry="30" fill="none" stroke="${lc}" stroke-width="4"/></g>`;
+function sbPitch(night){let s="";for(let k=0;k<6;k++)s+=`<rect y="${664+k*28}" x="-400" width="2400" height="28" fill="${night?(k%2?"#2F6B57":"#357460"):(k%2?"#AFD6BC":"#B9DCC4")}"/>`;
+ const lc=night?"#E7F4F1":"#F6F9F7";s+=`<g opacity="${night?.85:.75}"><rect y="662" x="-400" width="2400" height="4" fill="${lc}"/><path d="M800 666V830" stroke="${lc}" stroke-width="4"/><ellipse cx="800" cy="748" rx="110" ry="30" fill="none" stroke="${lc}" stroke-width="4"/></g>`;
  [[170,1],[1430,-1]].forEach(([x,d])=>{s+=`<g opacity=".85"><rect x="${x-4}" y="680" width="7" height="110" fill="#fff"/><rect x="${x+d*66-3}" y="702" width="6" height="88" fill="#fff"/><path d="M${x} 680L${x+d*66} 702" stroke="#fff" stroke-width="6"/></g>`});
  if(night)s+=`<circle cx="800" cy="742" r="48" fill="#FFC84A" opacity=".18"/>`;
  return s+FX.spark(800,742,14)}
-function sbWalk(c){let s=`<rect x="0" y="${GB.walk-6}" width="1600" height="6" fill="${c||"#93BDA4"}"/><rect x="0" y="${GB.walk}" width="1600" height="34" fill="#EDE6D8"/>`;for(let x=40;x<1600;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#D9D0BF" stroke-width="2"/>`;
- return s+`<rect x="0" y="${GB.walk+34}" width="1600" height="6" fill="#CFC6B4"/><rect x="0" y="${GB.walk+40}" width="1600" height="40" fill="#8DBBA2"/>`}
+function sbWalk(c){let s=`<rect y="${GB.walk-6}" x="-400" width="2400" height="6" fill="${c||"#93BDA4"}"/><rect y="${GB.walk}" x="-400" width="2400" height="34" fill="#EDE6D8"/>`;for(let x=40-480;x<2000;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#D9D0BF" stroke-width="2"/>`;
+ return s+`<rect y="${GB.walk+34}" x="-400" width="2400" height="6" fill="#CFC6B4"/><rect y="${GB.walk+40}" x="-400" width="2400" height="40" fill="#8DBBA2"/>`}
 function fan(x,b,c,s=1,flip=1){return `<g transform="translate(${x} ${b}) scale(${s*flip} ${s})"><rect x="-9" y="-30" width="7" height="30" rx="3" fill="#7D8F99"/><rect x="2" y="-30" width="7" height="30" rx="3" fill="#7D8F99"/><rect x="-13" y="-70" width="26" height="44" rx="11" fill="${c}"/><circle cx="0" cy="-82" r="11" fill="#E9C3A6"/><path d="M-11 -84a11 11 0 0 1 22 0z" fill="${c}"/></g>`}
 function sparkScene(v){const b=GB.base;let s="";
  if("efgh".includes(v)){const IMG=(x="")=>`<image href="assets/sparkball-stadium.webp" x="0" y="-2.4" width="1600" height="902.4" preserveAspectRatio="xMidYMax slice" ${x}/>`;
   s+=`<defs><linearGradient id="f2scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A2833" stop-opacity=".85"/><stop offset=".4" stop-color="#0A2833" stop-opacity=".55"/><stop offset=".7" stop-color="#0A2833" stop-opacity=".15"/><stop offset="1" stop-color="#0A2833" stop-opacity="0"/></linearGradient>
    <filter id="f2bl" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="9"/></filter>
-   <linearGradient id="f2bm" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#fff"/><stop offset=".68" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="f2mk"><rect width="1600" height="900" fill="url(#f2bm)"/></mask>
+   <linearGradient id="f2bm" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#fff"/><stop offset=".68" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="f2mk"><rect x="-400" width="2400" height="900" fill="url(#f2bm)"/></mask>
    <filter id="f2duo" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues=".04 .55"/><feFuncG type="table" tableValues=".16 .78"/><feFuncB type="table" tableValues=".2 .84"/></feComponentTransfer></filter>
    <filter id="f2ds"><feColorMatrix type="saturate" values=".55"/></filter></defs>`;
-  if(v==="e"||v==="h")s+=IMG('filter="url(#f2ds)"')+`<rect width="1600" height="900" fill="#0A2833" opacity=".5"/><rect width="1600" height="900" fill="url(#f2scr)"/>`;
-  if(v==="f")s+=IMG()+`<g mask="url(#f2mk)">${IMG('filter="url(#f2bl)"')}<rect width="1600" height="900" fill="#0A2833" opacity=".55"/></g>`;
-  if(v==="g")s+=`<g opacity=".9">${IMG('filter="url(#f2duo)"')}</g><rect width="1600" height="900" fill="url(#f2scr)" opacity=".7"/>`;
+  if(v==="e"||v==="h")s+=IMG('filter="url(#f2ds)"')+`<rect x="-400" width="2400" height="900" fill="#0A2833" opacity=".5"/><rect x="-400" width="2400" height="900" fill="url(#f2scr)"/>`;
+  if(v==="f")s+=IMG()+`<g mask="url(#f2mk)">${IMG('filter="url(#f2bl)"')}<rect x="-400" width="2400" height="900" fill="#0A2833" opacity=".55"/></g>`;
+  if(v==="g")s+=`<g opacity=".9">${IMG('filter="url(#f2duo)"')}</g><rect x="-400" width="2400" height="900" fill="url(#f2scr)" opacity=".7"/>`;
   if(v==="h"&&innerWidth>=760){/* the gameplay clip as a flat 16:9 panel laid over the jumbotron, square to the viewer */
    const W=372,H=209,X=823-W/2,Y=234;
    s+=`<rect x="${X-12}" y="${Y-12}" width="${W+24}" height="${H+24}" rx="16" fill="#0F3038" opacity=".55" transform="translate(0 10)"/><rect x="${X-10}" y="${Y-10}" width="${W+20}" height="${H+20}" rx="14" fill="#0F3038"/><rect x="${X-10}" y="${Y-10}" width="${W+20}" height="${H+20}" rx="14" fill="none" stroke="#9DD3EE" stroke-opacity=".35" stroke-width="2"/><foreignObject x="${X}" y="${Y}" width="${W}" height="${H}"><video xmlns="http://www.w3.org/1999/xhtml" src="assets/sparkball-clip.mp4" autoplay="" muted="" loop="" playsinline="" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:6px"></video></foreignObject>`}
-  s+=`<rect x="0" y="${GB.walk-14}" width="1600" height="14" fill="#0A2833" opacity=".18"/>`;
+  s+=`<rect y="${GB.walk-14}" x="-400" width="2400" height="14" fill="#0A2833" opacity=".18"/>`;
   return {svg:s+sbWalk("#5E9A55"),ty:440,fx:800}}
  if(v==="d"){/* the real Sparkball stadium art, with only the sidewalk drawn over it */
   s+=`<defs><linearGradient id="f2scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A2833" stop-opacity=".78"/><stop offset=".32" stop-color="#0A2833" stop-opacity=".45"/><stop offset=".55" stop-color="#0A2833" stop-opacity="0"/></linearGradient></defs>`;
-  s+=`<image href="assets/sparkball-stadium.webp" x="0" y="-2.4" width="1600" height="902.4" preserveAspectRatio="xMidYMax slice"/><rect width="1600" height="900" fill="url(#f2scr)"/>`;
-  s+=`<rect x="0" y="${GB.walk-14}" width="1600" height="14" fill="#0A2833" opacity=".18"/>`;
+  s+=`<image href="assets/sparkball-stadium.webp" x="0" y="-2.4" width="1600" height="902.4" preserveAspectRatio="xMidYMax slice"/><rect x="-400" width="2400" height="900" fill="url(#f2scr)"/>`;
+  s+=`<rect y="${GB.walk-14}" x="-400" width="2400" height="14" fill="#0A2833" opacity=".18"/>`;
   return {svg:s+sbWalk("#5E9A55"),ty:440,fx:800}}
  if(v==="b"||"ijk".includes(v)){/* game day: outside the arena, fans heading in; no pitch, no goals */
-  s+=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}</defs><rect width="1600" height="900" fill="url(#f2s)"/>`+FX.soft(220,520,.65)+FX.soft(1440,512,.6);
+  s+=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}</defs><rect x="-400" width="2400" height="900" fill="url(#f2s)"/>`+FX.soft(220,520,.65)+FX.soft(1440,512,.6);
   s+=`<path d="M160 700V600Q800 540 1440 600V700Z" fill="#DCE7EE"/><path d="M160 604Q800 544 1440 604" stroke="#C3D3DE" stroke-width="10" fill="none"/>`;
   for(let k=0;k<9;k++){const x=250+k*140;s+=`<path d="M${x} 700V${660}a36 36 0 0 1 72 0V700Z" fill="#B9CCD8"/>`}
   [[300,"#FF6D5A"],[620,"#F2A93B"],[980,"#5FB8A0"],[1300,"#5FB8EE"]].forEach(([x,c])=>s+=`<rect x="${x-2}" y="520" width="4" height="84" fill="#B7C7D2"/><path d="M${x+2} 524h44l-10 12 10 12h-44z" fill="${c}" opacity=".75" class="flag"/>`);
-  s+=`<rect x="0" y="700" width="1600" height="${GB.walk-700}" fill="#E9E3D6"/>`;for(let k=0;k<8;k++)s+=`<rect x="${k*210+60}" y="${716+(k%2)*40}" width="120" height="6" rx="3" fill="#DDD5C4"/>`;
+  s+=`<rect y="700" x="-400" width="2400" height="${GB.walk-700}" fill="#E9E3D6"/>`;for(let k=0;k<8;k++)s+=`<rect x="${k*210+60}" y="${716+(k%2)*40}" width="120" height="6" rx="3" fill="#DDD5C4"/>`;
   if(v==="b")s+=`<rect x="1080" y="${b-96}" width="120" height="96" rx="6" fill="#F4EDE0"/><path d="M1068 ${b-96}h144l-12 -22h-120z" fill="#EFA796"/><rect x="1100" y="${b-76}" width="80" height="34" rx="4" fill="#CFE3EA"/><text x="1140" y="${b-14}" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-weight="600" font-size="14" fill="#8A6A4A">TICKETS</text>`;
   const F=[[420,"#9FC6E0",.9,1],[470,"#F4B9A9",.85,1],[640,"#BFDDC7",.9,-1],[880,"#F2D29A",.95,1],[925,"#C9B7DE",.85,1],[1290,"#9FC6E0",.9,-1],[1350,"#F4B9A9",.95,1],[1480,"#BFDDC7",.88,1]];
   F.forEach(([x,c,sc,f])=>s+=`<ellipse cx="${x}" cy="${b+18}" rx="${20*sc}" ry="4" fill="#5E7A6E" opacity=".15"/>`+fan(x,b+16,c,sc,f));
   s+=FX.ytree(200,b+8,.6,MT)+FX.mlamp(760,b+30)+FX.mlamp(1560,b+30);
   return {svg:s+sbWalk("#D8CFBE"),ty:"ijk".includes(v)?560:440,fx:820}}
  if(v==="c"){/* night match under the floodlights; goals, no people */
-  s+=`<defs>${FX.sky("f2s","#0A2833","#16404C","#2B5A62")}<radialGradient id="f2fl"><stop offset="0" stop-color="#FFF3D0" stop-opacity=".85"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="900" fill="url(#f2s)"/>`;
+  s+=`<defs>${FX.sky("f2s","#0A2833","#16404C","#2B5A62")}<radialGradient id="f2fl"><stop offset="0" stop-color="#FFF3D0" stop-opacity=".85"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/></radialGradient></defs><rect x="-400" width="2400" height="900" fill="url(#f2s)"/>`;
   {let st="",z=9;const R=()=>(z=(z*16807)%2147483647)/2147483647;for(let k=0;k<60;k++)st+=`<circle cx="${(R()*1600).toFixed(0)}" cy="${(40+R()*440).toFixed(0)}" r="${(.8+R()*1.2).toFixed(1)}" fill="#E7F4F1" opacity="${(.2+R()*.4).toFixed(2)}"/>`;s+=`<g class="tw">${st}</g>`}
-  s+=`<path d="M-20 664V606Q800 540 1620 606V664Z" fill="#1F4A55"/><path d="M-20 640Q800 578 1620 640V664H-20Z" fill="#245562"/>`;
-  {let d="";for(let r=0;r<2;r++)for(let k=0;k<64;k++){const x=-6+k*26+(r%2)*12,y=618+r*14-Math.sin((k/63)*Math.PI)*32;d+=`<circle cx="${x}" cy="${y}" r="3.5" fill="${["#F1B6A8","#F4D79C","#B9D9EE","#FFFFFF"][(k+r)%4]}"/>`}s+=`<g opacity=".35">${d}</g>`}
+  s+=`<path d="M-420 664V606H-20Q800 540 1620 606H2020V664Z" fill="#1F4A55"/><path d="M-420 640H-20Q800 578 1620 640H2020V664H-420Z" fill="#245562"/>`;
+  {let d="";for(let r=0;r<2;r++)for(let k=-16;k<80;k++){const x=-6+k*26+(r%2)*12,y=618+r*14-Math.sin((Math.min(63,Math.max(0,k))/63)*Math.PI)*32;d+=`<circle cx="${x}" cy="${y}" r="3.5" fill="${["#F1B6A8","#F4D79C","#B9D9EE","#FFFFFF"][(k+r)%4]}"/>`}s+=`<g opacity=".35">${d}</g>`}
   [[250,1],[1350,-1]].forEach(([x,d])=>{s+=`<path d="M${x-30} 520L${x+d*520} 680H${x-d*80}Z" fill="#FFF3D0" opacity=".06"/><rect x="${x-3}" y="520" width="6" height="${664-520}" fill="#3E6470"/><rect x="${x-26}" y="504" width="52" height="22" rx="4" fill="#3E6470"/><g fill="#FFF6DA">`+[0,1,2,3].map(k=>`<circle cx="${x-18+k*12}" cy="515" r="4.5"/>`).join("")+`</g><circle cx="${x}" cy="515" r="60" fill="url(#f2fl)"/>`});
   s+=sbPitch(true);
   return {svg:s+sbWalk("#2A5F4E"),ty:440,fx:800}}
  /* a: matchday from the pitch; goals, no people */
- s+=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}</defs><rect width="1600" height="900" fill="url(#f2s)"/>`+FX.soft(220,540,.65)+FX.soft(1420,532,.6);
- s+=`<path d="M-20 664V606Q800 540 1620 606V664Z" fill="#CBDAE4"/><path d="M-20 640Q800 578 1620 640V664H-20Z" fill="#BCCDD9"/>`;
- {let d="";for(let r=0;r<2;r++)for(let k=0;k<64;k++){const x=-6+k*26+(r%2)*12,y=618+r*14-Math.sin((k/63)*Math.PI)*32;d+=`<circle cx="${x}" cy="${y}" r="4" fill="${["#F1B6A8","#F4D79C","#B9D9EE","#FFFFFF"][(k+r)%4]}"/>`}s+=`<g opacity=".55">${d}</g>`}
- s+=`<path d="M-20 604Q800 534 1620 604" stroke="#E4ECF1" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+ s+=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}</defs><rect x="-400" width="2400" height="900" fill="url(#f2s)"/>`+FX.soft(220,540,.65)+FX.soft(1420,532,.6);
+ s+=`<path d="M-420 664V606H-20Q800 540 1620 606H2020V664Z" fill="#CBDAE4"/><path d="M-420 640H-20Q800 578 1620 640H2020V664H-420Z" fill="#BCCDD9"/>`;
+ {let d="";for(let r=0;r<2;r++)for(let k=-16;k<80;k++){const x=-6+k*26+(r%2)*12,y=618+r*14-Math.sin((Math.min(63,Math.max(0,k))/63)*Math.PI)*32;d+=`<circle cx="${x}" cy="${y}" r="4" fill="${["#F1B6A8","#F4D79C","#B9D9EE","#FFFFFF"][(k+r)%4]}"/>`}s+=`<g opacity=".55">${d}</g>`}
+ s+=`<path d="M-420 604H-20Q800 534 1620 604H2020" stroke="#E4ECF1" stroke-width="9" fill="none" stroke-linecap="round"/>`;
  return {svg:s+sbPitch(false)+sbWalk(),ty:440,fx:800}}
 if(window.SBV)AREAS_FS[2]=()=>sparkScene(window.SBV);
 
@@ -2037,13 +2048,13 @@ const SBS={l:{x:430,y:176,w:740,h:416},m:{x:820,y:196,w:640,h:360},n:{x:380,y:15
 function arenaScene(v){const b=GB.base,S=SBS[v],ph=innerWidth<760;let s=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}
  <linearGradient id="f2led" x1="0" x2="1"><stop offset="0" stop-color="#5FB8A0"/><stop offset=".5" stop-color="#F2A93B"/><stop offset="1" stop-color="#FF6D5A"/></linearGradient>
  <pattern id="f2scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".22"/></pattern>
- <clipPath id="f2band"><path d="M140 640Q800 585 1460 640V662Q800 607 140 662Z"/></clipPath></defs><rect width="1600" height="900" fill="url(#f2s)"/>`+FX.soft(200,300,.7)+FX.soft(1450,250,.6);
+ <clipPath id="f2band"><path d="M140 640Q800 585 1460 640V662Q800 607 140 662Z"/></clipPath></defs><rect x="-400" width="2400" height="900" fill="url(#f2s)"/>`+FX.soft(200,300,.7)+FX.soft(1450,250,.6);
  /* a modern arena: smooth bowl, glass band, LED ribbon, roof canopy */
  s+=`<path d="M110 712V626Q800 560 1490 626V712Z" fill="#DCE7EE"/><path d="M140 640Q800 585 1460 640V662Q800 607 140 662Z" fill="#BFD9E8"/>`;
  s+=`<g clip-path="url(#f2band)" stroke="#E9F3F8" stroke-width="3" opacity=".8">`+Array.from({length:26},(_,k)=>`<line x1="${170+k*52}" y1="560" x2="${170+k*52}" y2="680"/>`).join("")+`</g>`;
  s+=`<path d="M100 624Q800 556 1500 624" stroke="#C3D3DE" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M150 676Q800 622 1450 676" stroke="url(#f2led)" stroke-width="6" fill="none" opacity=".85"/>`;
  [[260,"#5FB8A0"],[420,"#F2A93B"],[1180,"#FF6D5A"],[1340,"#5FB8EE"]].forEach(([x,c])=>s+=`<rect x="${x-14}" y="${678}" width="28" height="30" rx="2" fill="${c}" opacity=".75"/>`);
- s+=`<rect x="0" y="712" width="1600" height="${GB.walk-712}" fill="#E9E3D6"/>`;for(let k=0;k<8;k++)s+=`<rect x="${k*210+60}" y="${726+(k%2)*36}" width="120" height="6" rx="3" fill="#DDD5C4"/>`;
+ s+=`<rect y="712" x="-400" width="2400" height="${GB.walk-712}" fill="#E9E3D6"/>`;for(let k=0;k<8;k++)s+=`<rect x="${k*210+60}" y="${726+(k%2)*36}" width="120" height="6" rx="3" fill="#DDD5C4"/>`;
  /* the big screen, with the gameplay dimmed so it reads as background */
  if(!ph){s+=`<rect x="${S.x+S.w*.3-7}" y="${S.y+S.h}" width="14" height="${640-S.y-S.h+20}" fill="#7C8F99"/><rect x="${S.x+S.w*.7-7}" y="${S.y+S.h}" width="14" height="${640-S.y-S.h+20}" fill="#7C8F99"/>`;
   s+=`<rect x="${S.x-16}" y="${S.y-16}" width="${S.w+32}" height="${S.h+42}" rx="18" fill="#0F3038"/><rect x="${S.x-16}" y="${S.y+S.h+10}" width="${S.w+32}" height="16" fill="#0A2833"/>`+Array.from({length:Math.floor(S.w/14)},(_,k)=>`<circle cx="${S.x+7+k*14}" cy="${S.y+S.h+18}" r="2.6" fill="${["#F2A93B","#5FB8A0","#FF6D5A"][k%3]}" class="ledd" style="animation-delay:${(-k*.06).toFixed(2)}s"/>`).join("");
@@ -2130,7 +2141,7 @@ function stands(y0,y1,L,R,dark){/* tiered seating as solid curved bands */
 function stadiumScene(v){const b=GB.base,ph=innerWidth<760,S=SBQ;let s="";
  if(v==="q")s+=`<defs>${FX.sky("f2s","#F7D9C6","#FBE6D6","#FDF2E6")}<radialGradient id="f2fl"><stop offset="0" stop-color="#FFF3D0" stop-opacity=".8"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/></radialGradient></defs>`;
  else s+=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}<radialGradient id="f2fl"><stop offset="0" stop-color="#FFF3D0" stop-opacity=".8"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/></radialGradient></defs>`;
- s+=`<rect width="1600" height="900" fill="url(#f2s)"/>`;
+ s+=`<rect x="-400" width="2400" height="900" fill="url(#f2s)"/>`;
  if(v==="o"){/* outside: the stadium bowl, floodlights at the ends, the screen on the roof */
   s+=FX.soft(180,300,.6)+FX.soft(1440,260,.55);
   s+=flood(230,400,300,false)+flood(1370,400,300,false);
@@ -2138,19 +2149,19 @@ function stadiumScene(v){const b=GB.base,ph=innerWidth<760,S=SBQ;let s="";
   s+=`<path d="M200 640Q800 572 1400 640V664Q800 596 200 664Z" fill="#F2A93B" opacity=".55"/>`;
   [380,560,1040,1220].forEach(x=>s+=`<path d="M${x-34} 712V${686}a34 34 0 0 1 68 0V712Z" fill="#C3D3DE"/>`);
   if(!ph)s+=`<rect x="${S.x+S.w*.25-8}" y="${S.y+S.h}" width="16" height="${560-S.y-S.h}" fill="#93A3AA"/><rect x="${S.x+S.w*.75-8}" y="${S.y+S.h}" width="16" height="${560-S.y-S.h}" fill="#93A3AA"/>`+scr(S);
-  s+=`<rect x="0" y="712" width="1600" height="${GB.walk-712}" fill="#E9E3D6"/>`;
+  s+=`<rect y="712" x="-400" width="2400" height="${GB.walk-712}" fill="#E9E3D6"/>`;
   s+=pp(470,b+20,{p:"walk",c:OG.cl[0],k:OG.skin[1]})+pp(505,b+22,{p:"walk",c:OG.cl[1],k:OG.skin[0]})+pp(1150,b+22,{p:"walk",c:OG.cl[2],k:OG.skin[2],f:-1});
   s+=FX.ytree(90,b+8,.55,MT)+FX.ytree(1560,b+8,.55,MT);
   return {svg:s+sbWalk("#D8CFBE"),ty:600,fx:800}}
  if(v==="p"){/* inside: stands wrap the pitch, the screen hangs from the roof; no people */
-  s+=`<path d="M0 470Q800 400 1600 470V520H0Z" fill="#C3D3DE"/>`;
+  s+=`<path d="M-400 470L0 470Q800 400 1600 470H2000V520H-400Z" fill="#C3D3DE"/>`;
   s+=flood(160,430,0,false).replace(/<rect x="155"[^>]*>/,"")+flood(1440,430,0,false).replace(/<rect x="1435"[^>]*>/,"");
   s+=stands(505,665,-40,1640,false);
   if(!ph)s+=`<line x1="${S.x+S.w*.2}" y1="${S.y}" x2="${S.x+S.w*.2}" y2="420" stroke="#7C8F99" stroke-width="3"/><line x1="${S.x+S.w*.8}" y1="${S.y}" x2="${S.x+S.w*.8}" y2="420" stroke="#7C8F99" stroke-width="3"/>`;
-  s+=`<path d="M0 420Q800 360 1600 420" stroke="#B3C4CF" stroke-width="18" fill="none"/>`;
+  s+=`<path d="M-400 420L0 420Q800 360 1600 420L2000 420" stroke="#B3C4CF" stroke-width="18" fill="none"/>`;
   if(!ph)s+=scr(S);
-  for(let k=0;k<5;k++)s+=`<rect x="0" y="${686+k*28}" width="1600" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
-  s+=`<rect x="0" y="684" width="1600" height="4" fill="#F6F9F7"/><path d="M800 688V${GB.walk-6}" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="760" rx="120" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/>`;
+  for(let k=0;k<5;k++)s+=`<rect y="${686+k*28}" x="-400" width="2400" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
+  s+=`<rect y="684" x="-400" width="2400" height="4" fill="#F6F9F7"/><path d="M800 688V${GB.walk-6}" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="760" rx="120" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/>`;
   [[170,1],[1430,-1]].forEach(([x,d])=>s+=`<rect x="${x-4}" y="700" width="7" height="100" fill="#fff"/><rect x="${x+d*60-3}" y="718" width="6" height="82" fill="#fff"/><path d="M${x} 700L${x+d*60} 718" stroke="#fff" stroke-width="6"/>`);
   return {svg:s+sbWalk(),ty:600,fx:800}}
  /* q: early evening outside; the floodlights are on and the screen is set into the facade */
@@ -2159,39 +2170,39 @@ function stadiumScene(v){const b=GB.base,ph=innerWidth<760,S=SBQ;let s="";
  s+=`<path d="M170 640Q800 545 1430 640V660Q800 565 170 660Z" fill="#FFE2A8" opacity=".75"/>`;
  [330,520,1080,1270].forEach(x=>s+=`<path d="M${x-36} 712V${684}a36 36 0 0 1 72 0V712Z" fill="#D5C7BA"/><path d="M${x-26} 712V${688}a26 26 0 0 1 52 0V712Z" fill="#FFE9BF" opacity=".8"/>`);
  if(!ph)s+=`<rect x="${S.x-26}" y="${S.y-26}" width="${S.w+52}" height="${S.h+52}" rx="24" fill="#E6DCD3"/>`+scr(S,.5);
- s+=`<rect x="0" y="712" width="1600" height="${GB.walk-712}" fill="#EDE3D6"/>`;
+ s+=`<rect y="712" x="-400" width="2400" height="${GB.walk-712}" fill="#EDE3D6"/>`;
  s+=pp(600,b+22,{p:"walk",c:OG.cl[4],k:OG.skin[0],f:-1})+pp(980,b+22,{p:"walk",c:OG.cl[5],k:OG.skin[2]})+pp(1015,b+20,{p:"walk",c:OG.cl[0],k:OG.skin[3]});
  s+=lamp2(400,b+28,130)+lamp2(1200,b+28,130);
  return {svg:s+sbWalk("#D8CFBE"),ty:600,fx:800}}
 if(window.SBV&&"opq".includes(window.SBV))AREAS_FS[2]=()=>stadiumScene(window.SBV);
 
 /* ---- r: inside the stadium, built out (sections, aisles, suites, boards, tunnel); window.SBI picks the Sparkball icon ---- */
-function band(a1,b1,a2,b2,x0,x1){const Y=(a,b,x)=>{const t=x/1600;return a+2*t*(1-t)*(b-a)};return `M${x0} ${Y(a1,b1,x0).toFixed(1)}L${x1} ${Y(a1,b1,x1).toFixed(1)}L${x1} ${Y(a2,b2,x1).toFixed(1)}L${x0} ${Y(a2,b2,x0).toFixed(1)}Z`}
-function tier(a1,b1,a2,b2,cols,w,off){let s="";for(let x=-off,k=0;x<1600;x+=w,k++){const x0=Math.max(0,x+5),x1=Math.min(1600,x+w-5);if(x1<=x0)continue;
+function band(a1,b1,a2,b2,x0,x1){const Y=(a,b,x)=>{const t=Math.min(1,Math.max(0,x/1600));return a+2*t*(1-t)*(b-a)};return `M${x0} ${Y(a1,b1,x0).toFixed(1)}L${x1} ${Y(a1,b1,x1).toFixed(1)}L${x1} ${Y(a2,b2,x1).toFixed(1)}L${x0} ${Y(a2,b2,x0).toFixed(1)}Z`}
+function tier(a1,b1,a2,b2,cols,w,off){let s="";for(let x=-off-400,k=0;x<2000;x+=w,k++){const x0=Math.max(-400,x+5),x1=Math.min(2000,x+w-5);if(x1<=x0)continue;
   s+=`<path d="${band(a1,b1,a2,b2,x0,x1)}" fill="${cols[k%cols.length]}"/><path d="${band(a1,b1,a1+6,b1+6,x0,x1)}" fill="#fff" opacity=".35"/>`}return s}
-function stadiumInside(){const ph=innerWidth<760,S=SBQ,I="assets/sb-"+(window.SBI||"logo")+".png";let s=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}<radialGradient id="f2fl"><stop offset="0" stop-color="#FFF3D0" stop-opacity=".9"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="900" fill="url(#f2s)"/>`;
+function stadiumInside(){const ph=innerWidth<760,S=SBQ,I="assets/sb-"+(window.SBI||"logo")+".png";let s=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}<radialGradient id="f2fl"><stop offset="0" stop-color="#FFF3D0" stop-opacity=".9"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/></radialGradient></defs><rect x="-400" width="2400" height="900" fill="url(#f2s)"/>`;
  /* roof canopy with light rigs */
- s+=`<path d="M0 300Q800 230 1600 300V350Q800 280 0 350Z" fill="#B7C9D4"/><path d="M0 350Q800 280 1600 350V362Q800 292 0 362Z" fill="#8FA6B4"/>`;
+ s+=`<path d="M-400 300H0Q800 230 1600 300H2000V350H1600Q800 280 0 350H-400Z" fill="#B7C9D4"/><path d="M-400 350H0Q800 280 1600 350H2000V362H1600Q800 292 0 362H-400Z" fill="#8FA6B4"/>`;
  [130,330,1270,1470].forEach(x=>{const t=x/1600,y=350+2*t*(1-t)*(280-350)+8;s+=`<rect x="${x-34}" y="${y}" width="68" height="14" rx="3" fill="#6E8794"/>`+[0,1,2,3].map(k=>`<circle cx="${x-24+k*16}" cy="${y+7}" r="4" fill="#FFF6DA"/>`).join("")+`<circle cx="${x}" cy="${y+8}" r="46" fill="url(#f2fl)" opacity=".7"/>`});
  /* back wall behind the upper tier */
- s+=`<path d="${band(362,292,450,382,0,1600)}" fill="#D9E4EA"/>`;
+ s+=`<path d="${band(362,292,450,382,-400,2000)}" fill="#D9E4EA"/>`;
  /* upper tier */
- s+=`<path d="${band(436,368,524,456,0,1600)}" fill="#EEF3F6"/>`+tier(440,372,522,454,["#A9D2EE","#8FC9B8","#A9D2EE","#F4D29A"],150,40);
+ s+=`<path d="${band(436,368,524,456,-400,2000)}" fill="#EEF3F6"/>`+tier(440,372,522,454,["#A9D2EE","#8FC9B8","#A9D2EE","#F4D29A"],150,40);
  /* suites ring */
- s+=`<path d="${band(522,454,556,488,0,1600)}" fill="#F7F4EE"/>`;for(let x=20;x<1600;x+=60){const t=(x+20)/1600,y=530+2*t*(1-t)*(462-530);s+=`<rect x="${x}" y="${y}" width="40" height="16" rx="2" fill="#41608A" opacity=".55"/><rect x="${x+3}" y="${y+3}" width="34" height="5" rx="1" fill="#FFE2A8" opacity=".7"/>`}
+ s+=`<path d="${band(522,454,556,488,-400,2000)}" fill="#F7F4EE"/>`;for(let x=20-420;x<2000;x+=60){const t=Math.min(1,Math.max(0,(x+20)/1600)),y=530+2*t*(1-t)*(462-530);s+=`<rect x="${x}" y="${y}" width="40" height="16" rx="2" fill="#41608A" opacity=".55"/><rect x="${x+3}" y="${y+3}" width="34" height="5" rx="1" fill="#FFE2A8" opacity=".7"/>`}
  /* lower tier */
  s+=tier(558,490,668,644,["#F2B3A6","#A9D2EE","#8FC9B8","#A9D2EE"],170,90);
  /* tunnel */
  s+=`<path d="M760 668V626a40 40 0 0 1 80 0V668Z" fill="#2E4A55"/><path d="M748 668V624a52 52 0 0 1 104 0V668" fill="none" stroke="#F7F4EE" stroke-width="8"/>`;
  /* pitch-side boards */
- s+=`<rect x="0" y="660" width="1600" height="26" fill="#0F3038"/>`;[["#5FB8A0",0],["#F2A93B",260],["#FF6D5A",520],["#5FB8EE",1060],["#F2A93B",1320]].forEach(([c,x])=>s+=`<rect x="${x+8}" y="664" width="${260-16}" height="18" rx="2" fill="${c}" opacity=".85"/>`);
+ s+=`<rect y="660" x="-400" width="2400" height="26" fill="#0F3038"/>`;[["#5FB8A0",0],["#F2A93B",260],["#FF6D5A",520],["#5FB8EE",1060],["#F2A93B",1320]].forEach(([c,x])=>s+=`<rect x="${x+8}" y="664" width="${260-16}" height="18" rx="2" fill="${c}" opacity=".85"/>`);
  s+=`<rect x="790" y="664" width="${1060-790-8}" height="18" rx="2" fill="#E7F4F1" opacity=".9"/>`;
  /* the hanging screen */
  if(!ph)s+=`<line x1="${S.x+S.w*.2}" y1="${S.y}" x2="${S.x+S.w*.2}" y2="270" stroke="#6E8794" stroke-width="3"/><line x1="${S.x+S.w*.8}" y1="${S.y}" x2="${S.x+S.w*.8}" y2="270" stroke="#6E8794" stroke-width="3"/>`+scr(S);
  /* pitch with the icon painted on centerfield */
- for(let k=0;k<5;k++)s+=`<rect x="0" y="${686+k*28}" width="1600" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
+ for(let k=0;k<5;k++)s+=`<rect y="${686+k*28}" x="-400" width="2400" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
  s+=`<g opacity=".55"><image href="${I}" x="-62" y="-62" width="124" height="124" transform="translate(800 760) scale(1 .3)"/></g>`;
- s+=`<rect x="0" y="686" width="1600" height="4" fill="#F6F9F7"/><path d="M800 690V${GB.walk-6}" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="760" rx="120" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/>`;
+ s+=`<rect y="686" x="-400" width="2400" height="4" fill="#F6F9F7"/><path d="M800 690V${GB.walk-6}" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="760" rx="120" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/>`;
  [[170,1],[1430,-1]].forEach(([x,d])=>s+=`<rect x="${x-4}" y="702" width="7" height="100" fill="#fff"/><rect x="${x+d*60-3}" y="720" width="6" height="82" fill="#fff"/><path d="M${x} 702L${x+d*60} 720" stroke="#fff" stroke-width="6"/>`);
  return {svg:s+sbWalk(),ty:600,fx:800}}
 if(window.SBV==="r")AREAS_FS[2]=()=>stadiumInside();
@@ -2202,15 +2213,15 @@ document.addEventListener("DOMContentLoaded",()=>{if(!window.SBI)return;const i=
 function rows(x,y,w,h,c,step=9){let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`;for(let yy=y+step;yy<y+h;yy+=step*2)s+=`<rect x="${x}" y="${yy}" width="${w}" height="${step}" fill="#0A2833" opacity=".05"/>`;return s}
 function stadiumInside2(){const ph=innerWidth<760,S=SBQ,I="assets/sb-"+(window.SBI||"logo")+".png";
  const R0=522,U0=544,U1=598,M1=616,L1=662;/* roof top, upper tier, suites, lower tier */
- let s=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}<radialGradient id="f2fl"><stop offset="0" stop-color="#FFF3D0" stop-opacity=".9"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="900" fill="url(#f2s)"/>`+FX.soft(170,300,.6)+FX.soft(1440,250,.55);
+ let s=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}<radialGradient id="f2fl"><stop offset="0" stop-color="#FFF3D0" stop-opacity=".9"/><stop offset="1" stop-color="#FFF3D0" stop-opacity="0"/></radialGradient></defs><rect x="-400" width="2400" height="900" fill="url(#f2s)"/>`+FX.soft(170,300,.6)+FX.soft(1440,250,.55);
  /* floodlight masts on the roof ends */
  [150,1450].forEach(x=>{s+=`<rect x="${x-5}" y="400" width="10" height="${R0-400}" fill="#93A3AA"/><rect x="${x-34}" y="372" width="68" height="34" rx="4" fill="#7C8F99"/>`+[0,1,2].map(r=>[0,1,2,3].map(c=>`<circle cx="${x-24+c*16}" cy="${380+r*9}" r="3.6" fill="#FFF6DA"/>`).join("")).join("")});
  /* far stand */
- s+=`<rect x="0" y="${R0}" width="1600" height="${U0-R0}" fill="#9FB4C2"/><rect x="0" y="${R0}" width="1600" height="5" fill="#C3D3DE"/><rect x="0" y="${U0-6}" width="1600" height="6" fill="#7E95A3"/>`;
+ s+=`<rect y="${R0}" x="-400" width="2400" height="${U0-R0}" fill="#9FB4C2"/><rect y="${R0}" x="-400" width="2400" height="5" fill="#C3D3DE"/><rect y="${U0-6}" x="-400" width="2400" height="6" fill="#7E95A3"/>`;
  s+=rows(0,U0,1600,U1-U0,"#A9D2EE");
- s+=`<rect x="0" y="${U1}" width="1600" height="${M1-U1}" fill="#F3EFE7"/>`;for(let x=30;x<1600;x+=70)s+=`<rect x="${x}" y="${U1+4}" width="46" height="${M1-U1-8}" rx="2" fill="#41608A" opacity=".5"/>`;
+ s+=`<rect y="${U1}" x="-400" width="2400" height="${M1-U1}" fill="#F3EFE7"/>`;for(let x=30-420;x<2000;x+=70)s+=`<rect x="${x}" y="${U1+4}" width="46" height="${M1-U1-8}" rx="2" fill="#41608A" opacity=".5"/>`;
  s+=rows(0,M1,1600,L1-M1,"#8FC9B8");
- for(let x=100;x<1600;x+=200)s+=`<rect x="${x-4}" y="${U0}" width="8" height="${U1-U0}" fill="#EEF3F6"/><rect x="${x-4}" y="${M1}" width="8" height="${L1-M1}" fill="#EEF3F6"/>`;
+ for(let x=100-400;x<2000;x+=200)s+=`<rect x="${x-4}" y="${U0}" width="8" height="${U1-U0}" fill="#EEF3F6"/><rect x="${x-4}" y="${M1}" width="8" height="${L1-M1}" fill="#EEF3F6"/>`;
  /* players' tunnel */
  s+=`<rect x="1000" y="${M1+6}" width="70" height="${L1-M1-6}" fill="#2E4A55"/><rect x="994" y="${M1}" width="82" height="8" rx="2" fill="#F3EFE7"/>`;
  /* corner stands angling toward us */
@@ -2219,13 +2230,13 @@ function stadiumInside2(){const ph=innerWidth<760,S=SBQ,I="assets/sb-"+(window.S
   s+=`<path d="M${x} ${U0-40}L${e} ${U0}V${U1}L${x} ${U1+10}Z" fill="#9CC6E2"/><path d="M${x} ${U1+10}L${e} ${U1}V${M1}L${x} ${M1+24}Z" fill="#E9E4DA"/><path d="M${x} ${M1+24}L${e} ${M1}V${L1}L${x} ${L1+40}Z" fill="#82BCAB"/>`;
   s+=`<path d="M${e} ${R0}V${L1}" stroke="#EEF3F6" stroke-width="6"/>`});
  /* pitch boards */
- s+=`<rect x="0" y="${L1}" width="1600" height="24" fill="#0F3038"/>`;[["#5FB8A0",0],["#F2A93B",260],["#FF6D5A",520],["#E7F4F1",790],["#5FB8EE",1060],["#F2A93B",1320]].forEach(([c,x],i)=>s+=`<rect x="${x+8}" y="${L1+4}" width="${(i===3?270:260)-16}" height="16" rx="2" fill="${c}" opacity=".85"/>`);
+ s+=`<rect y="${L1}" x="-400" width="2400" height="24" fill="#0F3038"/>`;[["#5FB8A0",0],["#F2A93B",260],["#FF6D5A",520],["#E7F4F1",790],["#5FB8EE",1060],["#F2A93B",1320]].forEach(([c,x],i)=>s+=`<rect x="${x+8}" y="${L1+4}" width="${(i===3?270:260)-16}" height="16" rx="2" fill="${c}" opacity=".85"/>`);
  /* the screen stands on the far stand's roof */
  if(!ph)s+=`<rect x="${S.x+S.w/2-150}" y="${S.y+S.h}" width="300" height="${R0-S.y-S.h}" fill="#41608A"/><rect x="${S.x+S.w*.3-8}" y="${S.y+S.h}" width="16" height="${R0-S.y-S.h}" fill="#5E7180"/><rect x="${S.x+S.w*.7-8}" y="${S.y+S.h}" width="16" height="${R0-S.y-S.h}" fill="#5E7180"/>`+scr(S);
  /* pitch with the icon painted on centerfield */
- for(let k=0;k<5;k++)s+=`<rect x="0" y="${686+k*28}" width="1600" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
+ for(let k=0;k<5;k++)s+=`<rect y="${686+k*28}" x="-400" width="2400" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
  s+=`<g opacity=".55"><image href="${I}" x="-62" y="-62" width="124" height="124" transform="translate(800 760) scale(1 .3)"/></g>`;
- s+=`<rect x="0" y="686" width="1600" height="4" fill="#F6F9F7"/><path d="M800 690V${GB.walk-6}" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="760" rx="120" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/>`;
+ s+=`<rect y="686" x="-400" width="2400" height="4" fill="#F6F9F7"/><path d="M800 690V${GB.walk-6}" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="760" rx="120" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/>`;
  [[170,1],[1430,-1]].forEach(([x,d])=>s+=`<rect x="${x-4}" y="702" width="7" height="100" fill="#fff"/><rect x="${x+d*60-3}" y="720" width="6" height="82" fill="#fff"/><path d="M${x} 702L${x+d*60} 720" stroke="#fff" stroke-width="6"/>`);
  return {svg:s+sbWalk(),ty:600,fx:800}}
 if(window.SBV==="r2")AREAS_FS[2]=()=>stadiumInside2();
@@ -2246,7 +2257,7 @@ function sparkStadium(v){const ph=innerWidth<760,S=SBQ,b=GB.base,I="assets/sb-"+
   <linearGradient id="f2wl" x1="0" x2="1"><stop offset="0" stop-color="${P.wallL[0]}"/><stop offset="1" stop-color="${P.wallL[1]}"/></linearGradient>
   <linearGradient id="f2wr" x1="0" x2="1"><stop offset="0" stop-color="${P.wallR[0]}"/><stop offset="1" stop-color="${P.wallR[1]}"/></linearGradient>
   <radialGradient id="f2ag"><stop offset=".6" stop-color="${P.arch}" stop-opacity=".0"/><stop offset=".8" stop-color="${P.arch}" stop-opacity=".35"/><stop offset="1" stop-color="${P.arch}" stop-opacity="0"/></radialGradient></defs>
-  <rect width="1600" height="900" fill="url(#f2s)"/>`;
+  <rect x="-400" width="2400" height="900" fill="url(#f2s)"/>`;
  if(v==="w"){let st="",z=5;const R=()=>(z=(z*16807)%2147483647)/2147483647;for(let k=0;k<70;k++)st+=`<circle cx="${(R()*1600).toFixed(0)}" cy="${(30+R()*380).toFixed(0)}" r="${(.8+R()*1.3).toFixed(1)}" fill="#E7F4F1" opacity="${(.25+R()*.45).toFixed(2)}"/>`;s+=`<g class="tw">${st}</g>`}
  else s+=FX.soft(240,90,.8,.7)+FX.soft(1380,70,.7,.6);
  /* floating islands, kept to the edges */
@@ -2263,15 +2274,15 @@ function sparkStadium(v){const ph=innerWidth<760,S=SBQ,b=GB.base,I="assets/sb-"+
  s+=`<rect x="${S.x-40}" y="${S.y+S.h+18}" width="${S.w+80}" height="44" rx="8" fill="${v==="w"?"#1B6FA8":"#2E8BD0"}"/><image href="${I}" x="${S.x-26}" y="${S.y+S.h+22}" width="36" height="36"/><image href="${I}" x="${S.x+S.w-10}" y="${S.y+S.h+22}" width="36" height="36"/>`;
  if(!ph)s+=scr(S,.55);
  /* lower stands */
- s+=`<rect x="0" y="600" width="1600" height="84" fill="url(#f2cr)" opacity="${v==="w"?.6:.85}"/><rect x="0" y="596" width="1600" height="8" fill="${P.rim}"/>`;
- for(let x=120;x<1600;x+=240)s+=`<rect x="${x-5}" y="604" width="10" height="80" fill="${P.rim}" opacity=".9"/>`;
+ s+=`<rect y="600" x="-400" width="2400" height="84" fill="url(#f2cr)" opacity="${v==="w"?.6:.85}"/><rect y="596" x="-400" width="2400" height="8" fill="${P.rim}"/>`;
+ for(let x=120-480;x<2000;x+=240)s+=`<rect x="${x-5}" y="604" width="10" height="80" fill="${P.rim}" opacity=".9"/>`;
  /* the blue arch, then the orange chevron boards either side */
  s+=`<circle cx="800" cy="700" r="190" fill="url(#f2ag)"/><path d="M640 700A160 160 0 0 1 960 700Z" fill="${P.arch}" opacity="${v==="w"?.35:.28}"/><path d="M640 700A160 160 0 0 1 960 700" stroke="${P.arch}" stroke-width="16" fill="none"/><path d="M660 700A140 140 0 0 1 940 700" stroke="#FFFFFF" stroke-width="4" fill="none" opacity=".7"/>`;
  [[0,630],[970,630]].forEach(([x,w])=>{s+=`<rect x="${x}" y="664" width="${w}" height="30" fill="${P.board}"/>`;for(let k=x+30;k<x+w-20;k+=70)s+=`<path d="M${k} 670l14 9 -14 9h10l14 -9 -14 -9z" fill="${P.chev}"/>`});
  /* pitch with the logo ball on centerfield */
- for(let k=0;k<5;k++)s+=`<rect x="0" y="${694+k*28}" width="1600" height="28" fill="${P.pitch[k%2]}"/>`;
+ for(let k=0;k<5;k++)s+=`<rect y="${694+k*28}" x="-400" width="2400" height="28" fill="${P.pitch[k%2]}"/>`;
  s+=`<g opacity=".6"><image href="${I}" x="-62" y="-62" width="124" height="124" transform="translate(800 768) scale(1 .3)"/></g>`;
- s+=`<rect x="0" y="694" width="1600" height="4" fill="#F6F9F7" opacity=".9"/><ellipse cx="800" cy="768" rx="120" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4" opacity=".9"/>`;
+ s+=`<rect y="694" x="-400" width="2400" height="4" fill="#F6F9F7" opacity=".9"/><ellipse cx="800" cy="768" rx="120" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4" opacity=".9"/>`;
  return {svg:s+sbWalk(v==="w"?"#2A5F4E":"#4E9A55"),ty:600,fx:800}}
 if(window.SBV&&"tuw".includes(window.SBV))AREAS_FS[2]=()=>sparkStadium(window.SBV);
 
@@ -2279,7 +2290,7 @@ if(window.SBV&&"tuw".includes(window.SBV))AREAS_FS[2]=()=>sparkStadium(window.SB
    A modern stadium in the background (no arches), the screen standing on its roof, the plaza with fans walking in,
    the stand (no sign), a food cart, trees and lamps. */
 function plazaStadium(v){const ph=innerWidth<760,S=SBQ,b=GB.base,I="assets/sb-"+(window.SBI||"logo")+".png";
- let s=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}<linearGradient id="f2gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE5F2"/><stop offset="1" stop-color="#B7D3E4"/></linearGradient></defs><rect width="1600" height="900" fill="url(#f2s)"/>`+FX.soft(200,280,.7)+FX.soft(1430,240,.6);
+ let s=`<defs>${FX.sky("f2s","#D2EBF8","#E8F5FC","#F5FAF8")}<linearGradient id="f2gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE5F2"/><stop offset="1" stop-color="#B7D3E4"/></linearGradient></defs><rect x="-400" width="2400" height="900" fill="url(#f2s)"/>`+FX.soft(200,280,.7)+FX.soft(1430,240,.6);
  const T=548,B=712;/* stadium roofline and base */
  /* floodlight masts behind the roof */
  [220,1380].forEach(x=>s+=flood(x,410,T-400,false));
@@ -2301,7 +2312,7 @@ function plazaStadium(v){const ph=innerWidth<760,S=SBQ,b=GB.base,I="assets/sb-"+
  /* the screen stands on the roof */
  if(!ph)s+=`<rect x="${S.x+S.w*.28-8}" y="${S.y+S.h}" width="16" height="${T-S.y-S.h+10}" fill="#7C8F99"/><rect x="${S.x+S.w*.72-8}" y="${S.y+S.h}" width="16" height="${T-S.y-S.h+10}" fill="#7C8F99"/>`+scr(S);
  /* plaza */
- s+=`<rect x="0" y="${B}" width="1600" height="${GB.walk-B}" fill="#E9E3D6"/>`;for(let k=0;k<8;k++)s+=`<rect x="${k*210+60}" y="${B+16+(k%2)*36}" width="120" height="6" rx="3" fill="#DDD5C4"/>`;
+ s+=`<rect y="${B}" x="-400" width="2400" height="${GB.walk-B}" fill="#E9E3D6"/>`;for(let k=0;k<8;k++)s+=`<rect x="${k*210+60}" y="${B+16+(k%2)*36}" width="120" height="6" rx="3" fill="#DDD5C4"/>`;
  /* the stand (no sign) and a food cart */
  s+=`<rect x="1180" y="${b-96}" width="120" height="96" rx="6" fill="#F4EDE0"/><path d="M1168 ${b-96}h144l-12 -22h-120z" fill="#EFA796"/><rect x="1200" y="${b-76}" width="80" height="34" rx="4" fill="#CFE3EA"/>`;
  s+=FX.cart(380,b+4,"#E7A595");
@@ -2315,23 +2326,23 @@ if(window.SBV&&"xyz".includes(window.SBV))AREAS_FS[2]=()=>plazaStadium(window.SB
 /* window.SBS: a smaller screen with a thin border ("thin") or none ("none"), same center */
 if(window.SBS){Object.assign(SBQ,{x:500,y:159,w:600,h:338});document.documentElement.dataset.sbs=window.SBS}
 function basicStadium(v){const ph=innerWidth<760,S=SBQ,b=GB.base,I="assets/sb-"+(window.SBI||"logo")+".png",C=window.SBC,K=C==="1"?["#7FC0E8","#A9D6F2","#DDEFF8"]:C==="2"?["#D2EBF8","#E8F5FC","#F5FAF8"]:C==="3"?["#93CBEC","#BCE0F4","#E6F3F9"]:["#D2EBF8","#E8F5FC","#F5FAF8"],P=C==="2"?["#6E8794","#5B7482","#8FA6B4","#5B7482",.95]:C==="3"?["#93A9B7","#8099A8","#B3C4CF","#7C93A1",.85]:["#CBDAE4","#BCCDD9","#E4ECF1","#B7C7D2",.7];
- let s=`<defs>${FX.sky("f2s",K[0],K[1],K[2])}</defs><rect width="1600" height="900" fill="url(#f2s)"/>`+FX.soft(220,300,.65)+FX.soft(1420,260,.6);
+ let s=`<defs>${FX.sky("f2s",K[0],K[1],K[2])}</defs><rect x="-400" width="2400" height="900" fill="url(#f2s)"/>`+FX.soft(220,300,.65)+FX.soft(1420,260,.6);
  /* the screen stands on the stadium's rim */
  if(!ph)s+=`<rect x="${S.x+S.w*.3-7}" y="${S.y+S.h}" width="14" height="${590-S.y-S.h}" fill="${P[3]}"/><rect x="${S.x+S.w*.7-7}" y="${S.y+S.h}" width="14" height="${590-S.y-S.h}" fill="${P[3]}"/>`;
  /* stadium, pale and low, as at the start */
- s+=`<path d="M-20 664V606Q800 540 1620 606V664Z" fill="${P[0]}"/><path d="M-20 640Q800 578 1620 640V664H-20Z" fill="${P[1]}"/>`;
- {let d="";for(let r=0;r<2;r++)for(let k=0;k<64;k++){const x=-6+k*26+(r%2)*12,y=618+r*14-Math.sin((k/63)*Math.PI)*32;d+=`<circle cx="${x}" cy="${y}" r="4" fill="${["#F1B6A8","#F4D79C","#B9D9EE","#FFFFFF"][(k+r)%4]}"/>`}s+=`<g opacity="${P[4]}">${d}</g>`}
- s+=`<path d="M-20 604Q800 534 1620 604" stroke="${P[2]}" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+ s+=`<path d="M-420 664V606H-20Q800 540 1620 606H2020V664Z" fill="${P[0]}"/><path d="M-420 640H-20Q800 578 1620 640H2020V664H-420Z" fill="${P[1]}"/>`;
+ {let d="";for(let r=0;r<2;r++)for(let k=-16;k<80;k++){const x=-6+k*26+(r%2)*12,y=618+r*14-Math.sin((Math.min(63,Math.max(0,k))/63)*Math.PI)*32;d+=`<circle cx="${x}" cy="${y}" r="4" fill="${["#F1B6A8","#F4D79C","#B9D9EE","#FFFFFF"][((k+r)%4+4)%4]}"/>`}s+=`<g opacity="${P[4]}">${d}</g>`}
+ s+=`<path d="M-420 604H-20Q800 534 1620 604H2020" stroke="${P[2]}" stroke-width="9" fill="none" stroke-linecap="round"/>`;
  [[330,560],[1270,560]].forEach(([x,y])=>s+=`<rect x="${x-2.5}" y="${y}" width="5" height="${606-y}" fill="${P[3]}"/><rect x="${x-18}" y="${y-14}" width="36" height="16" rx="3" fill="${P[2]}"/>`);
  if(!ph)s+=scr(S);
  if(v==="A"){/* the field */
-  for(let k=0;k<6;k++)s+=`<rect x="0" y="${664+k*28}" width="1600" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
-  s+=`<g opacity=".75"><rect x="0" y="662" width="1600" height="4" fill="#F6F9F7"/><path d="M800 666V830" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="748" rx="110" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/></g>`;
+  for(let k=0;k<6;k++)s+=`<rect y="${664+k*28}" x="-400" width="2400" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
+  s+=`<g opacity=".75"><rect y="662" x="-400" width="2400" height="4" fill="#F6F9F7"/><path d="M800 666V830" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="748" rx="110" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/></g>`;
   [[170,1],[1430,-1]].forEach(([x,d])=>{s+=`<g opacity=".85"><rect x="${x-4}" y="680" width="7" height="110" fill="#fff"/><rect x="${x+d*66-3}" y="702" width="6" height="88" fill="#fff"/><path d="M${x} 680L${x+d*66} 702" stroke="#fff" stroke-width="6"/></g>`});
   s+=`<image href="${I}" x="782" y="724" width="36" height="36"/>`;
   return {svg:s+sbWalk(),ty:600,fx:800}}
  /* B: a plaza with a few people heading in */
- s+=`<rect x="0" y="664" width="1600" height="${GB.walk-664}" fill="#E9E3D6"/>`;for(let k=0;k<8;k++)s+=`<rect x="${k*210+60}" y="${690+(k%2)*44}" width="120" height="6" rx="3" fill="#DDD5C4"/>`;
+ s+=`<rect y="664" x="-400" width="2400" height="${GB.walk-664}" fill="#E9E3D6"/>`;for(let k=0;k<8;k++)s+=`<rect x="${k*210+60}" y="${690+(k%2)*44}" width="120" height="6" rx="3" fill="#DDD5C4"/>`;
  [[520,0,0,1],[560,1,1,1],[860,2,2,-1],[1090,3,3,1],[1125,4,0,1]].forEach(([x,c,k,f])=>s+=pp(x,b+20,{p:"walk",c:OG.cl[c],k:OG.skin[k],f,s:.9}));
  s+=FX.ytree(120,b+8,.58,MT)+FX.ytree(1520,b+8,.55,MT)+lamp2(300,b+28,130)+lamp2(1340,b+28,130);
  return {svg:s+sbWalk("#D8CFBE"),ty:600,fx:800}}
@@ -2414,7 +2425,7 @@ function house(cx,b){const w=180,top=b-220,pk=b-352;let s=`<ellipse cx="${cx}" c
  s+=`<rect x="${cx-36}" y="${b-190}" width="72" height="172" rx="6" fill="${C.door}"/>`+(V==="1"?`<circle cx="${cx+22}" cy="${b-96}" r="5" fill="#FFC84A"/>`:"");
  s+=`<rect x="${cx-w-4}" y="${b-18}" width="${2*w+8}" height="20" fill="#C9B48E"/>`;
  return s}
-ABOUTS.porchS=function(cx,tx){const b=GB.base,sun=[180,140];let s=`<defs>${FX.sky("a2s","#7CC6EE","#CFEDFA","#F4FAF6")}${FX.lawnG("a2g","#93CFAE","#6DB28F")}</defs><rect width="1600" height="900" fill="url(#a2s)"/>`+FX.sun(sun[0],sun[1],48)+FX.cloud(560,150,.9,.9)+FX.cloud(1300,110,1.1,.85,"drift d2")+FX.cloud(980,250,.6,.7,"drift d3");
+ABOUTS.porchS=function(cx,tx){const b=GB.base,sun=[180,140];let s=`<defs>${FX.sky("a2s","#7CC6EE","#CFEDFA","#F4FAF6")}${FX.lawnG("a2g","#93CFAE","#6DB28F")}</defs><rect x="-400" width="2400" height="900" fill="url(#a2s)"/>`+FX.sun(sun[0],sun[1],48)+FX.cloud(560,150,.9,.9)+FX.cloud(1300,110,1.1,.85,"drift d2")+FX.cloud(980,250,.6,.7,"drift d3");
  {const ft=FX.farTree;if(V==="3")FX.farTree=()=>"";s+=FX.ground("a2g",{far:"#D5EADD"});FX.farTree=ft}
  s+=""+FX.ytree(tx,b+20,.82,["#3F7A61","#4E8F72","#5FA383"]);
  s+=house(cx,b);
@@ -2463,10 +2474,10 @@ function build(){
   if(MODE!=="G"){farBox.innerHTML=[0,1,2,3].map(i=>`<div class="fz">${ZONES.wrap(U,ZONES.far(i,U))}</div>`).join("");fz=[...farBox.children];
   near.style.width=(6*W)+"px";near.style.left=(-W)+"px";
   near.innerHTML=[-1,0,1,2,3,4].map(i=>`<div class="nz" style="left:${(i+1)*W}px;width:${W}px">${ZONES.wrap(U,ZONES.near(Math.min(i,3),U,i<0||i>3))}</div>`).join("");}
-  if(END.fin){FIN=END.fin();{const vis=900*W/innerHeight;FIN.vx=vis<1600?Math.max(0,Math.min(1600-vis,(FIN.fx||800)-vis/2)):800-vis/2;FIN.vb=vis<1600?`${FIN.vx} 0 ${vis} 900`:"0 0 1600 900"}$("finsvg").innerHTML=`<svg viewBox="${FIN.vb}" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">${FIN.svg}<g id="fw"><svg viewBox="0 0 110 100" overflow="visible">${WALK_SVG}</svg></g></svg>`;legs=[...document.querySelectorAll(".lg")]}
-  if(START){SV=START();{const vis=900*W/innerHeight;SV.vx=vis<1600?Math.max(0,Math.min(1600-vis,SV.fx-vis/2)):800-vis/2;SV.vb=vis<1600?`${SV.vx} 0 ${vis} 900`:"0 0 1600 900"}$("startsvg").innerHTML=`<svg viewBox="${SV.vb}" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">${SV.svg}<g id="sw"><svg viewBox="0 0 110 100" overflow="visible">${WALK_SVG}</svg></g></svg>`;legs=[...document.querySelectorAll(".lg")]}
+  if(END.fin){FIN=END.fin();{const vis=900*W/innerHeight;FIN.vx=vis<1600?Math.max(0,Math.min(1600-vis,(FIN.fx||800)-vis/2)):800-Math.min(vis,2400)/2;FIN.vb=`${FIN.vx} 0 ${Math.min(vis,2400)} 900`}$("finsvg").innerHTML=`<svg viewBox="${FIN.vb}" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">${FIN.svg}<g id="fw"><svg viewBox="0 0 110 100" overflow="visible">${WALK_SVG}</svg></g></svg>`;legs=[...document.querySelectorAll(".lg")]}
+  if(START){SV=START();{const vis=900*W/innerHeight;SV.vx=vis<1600?Math.max(0,Math.min(1600-vis,SV.fx-vis/2)):800-Math.min(vis,2400)/2;SV.vb=`${SV.vx} 0 ${Math.min(vis,2400)} 900`}$("startsvg").innerHTML=`<svg viewBox="${SV.vb}" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">${SV.svg}<g id="sw"><svg viewBox="0 0 110 100" overflow="visible">${WALK_SVG}</svg></g></svg>`;legs=[...document.querySelectorAll(".lg")]}
   measure();
-  if(SV&&SV.txt){const t=SV.txt,H0=innerHeight,sc=Math.max(W/1600,H0/900),vis=900*W/H0,X=x=>vis<1600?(x-SV.vx)*sc:W/2+(x-800)*sc,Y=y=>H0-(900-y)*sc,hp=$("top");
+  if(SV&&SV.txt){const t=SV.txt,H0=innerHeight,vis=900*W/H0,sc=Math.max(W/Math.max(1600,Math.min(vis,2400)),H0/900),X=x=>vis<1600?(x-SV.vx)*sc:W/2+(x-800)*sc,Y=y=>H0-(900-y)*sc,hp=$("top");
     if(W<760)hp.style.cssText=t.mb!=null?`left:0;right:0;top:${Math.max(0,Y(t.mb)-nav.getBoundingClientRect().bottom)}px;bottom:10px`:`left:0;right:0;bottom:${Math.max(0,H0-Y(t.mob))}px`;
     else if(t.full)hp.style.cssText=`left:${W*.045}px;right:${W*.045}px;top:${Y(t.y0)-nav.getBoundingClientRect().bottom}px;bottom:${H0-Y(t.y1)}px;font-size:${(sc*t.em).toFixed(2)}px`;
     else if(SV.pc)hp.style.cssText=`left:${W*SV.pc.m*1.6}px;right:${W*SV.pc.k+W*SV.pc.m*2.6}px;top:0;bottom:0;font-size:${(sc*t.em).toFixed(2)}px`;
@@ -2537,10 +2548,10 @@ function frame(){
     near.style.transform=`translateX(${-cam}px)`;if(farBox.firstChild)farBox.firstChild.style.transform=`translateX(${-cam*.5}px)`;
     rider.style.left=(wxw-cam)+"px";
     {const fa=!!window.FULL&&sa>=0&&sa<=3;stage.classList.toggle("full",fa);
-     if(fa){const H0=innerHeight,vis=900*W/H0;if(AFd!==sa||AFw!==W||AFh!==H0){AFd=sa;AFw=W;AFh=H0;AF=AREAS_FS[sa]();AF.vx=vis<1600?Math.max(0,Math.min(1600-vis,(AF.fx||800)-vis/2)):0;const vb=vis<1600?`${AF.vx} 0 ${vis} 900`:"0 0 1600 900";
+     if(fa){const H0=innerHeight,vis=900*W/H0;if(AFd!==sa||AFw!==W||AFh!==H0){AFd=sa;AFw=W;AFh=H0;AF=AREAS_FS[sa]();AF.vx=vis<1600?Math.max(0,Math.min(1600-vis,(AF.fx||800)-vis/2)):800-Math.min(vis,2400)/2;const vb=`${AF.vx} 0 ${Math.min(vis,2400)} 900`;
        $("areasvg").innerHTML=`<svg viewBox="${vb}" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">${AF.svg}<g id="aw"><svg viewBox="0 0 110 100" overflow="visible" width="178" height="162">${WALK_SVG}</svg></g></svg>`;legs=[...document.querySelectorAll("svg .lg")];
-       const sc=Math.max(W/1600,H0/900);$("panes").style.bottom=Math.max(0,(900-AF.ty+10)*sc)+"px";fit()}
-       const vl=vis<1600?AF.vx:0,vr=vl+Math.min(vis,1600),ax=vl+10+f*(vr-vl+20),bk=rider.classList.contains("back");
+       const sc=Math.max(W/Math.max(1600,Math.min(vis,2400)),H0/900);$("panes").style.bottom=Math.max(0,(900-AF.ty+10)*sc)+"px";fit()}
+       const vl=AF.vx,vr=vl+Math.min(vis,2400),ax=vl+10+f*(vr-vl+20),bk=rider.classList.contains("back");
        $("aw").setAttribute("transform",`translate(${ax} ${GB.gy-162})`+(bk?" translate(178 0) scale(-1 1)":""))}
      else if(AFd!==null){AFd=null;$("panes").style.bottom="";fit()}}
     const fin=sa===4&&!!END.fin;stage.classList.toggle("fin",fin);if(fin){if(finT0===null){finT0=performance.now();if(!still)requestAnimationFrame(finTick)}}else finT0=null;const FP=still||finT0===null?1:Math.min(1,(performance.now()-finT0)/2000);
@@ -2581,7 +2592,7 @@ html[data-sys] body #c0 .num,html[data-sys] body #c3 .num{display:none!important
 html[data-sys] body #c0 .l,html[data-sys] body #c0 .r,html[data-sys] body #c3 .l,html[data-sys] body #c3 .r{position:absolute!important;margin:0!important;max-width:none!important}
 html[data-sys] body .pane.ch .kick{font-size:13px!important;letter-spacing:.08em!important;line-height:1.4!important;margin:0!important}
 html[data-sys] body .pane.ch .l h2{font-size:clamp(40px,min(3.3vw,6.6vh),64px)!important;line-height:1!important;margin:.16em 0 .36em!important}
-html[data-sys] body #c0 .lead,html[data-sys] body #c3 .lead{font-size:clamp(18px,1.2vw,22px)!important;line-height:1.55!important;max-width:30em!important;margin:0!important}
+html[data-sys] body #c0 .lead,html[data-sys] body #c3 .lead{font-size:clamp(18px,min(1.2vw,2.13vh),22px)!important;line-height:1.55!important;max-width:30em!important;margin:0!important}
 html[data-sys] body #c0 .tbtn,html[data-sys] body #c0 .btn,html[data-sys] body #c0 .l a{margin-top:24px}
 }
 </style>
@@ -2592,8 +2603,8 @@ html[data-sys] body #c0 .tbtn,html[data-sys] body #c0 .btn,html[data-sys] body #
   const nav=document.getElementById("nav")||document.querySelector("nav"),nb=nav?nav.getBoundingClientRect().bottom:64;
   return{W,cl,cw,g,colw:cw2,c2:cl+cw2+g,T:Math.round(nb+Math.max(40,Math.min(88,H*.07)))}}
  function cols(id){const p=document.getElementById(id);if(!p||!p.classList.contains("on"))return;const w=p.querySelector(".wrap"),l=p.querySelector(".l"),r=p.querySelector(".r");if(!w||!l)return;
-  const s=S(),wr=w.getBoundingClientRect();l.style.left=(s.cl-wr.left)+"px";l.style.width=s.colw+"px";l.style.top=(s.T-wr.top)+"px";
-  if(r){r.style.left=(s.c2-wr.left)+"px";r.style.width=s.colw+"px";r.style.top=(s.T-wr.top)+"px"}}
+  const s=S(),wr=w.getBoundingClientRect();l.style.left=(s.cl-wr.left)+"px";l.style.width=s.colw+"px";let T=s.T;{const sv=document.querySelector("#areasvg svg"),m=sv&&sv.getScreenCTM(),R={c0:572,c3:456}[id];if(m&&R){const nb=document.getElementById("nav").getBoundingClientRect().bottom,bot=m.f+R*m.d-24,h=l.offsetHeight;T=Math.round(nb+Math.max(8,(bot-nb-h)/2))}}l.style.top=(T-wr.top)+"px";
+  if(r){r.style.left=(s.c2-wr.left)+"px";r.style.width=s.colw+"px";r.style.top=(T-wr.top)+"px"}}
  function stealthTop(){const p=document.getElementById("c1");if(!p||!p.classList.contains("on"))return;const w=p.querySelector(".wrap"),l=p.querySelector(".l"),r=p.querySelector(".r");if(!w||!l||!r)return;
   const s=S(),wr=w.getBoundingClientRect();l.style.top=(s.T-wr.top)+"px";r.style.top=(s.T-wr.top)+"px"}
  function finTop(){const f=document.getElementById("fin"),m=f&&f.querySelector(".msg");if(!m)return;const s=S();m.style.top=Math.round(s.T-f.getBoundingClientRect().top)+"px"}
