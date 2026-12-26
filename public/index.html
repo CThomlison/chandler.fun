@@ -811,6 +811,9 @@ h2>i:last-child{position:absolute}</style><style id="c1-fixes">
 @media (prefers-reduced-motion:reduce){.st b,.st::before{transition:none}}
 </style><style id="d1-fixes">
 html body .hero dd a.mx{display:inline;margin:0!important;padding:0 0 1px;font:inherit;font-weight:700}
+</style><style id="e1-kick">
+html body #c0 .kick{display:block!important;font:700 13px/18.2px "Albert Sans",system-ui,sans-serif!important;color:#C47F12!important;letter-spacing:1.04px!important;text-transform:none!important;text-align:center;margin:0 0 10px!important}
+html body #c0 .kick::before,html body #c0 .kick::after{content:none!important}
 </style></head>
 <body>
 <nav class="nav" id="nav"><a class="logo" href="#top" data-go="-1">chandler<i>.</i></a><div class="trail" id="trail"><i class="tl" id="tl"></i><i class="tf" id="tf"></i><a class="st cap" href="#top" data-go="-1"><b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.2L8 3l6 5.2V14h-4v-3.6H6V14H2z" fill="currentColor"/></svg></b><span>About</span></a><a class="st" href="#c0" data-go="0"><b></b><span>Data & AI</span></a><a class="st" href="#c1" data-go="1"><b></b><span>Stealth</span></a><a class="st" href="#c2" data-go="2"><b></b><span>Sparkball</span></a><a class="st" href="#c3" data-go="3"><b></b><span>Consulting</span></a><a class="st cap" href="#c4" data-go="4"><b><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="3.6" width="12.4" height="9.2" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.6 4.6L8 8.6l5.4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></b><span>Contact</span></a><span class="dot" id="dot"><img src="assets/max.png" alt=""></span></div></nav>
@@ -2670,7 +2673,7 @@ function go(){const g=document.querySelector("#c3 .cxf");if(!g||g.dataset.real)r
  g.innerHTML=I.map(([f,n])=>`<span class="lg"><img src="assets/logos/${f}.svg" alt="${n}"></span>`).join("");
  g.insertAdjacentHTML("beforebegin",`<p class="lead cxlead">${LEAD}</p>`);
  g.querySelectorAll("img").forEach(im=>im.complete?size():im.addEventListener("load",size))}
-setInterval(go,300);addEventListener("resize",()=>requestAnimationFrame(size))})();</script><script>(function(){const K={c0:"Currently · Data &amp; AI – Projects and Partnerships",c1:"2026 · Founder",c3:"2012–2022 · Sales &amp; Solution Director"};
+setInterval(go,300);addEventListener("resize",()=>requestAnimationFrame(size))})();</script><script>(function(){const K={c0:"Currently",c1:"Building",c3:"2012–2022 · Sales &amp; Solution Director"};
 function go(){for(const [id,t] of Object.entries(K)){const e=document.querySelector("#"+id+" .kick");if(e&&e.innerHTML!==t)e.innerHTML=t}}
 setInterval(go,300);document.readyState==="loading"?addEventListener("DOMContentLoaded",go):go()})();</script><script>(function(){const I={Experiment:'<path d="M9 3h6"/><path d="M10 3v6.5L5.2 18a2 2 0 0 0 1.8 3h10a2 2 0 0 0 1.8-3L14 9.5V3"/><path d="M7.6 15h8.8"/>',
 Conclusion:'<path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.8 10.6c.7.6 1.1 1.4 1.1 2.4h5.4c0-1 .4-1.8 1.1-2.4A6 6 0 0 0 12 3z"/>',
