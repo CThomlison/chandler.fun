@@ -809,6 +809,8 @@ h2>i:last-child{position:absolute}</style><style id="c1-fixes">
 .st:focus-visible::before{box-shadow:0 0 0 2px var(--gold)}
 .logo{transition:color .15s}.logo:hover{color:#B06F0C}
 @media (prefers-reduced-motion:reduce){.st b,.st::before{transition:none}}
+</style><style id="d1-fixes">
+html body .hero dd a.mx{display:inline;margin:0!important;padding:0 0 1px;font:inherit;font-weight:700}
 </style></head>
 <body>
 <nav class="nav" id="nav"><a class="logo" href="#top" data-go="-1">chandler<i>.</i></a><div class="trail" id="trail"><i class="tl" id="tl"></i><i class="tf" id="tf"></i><a class="st cap" href="#top" data-go="-1"><b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.2L8 3l6 5.2V14h-4v-3.6H6V14H2z" fill="currentColor"/></svg></b><span>About</span></a><a class="st" href="#c0" data-go="0"><b></b><span>Data & AI</span></a><a class="st" href="#c1" data-go="1"><b></b><span>Stealth</span></a><a class="st" href="#c2" data-go="2"><b></b><span>Sparkball</span></a><a class="st" href="#c3" data-go="3"><b></b><span>Consulting</span></a><a class="st cap" href="#c4" data-go="4"><b><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="3.6" width="12.4" height="9.2" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.6 4.6L8 8.6l5.4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></b><span>Contact</span></a><span class="dot" id="dot"><img src="assets/max.png" alt=""></span></div></nav>
@@ -1334,7 +1336,7 @@ const AREAS_FS=[
   /* pitch */
   for(let k=0;k<6;k++)s+=`<rect y="${664+k*28}" x="-400" width="2400" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
   s+=`<g opacity=".75"><rect y="662" x="-400" width="2400" height="4" fill="#F6F9F7"/><path d="M800 666V830" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="748" rx="110" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/></g>`;
-  [[170,1],[1430,-1]].forEach(([x,d])=>{s+=`<g opacity=".85"><rect x="${x-4}" y="680" width="7" height="110" fill="#fff"/><rect x="${x+d*66-3}" y="702" width="6" height="88" fill="#fff"/><path d="M${x} 680L${x+d*66} 702" stroke="#fff" stroke-width="6"/></g>`});
+  
   s+=FX.spark(800,742,14);
   s+=`<rect y="${GB.walk-6}" x="-400" width="2400" height="6" fill="#93BDA4"/><rect y="${GB.walk}" x="-400" width="2400" height="34" fill="#EDE6D8"/>`;for(let x=40-480;x<2000;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#D9D0BF" stroke-width="2"/>`;
   s+=`<rect y="${GB.walk+34}" x="-400" width="2400" height="6" fill="#CFC6B4"/><rect y="${GB.walk+40}" x="-400" width="2400" height="40" fill="#8DBBA2"/>`;
@@ -1969,7 +1971,7 @@ document.addEventListener("DOMContentLoaded",()=>{if(!window.SLY)return;document
 /* ---- Sparkball variants (window.SBV: a matchday jumbotron, b game-day plaza, c night match) ---- */
 function sbPitch(night){let s="";for(let k=0;k<6;k++)s+=`<rect y="${664+k*28}" x="-400" width="2400" height="28" fill="${night?(k%2?"#2F6B57":"#357460"):(k%2?"#AFD6BC":"#B9DCC4")}"/>`;
  const lc=night?"#E7F4F1":"#F6F9F7";s+=`<g opacity="${night?.85:.75}"><rect y="662" x="-400" width="2400" height="4" fill="${lc}"/><path d="M800 666V830" stroke="${lc}" stroke-width="4"/><ellipse cx="800" cy="748" rx="110" ry="30" fill="none" stroke="${lc}" stroke-width="4"/></g>`;
- [[170,1],[1430,-1]].forEach(([x,d])=>{s+=`<g opacity=".85"><rect x="${x-4}" y="680" width="7" height="110" fill="#fff"/><rect x="${x+d*66-3}" y="702" width="6" height="88" fill="#fff"/><path d="M${x} 680L${x+d*66} 702" stroke="#fff" stroke-width="6"/></g>`});
+ 
  if(night)s+=`<circle cx="800" cy="742" r="48" fill="#FFC84A" opacity=".18"/>`;
  return s+FX.spark(800,742,14)}
 function sbWalk(c){let s=`<rect y="${GB.walk-6}" x="-400" width="2400" height="6" fill="${c||"#93BDA4"}"/><rect y="${GB.walk}" x="-400" width="2400" height="34" fill="#EDE6D8"/>`;for(let x=40-480;x<2000;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#D9D0BF" stroke-width="2"/>`;
@@ -2353,7 +2355,7 @@ function basicStadium(v){const ph=innerWidth<760,S=SBQ,b=GB.base,I="assets/sb-"+
  if(v==="A"){/* the field */
   for(let k=0;k<6;k++)s+=`<rect y="${664+k*28}" x="-400" width="2400" height="28" fill="${k%2?"#AFD6BC":"#B9DCC4"}"/>`;
   s+=`<g opacity=".75"><rect y="662" x="-400" width="2400" height="4" fill="#F6F9F7"/><path d="M800 666V830" stroke="#F6F9F7" stroke-width="4"/><ellipse cx="800" cy="748" rx="110" ry="30" fill="none" stroke="#F6F9F7" stroke-width="4"/></g>`;
-  [[170,1],[1430,-1]].forEach(([x,d])=>{s+=`<g opacity=".85"><rect x="${x-4}" y="680" width="7" height="110" fill="#fff"/><rect x="${x+d*66-3}" y="702" width="6" height="88" fill="#fff"/><path d="M${x} 680L${x+d*66} 702" stroke="#fff" stroke-width="6"/></g>`});
+  
   s+=`<image href="${I}" x="782" y="724" width="36" height="36"/>`;
   return {svg:s+sbWalk(),ty:600,fx:800}}
  /* B: a plaza with a few people heading in */
@@ -2594,7 +2596,7 @@ function frame(){
 gos.forEach(g=>g.addEventListener("click",e=>{e.preventDefault();const j=+g.dataset.go;const top=track.offsetTop+(j<0?0:(j+1+EX)*S+1);if(MODE==="G"){jump=true;LOCK=null;scrollTo({top,behavior:"instant"})}else scrollTo({top,behavior:still?"auto":"smooth"})}));
 let tick=false;
 addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(()=>{frame();tick=false})}},{passive:true});
-function centerHero(){if(!SV)return;if(innerWidth<760){if(SOFF){SOFF=0;build()}return}const sv=document.querySelector("#startsvg svg"),m=sv&&sv.getScreenCTM(),w=document.querySelector("#top .wrap");if(!m||!w||!w.offsetWidth)return;const L=m.e+51.6*m.a,R=w.getBoundingClientRect().right,d=innerWidth/2-(L+R)/2;if(Math.abs(d)<1.5||SOFFn>4)return;const vis=900*innerWidth/innerHeight,M=Math.min(vis,2400);let t=SOFF+d/m.a;t=Math.max(SV.vx0+M-2000,Math.min(SV.vx0+400,t));if(Math.abs(t-SOFF)<.5)return;SOFF=t;SOFFn++;build()}setInterval(centerHero,300);let rz;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{SOFFn=0;build()},120)});
+const AXS={tree:51.6,mid:133,house:214};let AX=AXS.house;function setAX(k){AX=AXS[k];SOFFn=0;document.querySelectorAll("#bal button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k));centerHero()}function centerHero(){if(!SV)return;if(innerWidth<760){if(SOFF){SOFF=0;build()}return}const sv=document.querySelector("#startsvg svg"),m=sv&&sv.getScreenCTM(),w=document.querySelector("#top .wrap");if(!m||!w||!w.offsetWidth)return;const L=m.e+AX*m.a,R=w.getBoundingClientRect().right,d=innerWidth/2-(L+R)/2;if(Math.abs(d)<1.5||SOFFn>4)return;const vis=900*innerWidth/innerHeight,M=Math.min(vis,2400);let t=SOFF+d/m.a;t=Math.max(t,SOFF+(16-(m.e+51.6*m.a))/m.a);t=Math.max(SV.vx0+M-2000,Math.min(SV.vx0+400,t));if(Math.abs(t-SOFF)<.5)return;SOFF=t;SOFFn++;build()}setInterval(centerHero,300);let rz;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{SOFFn=0;build()},120)});
 build();document.fonts&&document.fonts.ready.then(()=>{fit();measure();frame()});
 document.querySelectorAll(".mail").forEach(m=>m.addEventListener("click",async()=>{let ok=true;try{await navigator.clipboard.writeText("chandler@liveopti.com")}catch{ok=false}const t=m.querySelector(".tip");if(t){t.textContent=ok?"Copied":"chandler@liveopti.com";m.classList.add("tp");clearTimeout(m._t);m._t=setTimeout(()=>m.classList.remove("tp"),1800)}else if(m.lastElementChild)m.lastElementChild.textContent=ok?"Copied":"Select to copy"}));
 }
@@ -2621,9 +2623,9 @@ html[data-sys] body #c0 .tbtn,html[data-sys] body #c0 .btn,html[data-sys] body #
   const s=S(),wr=w.getBoundingClientRect();l.style.left=(s.cl-wr.left)+"px";l.style.width=s.colw+"px";let T=s.T;{const sv=document.querySelector("#areasvg svg"),m=sv&&sv.getScreenCTM(),R={c0:572,c3:456}[id];if(m&&R){const nb=document.getElementById("nav").getBoundingClientRect().bottom,bot=m.f+R*m.d-24,h=l.offsetHeight;T=Math.round(nb+Math.max(8,(bot-nb-h)/2))}}l.style.top=(T-wr.top)+"px";
   if(r){r.style.left=(s.c2-wr.left)+"px";r.style.width=s.colw+"px";r.style.top=(T-wr.top)+"px"}}
  function stealthTop(){const p=document.getElementById("c1");if(!p||!p.classList.contains("on"))return;const w=p.querySelector(".wrap"),l=p.querySelector(".l"),r=p.querySelector(".r");if(!w||!l||!r)return;
-  const s=S(),wr=w.getBoundingClientRect();l.style.top=(s.T-wr.top)+"px";r.style.top=(s.T-wr.top)+"px"}
+  const s=S(),wr=w.getBoundingClientRect();l.style.top=(s.T-wr.top)+"px";r.style.top=(s.T-wr.top)+"px";stBal(l,r)}function stBal(l,r){l.style.translate=r.style.translate="";const tx=e=>{const o=[],w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(!n.textContent.trim())continue;const g=document.createRange();g.selectNodeContents(n);for(const b of g.getClientRects())if(b.width>0)o.push(b)}return o};const U=a=>({l:Math.min(...a.map(b=>b.left)),r:Math.max(...a.map(b=>b.right)),t:Math.min(...a.map(b=>b.top)),b:Math.max(...a.map(b=>b.bottom))});const A=tx(l);l.querySelectorAll("svg,img").forEach(e=>{const b=e.getBoundingClientRect();if(b.width)A.push(b)});const Bx=tx(r);r.querySelectorAll("circle").forEach(e=>{const b=e.getBoundingClientRect();if(b.width)Bx.push(b)});if(!A.length||!Bx.length)return;const a=U(A),b=U(Bx);const W=document.documentElement.clientWidth,dx=Math.round(W/2-(a.l+b.r)/2);const sv=document.querySelector("#areasvg svg"),m=sv&&sv.getScreenCTM(),nb=document.getElementById("nav").getBoundingClientRect().bottom;const bot=m?m.f+494*m.d-24:innerHeight*.55,mid=(nb+bot)/2;const ya=Math.round(Math.max(nb+12,mid-(a.b-a.t)/2)-a.t),yb=Math.round(Math.max(nb+12,mid-(b.b-b.t)/2)-b.t);l.style.translate=dx+"px "+ya+"px";r.style.translate=dx+"px "+yb+"px"}
  function finTop(){const f=document.getElementById("fin"),m=f&&f.querySelector(".msg");if(!m)return;const s=S();m.style.top=Math.round(s.T-f.getBoundingClientRect().top)+"px"}
- function run(){if(innerWidth<761)return;cols("c0");cols("c3");stealthTop();finTop()}
+ function run(){if(innerWidth<761){document.querySelectorAll("#c1 .l,#c1 .r").forEach(e=>e.style.translate="");return}cols("c0");cols("c3");stealthTop();finTop()}
  if(typeof stGridAlign==="function"){const o=stGridAlign;window.stGridAlign=function(){o();run()}}
  addEventListener("resize",()=>requestAnimationFrame(run));addEventListener("scroll",run,{passive:true});setInterval(run,250);document.addEventListener("DOMContentLoaded",run);
 })();
