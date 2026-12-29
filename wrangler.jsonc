@@ -1,0 +1,10 @@
+{
+  "name": "chandler-fun",
+  "account_id": "7c0d0ced550faf73a138bf23f9087443",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public", "not_found_handling": "404-page" },
+  "routes": [
+    { "pattern": "chandler.fun", "custom_domain": true },
+    { "pattern": "www.chandler.fun", "custom_domain": true }
+  ]
+}
