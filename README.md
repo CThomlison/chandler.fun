@@ -33,6 +33,10 @@ npx wrangler deploy
 
 Deploys the Worker `chandler-fun` and attaches the custom domains `chandler.fun` and `www.chandler.fun`. The account ID is pinned in `wrangler.jsonc`.
 
+## History
+
+Commits before 2026-12-29 were rebuilt from saved design builds: one commit per milestone, dated when that build was made. Copy that was later removed from the site was cleaned out of those snapshots. From 2026-12-29 on, changes go through pull requests.
+
 ## Decisions
 
 - [0001: Host on Cloudflare Workers static assets](docs/decisions/0001-cloudflare-workers-static-assets.md)
