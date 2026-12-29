@@ -829,7 +829,7 @@ html body #c0 .kick{display:block!important;font:700 13px/18.2px "Albert Sans",s
 html body #c0 .kick::before,html body #c0 .kick::after{content:none!important}
 </style><style id="f2-stack">@media (min-width:761px){html[data-slh][data-stl="4"] body #c1.pane .lead{font-size:clamp(14px,min(.88vw,1.76vh),17px)!important}
 html[data-slhs][data-stl="4"] body #c1.pane .lead .row b{margin-bottom:4px!important}}</style><style id="g1">html[data-sty] body #c1 .kick,html body #c1 .kick{font-size:13px!important;letter-spacing:.08em!important}
-html body #c1 .lead .row>b svg{width:1.5em;height:1.5em;margin-right:.45em;vertical-align:-.42em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}</style><style id="h1-unbold">html body #c1 .lead .row>span,html body #c1 .lead .row:nth-child(3)>span{font-weight:400!important;color:#EAF4F6!important}</style><style id="live1">html body #c1 a.cst,html body #c1 a.cl{pointer-events:none;cursor:default}html body #c1 .cst .ycl{border-bottom:0!important}</style></head>
+html body #c1 .lead .row>b svg{width:1.5em;height:1.5em;margin-right:.45em;vertical-align:-.42em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}</style><style id="h1-unbold">html body #c1 .lead .row>span,html body #c1 .lead .row:nth-child(3)>span{font-weight:400!important;color:#EAF4F6!important}</style><style id="live1">html body #c1 a.cst,html body #c1 a.cl{pointer-events:none;cursor:default}html body #c1 .cst .ycl{border-bottom:0!important}</style><style id="nav-off">#nav{visibility:hidden!important;pointer-events:none!important}</style></head>
 <body>
 <nav class="nav" id="nav"><a class="logo" href="#top" data-go="-1">chandler<i>.</i></a><div class="trail" id="trail"><i class="tl" id="tl"></i><i class="tf" id="tf"></i><a class="st cap" href="#top" data-go="-1"><b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.2L8 3l6 5.2V14h-4v-3.6H6V14H2z" fill="currentColor"/></svg></b><span>About</span></a><a class="st" href="#c0" data-go="0"><b></b><span>Data & AI</span></a><a class="st" href="#c1" data-go="1"><b></b><span>Live Opti</span></a><a class="st" href="#c2" data-go="2"><b></b><span>Sparkball</span></a><a class="st" href="#c3" data-go="3"><b></b><span>Consulting</span></a><a class="st cap" href="#c4" data-go="4"><b><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="3.6" width="12.4" height="9.2" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.6 4.6L8 8.6l5.4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></b><span>Contact</span></a><span class="dot" id="dot"><img src="assets/max.png" alt=""></span></div></nav>
 
@@ -2695,5 +2695,79 @@ Conclusion:'<path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.8 
 Solution:'<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/>'};
 function go(){const rows=document.querySelectorAll("#c1 .lead .row");if(!rows.length)return;let did=0;rows.forEach(r=>{const b=r.querySelector("b");if(!b||b.dataset.ic)return;const t=b.textContent.trim();if(!I[t])return;
  b.dataset.ic=1;b.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true">${I[t]}</svg>${t}`;did=1});if(did)dispatchEvent(new Event("resize"))}
-setInterval(go,300);document.readyState==="loading"?addEventListener("DOMContentLoaded",go):go()})();</script></body>
+setInterval(go,300);document.readyState==="loading"?addEventListener("DOMContentLoaded",go):go()})();</script><script>/* Timeline nav (#ng). The original #nav stays in the page, hidden, because the
+   scroll engine measures it and moves through stops by its links. #ng reads the
+   current stop from it and clicks it to move. See docs/decisions/0002. */
+window.NK=(()=>{
+  const IC={
+    home:'<path d="M2 8.2L8 3l6 5.2V14h-4v-3.6H6V14H2z" fill="currentColor"/>',
+    data:'<rect x="1.6" y="2.4" width="3.2" height="11.2" rx=".7" fill="currentColor"/><rect x="5.9" y="2.4" width="3.2" height="11.2" rx=".7" fill="currentColor"/><path d="M10.2 3.6l2.9-.8 2.6 10.6-2.9.8z" fill="currentColor"/>',
+    spark:'<path d="M8 1l1.8 5.2L15 8l-5.2 1.8L8 15l-1.8-5.2L1 8l5.2-1.8z" fill="currentColor"/>',
+    ball:'<circle cx="8" cy="8" r="6.1" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.4 6.2c3.3 1.5 7.9 1.5 11.2 0M2.4 9.8c3.3-1.5 7.9-1.5 11.2 0" fill="none" stroke="currentColor" stroke-width="1.4"/>',
+    bldg:'<path d="M3.2 14.2V3l6-1.6v12.8M9.2 6h3.8v8.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M5.2 5.2h2M5.2 8h2M5.2 10.8h2M10.6 8.6h1M10.6 11.2h1M1.4 14.2h13.2" stroke="currentColor" stroke-width="1.5"/>',
+    mail:'<rect x="1.8" y="3.6" width="12.4" height="9.2" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.6 4.6L8 8.6l5.4-4" fill="none" stroke="currentColor" stroke-width="1.8"/>'
+  };
+  const S=[
+    {n:"About",w:"Who I am",i:"home",c:"#9ED3EE"},
+    {n:"Data & AI",w:"Now",i:"data",c:"#F7C978"},
+    {n:"Live Opti",w:"Building",i:"spark",c:"#123E4C"},
+    {n:"Sparkball",w:"2021–2026",i:"ball",c:"#7CC79A"},
+    {n:"Consulting",w:"2012–2022",i:"bldg",c:"#B9C7EE"},
+    {n:"Contact",w:"Say hello",i:"mail",c:"#FF9C8C"}
+  ];
+  const svg=k=>`<svg viewBox="0 0 16 16" aria-hidden="true">${IC[k]}</svg>`;
+  const st=[...document.querySelectorAll("#trail .st")];
+  const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let cur=-1;const subs=[];
+  const act=()=>{const i=st.findIndex(s=>s.classList.contains("on"));return i<0?0:i};
+  (function loop(){const a=act();if(a!==cur){const p=cur;cur=a;subs.forEach(f=>f(a,p))}requestAnimationFrame(loop)})();
+  return{S,svg,still,go:i=>st[i]&&st[i].click(),on:f=>{subs.push(f);if(cur>=0)f(cur,-1)},get cur(){return cur}};
+})();
+</script>
+<style>
+#ng{position:fixed;top:0;left:0;right:0;z-index:40;height:84px;display:grid;grid-template-columns:1fr minmax(0,880px) 1fr;align-items:center;padding:0 max(min(4vw,7.11vh),16px);background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(15,48,56,.08);font-family:"Albert Sans",sans-serif}
+#ng .lg{justify-self:start;font:800 24px Gabarito,sans-serif;color:#0F3038;text-decoration:none}
+#ng .lg i{font-style:normal;color:#F2A93B}
+#ng .tr{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:6px;height:84px;padding:6px 0;box-sizing:border-box}
+#ng .ln,#ng .fl{position:absolute;top:40.5px;height:3px;margin-top:-1.5px;border-radius:2px}
+#ng .ln{left:calc(8.333% - 2.5px);right:calc(8.333% - 2.5px);background:#DCE3E6}
+#ng .fl{left:calc(8.333% - 2.5px);width:0;background:#F2A93B;transition:width .8s cubic-bezier(.6,0,.3,1)}
+#ng .s{position:relative;display:grid;grid-template-rows:18px 1fr 20px;justify-items:center;align-items:center;padding:2px 0 3px;border:0;border-radius:14px;background:transparent;cursor:pointer;font-family:inherit;color:#2D4A52;transition:background .3s,box-shadow .3s}
+#ng .s em{font-style:normal;font-size:10.5px;font-weight:500;color:#93A7AE;line-height:1;transition:font-size .2s,color .2s,font-weight .2s}#ng .s:hover em,#ng .s:focus-visible em{color:#B06F0C;font-weight:700}
+#ng .s b{width:24px;height:24px;box-sizing:border-box;border-radius:50%;display:grid;place-items:center;background:#fff;border:2.5px solid #D3DDE0;color:#A9BBC1;z-index:1;transition:transform .2s cubic-bezier(.3,1.7,.5,1),border-color .15s,color .15s}
+#ng .s b svg{width:12px;height:12px}
+#ng .s span{font:600 14px Gabarito,sans-serif;line-height:1;color:#8AA0A7;transition:color .15s}#ng .s:hover span,#ng .s:focus-visible span{color:#0F3038}
+#ng .s:focus-visible{outline:none}
+#ng .s:focus-visible{box-shadow:0 0 0 2px #F2A93B inset}
+#ng .s:hover b,#ng .s:focus-visible b{transform:scale(1.15);border-color:#F2A93B;color:#C47F12}
+#ng .s.past b,#ng .s.here b{border-color:#F2A93B;color:#C47F12}
+
+#ng .s.here em{font-size:12.5px;font-weight:700;color:#B06F0C}
+#ng .s.here span{color:#0F3038;font-weight:800}
+#ng .mx{position:absolute;top:40.5px;width:28px;height:28px;margin:-14px 0 0 -14px;z-index:3;pointer-events:none;transition:left .8s cubic-bezier(.6,0,.3,1)}
+#ng .mx i{display:block;width:28px;height:28px;box-sizing:border-box;border-radius:50%;overflow:hidden;background:#fff;border:2.5px solid #F2A93B;box-shadow:0 3px 8px rgba(10,40,51,.2)}
+#ng .mx img{width:100%;height:100%;object-fit:cover}
+#ng .mx.left img{transform:scaleX(-1)}
+@media (max-width:899px){#ng{height:64px;grid-template-columns:auto minmax(0,1fr);gap:12px}#ng .lg{font-size:20px}#ng .tr{height:64px}#ng .ln,#ng .fl,#ng .mx{top:31.5px}#ng .s em,#ng .s span{display:none}#ng .s{grid-template-rows:1fr}}
+@media (prefers-reduced-motion:reduce){#ng *{transition:none!important;animation:none!important}}
+</style>
+<nav id="ng" aria-label="Stops"><a class="lg" href="#top">chandler<i>.</i></a><div class="tr"><i class="ln"></i><i class="fl"></i></div></nav>
+<script>
+(()=>{const N=document.getElementById("ng"),tr=N.querySelector(".tr"),fl=tr.querySelector(".fl");
+let tgt=null,tt=0;const mark=e=>bs.forEach((b,i)=>{b.classList.toggle("here",i===e);b.classList.toggle("past",i<e)});
+const pick=i=>{tgt=i;mark(i);clearTimeout(tt);tt=setTimeout(()=>{tgt=null;mark(Math.max(0,NK.cur))},6000);NK.go(i)};
+N.querySelector(".lg").onclick=e=>{e.preventDefault();pick(0)};
+const OPTI='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 14.2L2.3 9.6A3.1 3.1 0 0 1 7 5.6a3.1 3.1 0 0 1 4.7 4z" fill="currentColor"/><path d="M13 .8l.75 2.15 2.15.75-2.15.75L13 6.6l-.75-2.15-2.15-.75 2.15-.75z" fill="currentColor"/></svg>',IC=[NK.svg("home"),NK.svg("data"),OPTI,NK.svg("spark"),NK.svg("bldg"),NK.svg("mail")];
+const bs=NK.S.map((s,i)=>{tr.insertAdjacentHTML("beforeend",`<button class="s" type="button"><em>${i>0&&i<5?s.w:""}</em><b>${IC[i]}</b><span>${s.n}</span></button>`);const b=tr.lastElementChild;b.onclick=()=>pick(i);return b});
+tr.insertAdjacentHTML("beforeend",'<span class="mx"><i><img src="assets/max.png" alt=""></i></span>');const mx=tr.querySelector(".mx");
+const cx=i=>{const r=bs[i].getBoundingClientRect(),R=tr.getBoundingClientRect();return r.left+r.width/2-R.left};
+function lay(){const a=Math.max(0,NK.cur);fl.style.width=(cx(a)-cx(0))+"px";mx.style.left=cx(a)+"px"}
+NK.on((a,p)=>{bs.forEach((b,i)=>{b.classList.toggle("on",i===a);b.classList.toggle("done",i<a);i===a?b.setAttribute("aria-current","step"):b.removeAttribute("aria-current")});lay();
+ if(tgt===a){tgt=null;clearTimeout(tt)}mark(tgt??a);
+ if(p>=0&&p!==a){mx.classList.toggle("left",a<p);}});
+addEventListener("resize",lay);
+})();
+</script>
+
+</body>
 </html>

@@ -40,3 +40,4 @@ Commits before 2026-12-29 were rebuilt from saved design builds: one commit per 
 ## Decisions
 
 - [0001: Host on Cloudflare Workers static assets](docs/decisions/0001-cloudflare-workers-static-assets.md)
+- [0002: Draw the timeline nav over the hidden original trail](docs/decisions/0002-timeline-nav-over-hidden-trail.md)
