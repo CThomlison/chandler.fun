@@ -1,0 +1,47 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font:400 16px/1.5 "Albert Sans",system-ui,sans-serif;color:#0A2833;background:#F4FAF6;-webkit-font-smoothing:antialiased}
+a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.ic{width:1em;height:1em;flex:none;display:inline-block;vertical-align:-.12em}
+:focus-visible{outline:3px solid #F2A93B;outline-offset:2px;border-radius:6px}
+.scn{display:block;width:100%;height:100%}
+/* content */
+.ct h2{font:800 30px/1.08 Gabarito,sans-serif;letter-spacing:-.01em}
+.ct h2 i{font-style:normal;color:#F2A93B}
+.ct .eb{font:700 14px/1.2 Gabarito,sans-serif;color:#B06F0C;margin-bottom:6px}
+.ct .lede{margin-top:10px;color:#35525B}
+.ct .who{display:flex;gap:14px;align-items:center}
+.ct .who img{width:64px;height:64px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #F2A93B}
+.ct .who h2{font-size:26px}
+.ct .role{font:500 13px "IBM Plex Mono",monospace;color:#5E7A82;margin-top:3px}
+.ct .rows{margin-top:16px;border-top:1px solid #E3ECEE}
+.ct .rows div{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid #E3ECEE}
+.ct .rows dt{font:600 13px/1.4 "Albert Sans";color:#6B8389;padding-top:2px}
+.ct .rows dd{font:600 15px/1.4 "Albert Sans"}
+.ct .rows a{display:inline-flex;gap:5px;align-items:center;color:#B06F0C;text-decoration:none;font-weight:700}
+.ct .rows a .ic{width:.75em}
+.ct .links{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.ct .lk{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:14px;background:#fff;border:2px solid #0A2833;font:700 16px Gabarito,sans-serif;text-decoration:none;box-shadow:0 3px 0 #0A2833}
+.ct .lk:active{transform:translateY(2px);box-shadow:0 1px 0 #0A2833}
+.ct .lk .ic{width:.8em;color:#B06F0C}
+.ct .cta{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:16px;min-height:48px;border-radius:14px;background:#0A2833;color:#fff;font:700 16px Gabarito,sans-serif;text-decoration:none}
+.ct .cta .ic{width:.8em;color:#F2A93B}
+.ct .ecs{margin-top:16px;display:grid;gap:14px}
+.ct .ecs dt{font:700 14px Gabarito,sans-serif;color:#B06F0C}
+.ct .ecs dd{font:400 18px/1.45 "Albert Sans";margin-top:2px}
+.ct .vid{position:relative;display:block;margin-top:16px;border-radius:16px;overflow:hidden;aspect-ratio:16/9;background:#0A2833}
+.ct .vid img{width:100%;height:100%;object-fit:cover;display:block}
+.ct .vid span{position:absolute;left:12px;bottom:12px;display:flex;align-items:center;gap:8px;background:#F2A93B;color:#0A2833;font:800 15px Gabarito,sans-serif;padding:10px 14px;border-radius:30px}
+.ct .stats{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.ct .stats li{background:#fff;border:1px solid #E3ECEE;border-radius:14px;padding:10px 12px;font-size:13px;color:#6B8389}
+.ct .stats b{display:block;font:800 22px/1.1 Gabarito,sans-serif;color:#0A2833}
+.ct .logos{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px}
+.ct .logos li{display:grid;place-items:center;aspect-ratio:1;background:#fff;border:1px solid #E3ECEE;border-radius:14px}
+.ct .logos img{width:62%;height:62%;object-fit:contain}
+/* dark variant */
+.dk.ct,.dk .ct{color:#EAF4F2}
+.dk .ct .lede,.dk.ct .lede{color:#B9D0D3}
+.dk .ct .eb,.dk.ct .eb,.dk .ct .ecs dt,.dk.ct .ecs dt{color:#F2A93B}
+.dk .ct .lk,.dk.ct .lk{background:#123E4C;border-color:#F2A93B;color:#fff;box-shadow:0 3px 0 #F2A93B}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.scn .pb,.scn .pbc{display:none}
