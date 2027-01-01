@@ -1413,7 +1413,7 @@ b:()=>{const b=GB.base;let s=base();
  /* flags */
  [[cx-250,"#F2A93B"],[cx-200,"#5FB8A0"],[cx+200,"#41608A"],[cx+250,"#FF6D5A"]].forEach(([x,c])=>s+=`<rect x="${x-2}" y="${G-150}" width="4" height="150" fill="#93A3AA"/><path d="M${x+2} ${G-148}h38l-6 12l6 12h-38z" fill="${c}" opacity=".85"/>`);
  s+=ground()+FX.planter(200,b-2)+FX.planter(1400,b-2)+FX.mlamp(470,b+30)+FX.mlamp(1130,b+30);
- if(typeof pp==="function")s+=pp(620,b+20,{p:"walk",c:"#41608A",k:"#C98F6B",s:.9})+pp(1000,b+22,{p:"walk",c:"#5E7180",k:"#E9C3A6",s:.9,f:-1});
+ 
  return {svg:s,ty:440,fx:800}},
 /* c: a street corner: storefront ground floors with awnings, office floors above, a bus stop and a signal */
 c:()=>{const b=GB.base;let s=base();
@@ -1449,7 +1449,7 @@ const ground=()=>{let s=`<rect y="${G}" x="-400" width="2400" height="180" fill=
  s+=`<rect y="${GB.walk}" x="-400" width="2400" height="34" fill="#F1EBDF"/>`;for(let x=40-480;x<2000;x+=96)s+=`<line x1="${x}" y1="${GB.walk}" x2="${x-6}" y2="${GB.walk+34}" stroke="#DDD3C0" stroke-width="2"/>`;
  s+=`<rect y="${GB.walk+34}" x="-400" width="2400" height="6" fill="#CFC6B4"/><rect y="${GB.walk+40}" x="-400" width="2400" height="40" fill="#9FB0B8"/>`;for(let x=20-450;x<2000;x+=150)s+=`<rect x="${x}" y="${GB.walk+58}" width="70" height="4" fill="#E9EEF0"/>`;return s};
 const bush=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
-const people=b=>typeof pp==="function"?pp(620,b+20,{p:"walk",c:"#41608A",k:"#C98F6B",s:.9})+pp(1000,b+22,{p:"walk",c:"#5E7180",k:"#E9C3A6",s:.9,f:-1}):"";
+const people=b=>"";
 const S={
 /* 1 campus: low glass wings either side, trees behind and around, no towers */
 "1":()=>{const b=GB.base;let s=sky();
