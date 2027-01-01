@@ -1,0 +1,92 @@
+<style>
+/* One scroll: each stop's page, then a stretch of trail the walker and Max follow as you scroll, ending at a sign for the next stop.
+   Each trail fades into the sky colour at the top of the next scene. A plane on About points to the desktop version. */
+.wm{position:absolute;left:18px;top:calc(env(safe-area-inset-top) + 14px);z-index:2;font:800 22px Gabarito,sans-serif;color:#0A2833;text-decoration:none}.wm i{font-style:normal;color:#F2A93B}
+.ch{position:relative}
+.band{position:relative;height:clamp(230px,36vh,320px);overflow:hidden}
+.ch:first-of-type .band{height:clamp(300px,48vh,440px)}
+.sheet{position:relative;margin-top:-14px;border-radius:26px 26px 0 0;background:#FBFDFC;padding:24px 20px 36px}
+.sheet.dk{background:#0F3340}
+.wg{transform:translateX(-520px);transition:transform 2s cubic-bezier(.3,.7,.35,1)}
+.ch.in .wg{transform:none}
+/* trail stretch between stops */
+.tr{position:relative;height:340px;overflow:hidden}
+.tr svg.p{position:absolute;inset:0;width:100%;height:100%}
+.tr .wk{position:absolute;left:0;top:0;width:72px;height:66px;margin:-58px 0 0 -36px;will-change:transform}
+.tr .sg{position:absolute;left:18px;bottom:34px;display:flex;flex-direction:column;align-items:center}
+.tr .sg b{display:block;background:linear-gradient(#A8714A,#94613F);color:#FFF3DE;font:800 17px/1.15 Gabarito,sans-serif;padding:8px 14px 9px;border-radius:6px;box-shadow:0 3px 0 #6E4629;text-align:center}
+.tr .sg b small{display:block;font:600 12px "Albert Sans";color:#F7D9A8;margin-top:2px}
+.tr .sg i{width:6px;height:34px;background:#5B3A26;border-radius:2px}
+.tr.l .sg{left:auto;right:18px}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));z-index:30;transform:translate(-50%,12px);opacity:0;transition:.25s;background:#0A2833;color:#fff;font:600 14px "Albert Sans";padding:10px 14px;border-radius:12px;pointer-events:none;white-space:nowrap}.toast.on{opacity:1;transform:translate(-50%,0)}
+.foot{height:calc(110px + env(safe-area-inset-bottom));background:#0F3340}
+/* progress bar, for orientation only */
+.tb{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:20;height:58px;border-radius:20px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 28px rgba(10,40,51,.2),0 0 0 1px rgba(10,40,51,.06)}
+.tb ol{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);height:100%;position:relative}
+.tb .ln,.tb .fl{position:absolute;left:calc(100%/12);top:20px;height:2px;background:#E1E9EB;right:calc(100%/12)}
+.tb .fl{right:auto;width:0;background:#F2A93B}
+.tb li{display:flex;flex-direction:column;align-items:center;padding-top:8px;gap:4px;font:600 10.5px/1 Gabarito,sans-serif;color:#7F959B;position:relative}
+.tb b{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#fff;border:2px solid #D3DDE0;color:#A9BBC1;transition:.25s}
+.tb b .ic{width:12px;height:12px}
+.tb li.past b{border-color:#F2A93B;color:#C47F12}
+.tb li.here b{border-color:#F2A93B;background:#F2A93B;color:#0A2833;transform:scale(1.1)}
+.tb li.here{color:#0A2833;font-weight:800}
+.scn .sbscr{display:none}
+/* plane */
+.pl{position:absolute;left:0;top:clamp(58px,9vh,84px);z-index:1;display:flex;align-items:center;animation:fly 12s linear infinite;will-change:transform;pointer-events:none}
+@keyframes fly{from{transform:translateX(-380px)}to{transform:translateX(calc(100vw + 20px))}}
+.pl .bn{display:flex;align-items:center;height:36px;padding:0 14px;background:#FFF6E6;border:2px solid #0A2833;border-radius:3px 8px 8px 3px;font:800 15px Gabarito,sans-serif;color:#0A2833;white-space:nowrap;transform-origin:100% 50%;animation:flap 1.1s ease-in-out infinite alternate;box-shadow:0 3px 0 rgba(10,40,51,.18)}
+@keyframes flap{from{transform:skewY(-2deg) translateY(1px)}to{transform:skewY(2deg) translateY(-1px)}}
+.pl .rp{width:30px;height:2px;background:#0A2833;opacity:.7}
+.pl .pv{display:block;width:84px;height:40px;margin-left:-3px}
+.pl .pp{transform-origin:111px 27px;animation:prop .12s linear infinite}
+@keyframes prop{50%{transform:scaleY(.15)}}
+@media (prefers-reduced-motion:reduce){.pl{animation:none;transform:translateX(calc(50vw - 160px))}}
+.tr svg.p{-webkit-mask-image:linear-gradient(#000 70%,transparent 96%);mask-image:linear-gradient(#000 70%,transparent 96%)}
+</style>
+<a class="wm" href="#top" id="top">chandler<i>.</i></a>
+<main id="chs"></main>
+<div class="foot"></div>
+<p class="toast" role="status" aria-live="polite"></p>
+<nav class="tb" aria-label="Progress"><ol><i class="ln"></i><i class="fl"></i></ol></nav>
+<script>
+{
+const crop=i=>i===0?{span:1000}:i===5?{}:{y0:300,span:800,wx:200};
+const P='<svg class="pv" viewBox="0 0 120 56" aria-hidden="true"><path d="M14 26L6 8h10l12 14z" fill="#E2523F"/><path d="M10 28q4-8 20-8h56q14 0 22 7-8 7-22 7H30q-14 0-20-6z" fill="#FF6D5A"/><rect x="78" y="23" width="13" height="6" rx="2.5" fill="#BFE3F2"/><path d="M44 29h20l-12 16H40z" fill="#0A2833"/><g class="pp"><ellipse cx="111" cy="27" rx="2.2" ry="13" fill="#0A2833" opacity=".55"/></g><circle cx="109" cy="27" r="2.6" fill="#0A2833"/></svg>';
+const chs=document.getElementById("chs");
+chs.innerHTML=M.S.map((s,i)=>{
+  const page=`<section class="ch" data-i="${i}" aria-label="${s.n}"><div class="band">${M.scene(i,crop(i))}${i===0?`<div class="pl" aria-hidden="true"><span class="bn">More fun on desktop!</span><i class="rp"></i>${P}</div>`:""}</div><div class="sheet ct${s.dark?" dk":""}">${M.body(i)}</div></section>`;
+  if(i===5)return page;
+  const n=M.S[i+1],from=s.dark?"#0F3340":"#FBFDFC";
+  return page+`<div class="tr${i%2?" l":""}" data-i="${i}" aria-hidden="true" data-from="${from}"><svg class="p"><path class="trd" style="fill:none" stroke="#E9DFC9" stroke-width="26" stroke-linecap="round"/><path class="tdd" style="fill:none" stroke="#fff" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round"/></svg><span class="sg"><b>${n.n}${n.w?`<small>${n.w}</small>`:""}</b><i></i></span>${M.walker()}</div>`;
+}).join("");
+/* Email copies the address, as on desktop */
+const toast=document.querySelector(".toast");let tt;
+chs.addEventListener("click",async e=>{const m=e.target.closest(".mail");if(!m)return;let ok=true;try{await navigator.clipboard.writeText("chandler@liveopti.com")}catch{ok=false}
+ toast.textContent=ok?"Copied chandler@liveopti.com":"chandler@liveopti.com";toast.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove("on"),2600)});
+/* progress bar */
+const ol=document.querySelector(".tb ol");
+ol.insertAdjacentHTML("beforeend",M.S.map(s=>`<li><b>${M.ic(s.i)}</b>${s.n}</li>`).join(""));
+const lis=[...ol.querySelectorAll("li")],fl=ol.querySelector(".fl");
+let cur=-1;const cx=l=>{const r=l.getBoundingClientRect(),R=ol.getBoundingClientRect();return r.left+r.width/2-R.left};
+const set=i=>{if(i===cur)return;cur=i;lis.forEach((l,j)=>{l.classList.toggle("here",j===i);l.classList.toggle("past",j<i)});fl.style.width=(cx(lis[i])-cx(lis[0]))+"px"};
+/* sky colour at the visible top edge of the next scene, read from its own sky gradient */
+const hex=c=>{const m=c.match(/\d+(\.\d+)?/g);return m?m.slice(0,3).map(Number):[255,255,255]},mix=(a,b,t)=>a.map((v,k)=>Math.round(v+(b[k]-v)*t));
+const skyTop=sec=>{const svg=sec.querySelector(".scn"),gr=svg.querySelector("linearGradient"),el=gr&&svg.querySelector(`[fill="url(#${gr.id})"]`);if(!el)return null;
+  const r=svg.getBoundingClientRect(),pt=svg.createSVGPoint();pt.x=r.left+r.width/2;pt.y=r.top+1;const y=pt.matrixTransform(svg.getScreenCTM().inverse()).y,b=el.getBBox(),t=Math.min(1,Math.max(0,(y-b.y)/b.height));
+  const st=[...gr.querySelectorAll("stop")].map(e=>[parseFloat(e.getAttribute("offset")),hex(getComputedStyle(e).stopColor)]);let c=st[0][1];
+  for(let k=1;k<st.length;k++)if(t<=st[k][0]){const [o0,c0]=st[k-1],[o1,c1]=st[k];c=mix(c0,c1,(t-o0)/((o1-o0)||1));break}else c=st[k][1];return `rgb(${c.join(",")})`};
+const paint=()=>document.querySelectorAll(".tr").forEach(t=>{const nx=t.nextElementSibling,sky=skyTop(nx)||"#A3D5F0";t.style.background=`linear-gradient(${t.dataset.from},${sky} 82%)`});
+/* trail paths, drawn at the stretch's width */
+const trs=[...document.querySelectorAll(".tr")];
+const draw=()=>trs.forEach(t=>{const W=t.clientWidth,H=t.clientHeight,l=t.classList.contains("l"),a=l?W*.72:W*.28,b=l?W*.3:W*.7,
+  d=`M${W/2} -20 C${W/2} 60 ${a} 40 ${a} 120 S${b} 170 ${b} 230 S${W/2} 300 ${W/2} ${H+20}`;t.querySelectorAll(".trd,.tdd").forEach(p=>p.setAttribute("d",d))});
+const walk=()=>{const y=innerHeight*.62;trs.forEach(t=>{const r=t.getBoundingClientRect();if(r.bottom<-100||r.top>innerHeight+100)return;const p=t.querySelector(".trd"),L=p.getTotalLength(),k=Math.min(.86,Math.max(0,(y-r.top)/r.height)),
+  q=p.getPointAtLength(k*L),q2=p.getPointAtLength(Math.min(L,k*L+4)),fx=q2.x<q.x-.2?-1:1,bob=Math.abs(Math.sin(k*40))*3,wk=t.querySelector(".wk");
+  wk.style.transform=`translate(${q.x}px,${q.y-bob}px) scaleX(${fx})`;
+  const legs=wk.querySelectorAll(".lg"),g=Math.sin(k*80)*24;legs.forEach((e,j)=>{const [ang,cx,cy]=[[g,24,60],[-g,34,60],[-g,69,82],[g,91,82]][{20:0,30:1,66:2,88:3}[e.getAttribute("x")]??j%4];e.setAttribute("transform",`rotate(${ang} ${cx} ${cy})`)})});
+  const secs=document.querySelectorAll(".ch");let c=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.5)c=i});set(c)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("in")}),{threshold:.3});document.querySelectorAll(".ch").forEach(s=>io.observe(s));
+addEventListener("scroll",()=>requestAnimationFrame(walk),{passive:true});addEventListener("resize",()=>{draw();paint();cur=-1;walk()});draw();paint();walk();
+}
+</script>
